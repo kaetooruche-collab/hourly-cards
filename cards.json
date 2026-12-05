@@ -1,19 +1,19 @@
 {
- "date": "2026-12-04",
+ "date": "2026-12-05",
  "cards": [
   {
    "h": 9,
    "t": "Story",
-   "title": "Your money can shrink while it sits still",
+   "title": "Why bad money chases out the good",
    "body": [
-    "Put €1,000 in a drawer. At 3% inflation a year, in about 24 years it still says €1,000 but buys only about half as much.",
-    "The shortcut is the rule of 72: divide 72 by the yearly rate to estimate how long it takes to halve (or, with interest, to double). 72 ÷ 3 = 24.",
-    "Why it matters: savings earning less than inflation lose buying power even as the balance grows."
+    "Imagine two silver coins in your pocket: one minted from pure silver, and another diluted with cheap copper. Which one do you hand to the shopkeeper, and which one stays tucked away at home?",
+    "Almost everyone spends the debased coin and hoards the pure one. This human instinct is known as Gresham’s Law: bad money drives out good. When a government decrees that two different coins carry the exact same face value, people quietly stash the coins containing real metal.",
+    "In sixteenth-century England, financier Thomas Gresham explained this phenomenon to Queen Elizabeth I after previous monarchs had clipped and melted currency. Whenever official money loses trust, genuine value retreats into private vaults."
    ],
    "qs": [
     [
-     "At 6% inflation, how long until money loses about half its buying power?",
-     "About 12 years (72 ÷ 6)."
+     "What does Gresham's Law describe?",
+     "The economic principle that cheaper or debased currency tends to drive higher-value, pure currency out of circulation because people hoard the good money."
     ]
    ],
    "src": []
@@ -21,37 +21,41 @@
   {
    "h": 10,
    "t": "News",
-   "title": "Europe's prices: slower, still hot",
+   "title": "Tech boss questioned over chips and secrets",
    "body": [
-    "What happened: euro zone inflation eased in November to 3.7%, still close to twice the European Central Bank's 2% target.",
-    "The bank is widely expected to raise interest rates on 17 December. Its chief economist argues a rise is prudent because inflation may not peak until early next year.",
-    "Open question: whether expensive energy will spread into wages and other prices. Reuters reported little sign of that yet."
+    "Lawmakers in Washington subjected Nvidia chief executive Jensen Huang to nearly twelve hours of public and private questioning. Transcripts reveal that Huang said \"I don't recall\" 138 times and \"I do not know\" 122 times during the closed-door testimony.",
+    "Lawmakers pressed him over allegations that advanced artificial intelligence chips were smuggled into China, alongside questions touching on national security concerns. Export restrictions strictly limit sales of top-tier processors to protect critical technological infrastructure.",
+    "President Donald Trump defended the tech executive following the hearing. Trump labeled semiconductor chips \"the most powerful weapon in the world\" and asserted that Huang must be protected."
    ],
    "qs": [],
    "src": [
     [
-     "Reuters via WHBL",
-     "https://whbl.com/2026/12/01/euro-zone-inflation-eases-but-december-rate-hike-still-likely/"
+     "BBC: Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
+     "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss"
     ],
     [
-     "BusinessWorld",
-     "https://bworldonline.com/banking-finance/2026/12/03/798652/ecbs-lane-backs-december-hike-as-inflation-peak-is-yet-to-come"
+     "BBC: Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+     "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss"
+    ],
+    [
+     "BBC: Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+     "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss"
     ]
    ]
   },
   {
    "h": 11,
    "t": "Recall",
-   "title": "Pull it back out of your head",
+   "title": "Morning check",
    "body": [],
    "qs": [
     [
-     "What does the rule of 72 estimate?",
-     "Roughly how many years something takes to double or halve at a steady yearly rate."
+     "At a 6% annual inflation rate, how long does it take for money to lose about half its purchasing power?",
+     "About 12 years (calculated using the Rule of 72: 72 ÷ 6)."
     ],
     [
-     "Euro zone inflation is nearly how many times the ECB target?",
-     "Nearly twice: 3.7% against 2%."
+     "According to Gresham's Law, what happens when debased and pure coins share the same legal face value?",
+     "People hoard the pure coins and spend the debased ones, driving the higher-value currency out of daily circulation."
     ]
    ],
    "src": []
@@ -59,16 +63,16 @@
   {
    "h": 12,
    "t": "Story",
-   "title": "The map that went after a water pump",
+   "title": "A sea that refused to be a lake",
    "body": [
-    "London, 1854. Cholera is killing people in Soho, and many experts blame bad air.",
-    "A doctor, John Snow, plots the deaths on a map. They cluster around one public water pump on Broad Street. Officials remove its handle.",
-    "The twist: the outbreak was already fading by then. The lasting win was the method: count cases, see where they cluster, test an explanation. It became a founding story of epidemiology."
+    "Is the Caspian Sea actually a sea, or is it a giant lake? In international law, that single definition determines who controls trillions of dollars in offshore oil and natural gas.",
+    "Under the United Nations Convention on the Law of the Sea, maritime borders extend outward from coastlines into exclusive economic zones. If a body of water is classified as an inland lake, however, bordering nations must share its waters and seabed resources equally, giving states with tiny shorelines equal power.",
+    "After the Soviet Union collapsed, five bordering countries spent nearly thirty years arguing over the Caspian. In 2018, they compromised with a unique \"special legal status\"—treating the seabed as divided property while keeping surface waters open to all five nations."
    ],
    "qs": [
     [
-     "Before reading on tomorrow: what made Snow's argument persuasive?",
-     "The pattern. Deaths clustered around a specific water source, which bad air did not explain well."
+     "Why does the legal distinction between a sea and a lake matter to bordering nations?",
+     "A sea allows countries to claim exclusive economic zones based on coastline length, whereas a lake generally requires equal sharing among all border states."
     ]
    ],
    "src": []
@@ -76,37 +80,33 @@
   {
    "h": 13,
    "t": "News",
-   "title": "One narrow strait, a world of trouble",
+   "title": "US pilot rescued after jet crash in Hormuz",
    "body": [
-    "Background: war began with US and Israeli strikes on Iran on 28 February. Iran declared the Strait of Hormuz closed in early March, and the US blockaded Iranian ports from April.",
-    "Why you care: before the war about a fifth of the world's oil passed through it.",
-    "Now: it is not fully sealed, but traffic is a fraction of normal and ships are still being hit. Claims about who hit what often come from the warring sides, so treat them as claims."
+    "A US fighter jet went down in the strategic Strait of Hormuz, triggering a rapid emergency rescue operation that pulled the pilot from the water.",
+    "President Donald Trump confirmed the rescue, stating that the pilot \"is in great shape.\" Trump added that \"nobody knows exactly what happened to the plane,\" as the formal cause of the incident remains unconfirmed.",
+    "The Strait of Hormuz is a critical maritime chokepoint connecting the Persian Gulf with open oceans. A significant portion of the world's daily petroleum supply passes through this narrow corridor."
    ],
    "qs": [],
    "src": [
     [
-     "Middle East Monitor",
-     "https://www.middleeastmonitor.com/20261203-150-ships-targeted-26-killed-in-attacks-in-around-strait-of-hormuz"
-    ],
-    [
-     "Clash Report",
-     "https://clashreport.com/world/articles/strait-of-hormuz-explained-map-oil-flows-and-is-it-open-or-closed-jl7ny6fg5h"
+     "BBC: Pilot rescued after US fighter jet downed in Strait of Hormuz",
+     "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss"
     ]
    ]
   },
   {
    "h": 14,
    "t": "Recall",
-   "title": "Quick pull",
+   "title": "Midday check",
    "body": [],
    "qs": [
     [
-     "Where did John Snow's map point?",
-     "The Broad Street water pump."
+     "What geographic clue helped Dr. John Snow convince officials to shut down the Broad Street pump during London's 1854 cholera outbreak?",
+     "A map revealed that cholera deaths were clustered tightly around that specific pump rather than being evenly spread by bad air."
     ],
     [
-     "Roughly what share of world oil used the Strait of Hormuz before the war?",
-     "About a fifth."
+     "During his recent congressional testimony, roughly how many times did Nvidia CEO Jensen Huang say he did not recall or did not know?",
+     "More than 250 times (138 times \"I don't recall\" and 122 times \"I do not know\")."
     ]
    ],
    "src": []
@@ -114,16 +114,16 @@
   {
    "h": 15,
    "t": "Story",
-   "title": "The planes that didn't come back",
+   "title": "The execution that stood alone since 1945",
    "body": [
-    "In the Second World War, analysts studied where returning bombers had bullet holes. The tempting move: armour those spots.",
-    "The statistician Abraham Wald saw the catch. These were the planes that survived. The places with few holes were likely where a hit stopped a plane from returning. (Popular retellings dress up the scene, but the reasoning is his.)",
-    "This is survivorship bias. You see it whenever advice comes only from winners."
+    "In late 1944, a 24-year-old American recruit named Eddie Slovik made a fatal miscalculation. Paralyzed by fear under artillery fire, he walked away from his infantry unit in France and signed a written confession, assuming he would receive a court-martial and sit out the rest of the war in prison.",
+    "Thousands of soldiers had deserted, and none had been executed in decades. But Slovik's court-martial arrived during the bloody, desperate fighting of the Battle of the Bulge. Supreme Allied Commander Dwight D. Eisenhower determined that desertion threatened army cohesion and refused clemency.",
+    "On January 31, 1945, Slovik faced a military firing squad in snowy eastern France. He became the only American soldier executed for desertion since the Civil War."
    ],
    "qs": [
     [
-     "A founder says dropping out made her rich. What is missing?",
-     "Everyone who dropped out and did not get rich."
+     "Why did General Eisenhower confirm the execution of Private Eddie Slovik in 1945?",
+     "To deter wartime desertion and preserve combat discipline during the Battle of the Bulge."
     ]
    ],
    "src": []
@@ -131,37 +131,33 @@
   {
    "h": 16,
    "t": "News",
-   "title": "A month above 2°C",
+   "title": "Former security adviser jailed over diaries",
    "body": [
-    "What happened: preliminary data from Europe's Copernicus service put November 2026 at 2.05°C above pre-industrial levels, the first month on record above 2°C.",
-    "Why: human-caused warming, with a very strong El Niño (a warm phase of the Pacific) adding heat on top.",
-    "Careful: the Paris Agreement's 2°C limit is about the long-term average. One month does not break it, and the figure may be revised."
+    "Former White House national security adviser John Bolton has been sentenced to six months in prison for mishandling classified material.",
+    "The criminal sentence followed evidence that Bolton shared personal diary entries containing notes from high-level intelligence briefings and confidential diplomatic meetings directly with his family members.",
+    "Classified material refers to government information restricted by law to safeguard national defense and foreign relations. Bolton, who previously advised Donald Trump before leaving the administration over policy disputes, had recorded his daily official encounters in detailed private journals."
    ],
    "qs": [],
    "src": [
     [
-     "AFP via Business Recorder",
-     "https://www.brecorder.com/news/40451850/world-crosses-2c-warming-threshold-in-november-for-first-time"
-    ],
-    [
-     "Nacionale",
-     "https://www.nacionale.com/en/articles/has-the-world-passed-2c-warming-november-2026-first-month-above-2c-paris-agreement"
+     "BBC: Ex-Trump adviser John Bolton jailed for mishandling classified material",
+     "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss"
     ]
    ]
   },
   {
    "h": 17,
    "t": "Recall",
-   "title": "Quick pull",
+   "title": "Afternoon check",
    "body": [],
    "qs": [
     [
-     "What is survivorship bias?",
-     "Judging from only the ones that made it through, and missing those that did not."
+     "What was Abraham Wald's key insight about armoring World War II bombers?",
+     "Reinforcing the parts of returning planes with bullet holes ignored survivorship bias; the planes hit in undamaged areas had crashed and never returned."
     ],
     [
-     "Does one month above 2°C break the Paris limit?",
-     "No. The limit refers to long-term warming."
+     "How did bordering countries ultimately resolve whether the Caspian was a sea or a lake in 2018?",
+     "They assigned it a unique \"special legal status\" that divided the seabed while keeping surface waters shared."
     ]
    ],
    "src": []
@@ -169,16 +165,16 @@
   {
    "h": 18,
    "t": "Story",
-   "title": "1973: when oil became a weapon",
+   "title": "The messy desk that saved 200 million lives",
    "body": [
-    "In October 1973, during a war between Israel and Arab states, Arab oil producers cut output and embargoed the US and some other countries.",
-    "By early 1974 the oil price had roughly quadrupled. Drivers queued for fuel, and many economies got high inflation and weak growth together, called stagflation.",
-    "The lesson: when energy is squeezed, the shock travels into almost every price."
+    "In September 1928, Scottish biologist Alexander Fleming returned to his untidy London laboratory after a family vacation. On a bench near an open window sat several glass petri dishes coated with deadly Staphylococcus bacteria.",
+    "One dish looked unusual. A stray spore of blue-green mold had contaminated the plate, and directly around the mold grew a pristine, clear ring: the bacterial colonies had ruptured and dissolved. The mold was secreting a compound that killed microbes without destroying animal cells.",
+    "Fleming dubbed the substance penicillin. It took another decade for other researchers to purify and mass-produce the mold's byproduct, creating the first effective modern antibiotic and revolutionizing human medicine."
    ],
    "qs": [
     [
-     "What is stagflation?",
-     "High inflation together with weak or no growth."
+     "What visual evidence alerted Alexander Fleming to penicillin's antibacterial properties?",
+     "A clear halo around the mold colony where the surrounding bacteria had been destroyed."
     ]
    ],
    "src": []
@@ -186,16 +182,16 @@
   {
    "h": 19,
    "t": "Recall",
-   "title": "Quick pull",
+   "title": "Evening check",
    "body": [],
    "qs": [
     [
-     "What happened to oil prices after the 1973 embargo?",
-     "They roughly quadrupled by early 1974."
+     "What economic term describes the painful combination of high inflation and stagnant economic growth?",
+     "Stagflation."
     ],
     [
-     "At 4% a year, how long to halve buying power?",
-     "About 18 years."
+     "Why was former US national security adviser John Bolton sentenced to six months in prison?",
+     "For mishandling classified material by sharing sensitive diary entries of high-level briefings with his family."
     ]
    ],
    "src": []
@@ -203,14 +199,16 @@
   {
    "h": 20,
    "t": "Connect",
-   "title": "Join the dots",
+   "title": "Chokepoints of water and silicon",
    "body": [
-    "A chain to hold on to: a squeezed oil route can raise energy costs, which pushes up inflation, which leads central banks to raise interest rates, which makes borrowing dearer."
+    "Global stability often depends on surprisingly fragile bottlenecks, whether carved into natural coastlines or etched onto microscopic silicon wafers.",
+    "Consider the Strait of Hormuz, where the recent downing of an American fighter jet underscored regional vulnerabilities. Roughly a fifth of the world's petroleum flows through this narrow waterway. If shipping halts there, energy markets worldwide immediately face shockwaves.",
+    "A comparable bottleneck governs advanced computing. Modern artificial intelligence relies on specialized chips designed by a tiny handful of corporations like Nvidia. Just as international trade requires safe passage through maritime straits, tomorrow's digital economy hinges on maintaining secure, open pathways for physical microchips."
    ],
    "qs": [
     [
-     "Say how 1973 and Hormuz today are alike, and one way they might differ.",
-     "Alike: supply of oil disrupted by conflict. Possible difference: 1973 was a deliberate producers' embargo; today ships are being blockaded and attacked at a chokepoint."
+     "In what way does the global supply of advanced microchips mirror a maritime strait?",
+     "Both serve as critical, concentrated bottlenecks where worldwide systems depend on narrow and vulnerable points of control."
     ]
    ],
    "src": []
@@ -218,20 +216,20 @@
   {
    "h": 21,
    "t": "Night recap",
-   "title": "Three before you sleep",
+   "title": "Night recap",
    "body": [],
    "qs": [
     [
-     "Why did Wald look where the holes were NOT?",
-     "Planes hit there probably did not return."
+     "What distinction does Eddie Slovik hold in modern American military history?",
+     "He was the only US soldier executed for desertion since the Civil War and the last American executed by a military firing squad."
     ],
     [
-     "Why might the ECB raise rates?",
-     "To bring inflation back toward its 2% target."
+     "How did Alexander Fleming accidentally stumble upon penicillin in 1928?",
+     "He observed that mold contaminating an untidy petri dish had dissolved the surrounding Staphylococcus bacteria."
     ],
     [
-     "Tell someone one thing from today in two sentences. Which did you pick?",
-     "Any card counts. Saying it aloud is the test."
+     "What happened to the US fighter jet that went down in the Strait of Hormuz?",
+     "The plane went down due to undetermined causes, but the pilot was successfully rescued and reported to be in great shape."
     ]
    ],
    "src": []

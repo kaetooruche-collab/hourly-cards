@@ -1,1 +1,51 @@
-[]
+[
+ {
+  "date": "2026-12-04",
+  "title": "Your money can shrink while it sits still",
+  "q": "At 6% inflation, how long until money loses about half its buying power?",
+  "a": "About 12 years (72 ÷ 6).",
+  "type": "Story"
+ },
+ {
+  "date": "2026-12-04",
+  "title": "Europe's prices: slower, still hot",
+  "q": "",
+  "a": "",
+  "type": "News"
+ },
+ {
+  "date": "2026-12-04",
+  "title": "The map that went after a water pump",
+  "q": "Before reading on tomorrow: what made Snow's argument persuasive?",
+  "a": "The pattern. Deaths clustered around a specific water source, which bad air did not explain well.",
+  "type": "Story"
+ },
+ {
+  "date": "2026-12-04",
+  "title": "One narrow strait, a world of trouble",
+  "q": "",
+  "a": "",
+  "type": "News"
+ },
+ {
+  "date": "2026-12-04",
+  "title": "The planes that didn't come back",
+  "q": "A founder says dropping out made her rich. What is missing?",
+  "a": "Everyone who dropped out and did not get rich.",
+  "type": "Story"
+ },
+ {
+  "date": "2026-12-04",
+  "title": "A month above 2°C",
+  "q": "",
+  "a": "",
+  "type": "News"
+ },
+ {
+  "date": "2026-12-04",
+  "title": "1973: when oil became a weapon",
+  "q": "What is stagflation?",
+  "a": "High inflation together with weak or no growth.",
+  "type": "Story"
+ }
+]
