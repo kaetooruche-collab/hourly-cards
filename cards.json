@@ -1,19 +1,18 @@
 {
- "date": "2026-12-05",
+ "date": "2026-12-06",
  "cards": [
   {
    "h": 9,
    "t": "Story",
-   "title": "Why bad money chases out the good",
+   "title": "The debt that nearly swallowed America",
    "body": [
-    "Imagine two silver coins in your pocket: one minted from pure silver, and another diluted with cheap copper. Which one do you hand to the shopkeeper, and which one stays tucked away at home?",
-    "Almost everyone spends the debased coin and hoards the pure one. This human instinct is known as Gresham’s Law: bad money drives out good. When a government decrees that two different coins carry the exact same face value, people quietly stash the coins containing real metal.",
-    "In sixteenth-century England, financier Thomas Gresham explained this phenomenon to Queen Elizabeth I after previous monarchs had clipped and melted currency. Whenever official money loses trust, genuine value retreats into private vaults."
+    "In 1790, the newly formed United States faced a staggering national debt from the Revolutionary War, threatening to tear the young republic apart before it truly began. Treasury Secretary Alexander Hamilton pushed a controversial plan for the federal government to assume the debts of all individual states, arguing that a shared burden would bind the states together and build national credit.",
+    "To win over opponents like Thomas Jefferson, Hamilton agreed to move the nation's capital to the South along the Potomac River. This political horse-trade created Washington, D.C., and established the country's financial credibility in global markets virtually overnight."
    ],
    "qs": [
     [
-     "What does Gresham's Law describe?",
-     "The economic principle that cheaper or debased currency tends to drive higher-value, pure currency out of circulation because people hoard the good money."
+     "What major compromise did Alexander Hamilton make to secure support for assuming state debts?",
+     "He agreed to relocate the nation's capital to the South along the Potomac River."
     ]
    ],
    "src": []
@@ -21,55 +20,31 @@
   {
    "h": 10,
    "t": "News",
-   "title": "Tech boss questioned over chips and secrets",
+   "title": "Wall Street goes all-night",
    "body": [
-    "Lawmakers in Washington subjected Nvidia chief executive Jensen Huang to nearly twelve hours of public and private questioning. Transcripts reveal that Huang said \"I don't recall\" 138 times and \"I do not know\" 122 times during the closed-door testimony.",
-    "Lawmakers pressed him over allegations that advanced artificial intelligence chips were smuggled into China, alongside questions touching on national security concerns. Export restrictions strictly limit sales of top-tier processors to protect critical technological infrastructure.",
-    "President Donald Trump defended the tech executive following the hearing. Trump labeled semiconductor chips \"the most powerful weapon in the world\" and asserted that Huang must be protected."
+    "Wall Street is officially stepping into the 24-hour economy. Five major US stock exchanges, including the tech-heavy Nasdaq, are launching round-the-clock share trading to capture global demand.",
+    "Proponents claim this shift offers unmatched flexibility for international investors, while critics and market watchers dispute whether continuous trading will actually improve liquidity or simply amplify late-night volatility during thin trading hours."
    ],
    "qs": [],
    "src": [
     [
-     "BBC: Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
-     "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss"
-    ],
-    [
-     "BBC: Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-     "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss"
-    ],
-    [
-     "BBC: Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-     "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss"
+     "BBC: Wall Street to launch all-night share trading",
+     "https://www.bbc.co.uk/news/articles/c94gnlype6g8o?at_medium=RSS&at_campaign=rss"
     ]
    ]
   },
   {
    "h": 11,
    "t": "Recall",
-   "title": "Morning check",
-   "body": [],
-   "qs": [
-    [
-     "At a 6% annual inflation rate, how long does it take for money to lose about half its purchasing power?",
-     "About 12 years (calculated using the Rule of 72: 72 ÷ 6)."
-    ],
-    [
-     "According to Gresham's Law, what happens when debased and pure coins share the same legal face value?",
-     "People hoard the pure coins and spend the debased ones, driving the higher-value currency out of daily circulation."
-    ]
-   ],
-   "src": []
-  },
-  {
-   "h": 12,
-   "t": "Story",
-   "title": "A sea that refused to be a lake",
+   "title": "Quick checks from recent days",
    "body": [
-    "Is the Caspian Sea actually a sea, or is it a giant lake? In international law, that single definition determines who controls trillions of dollars in offshore oil and natural gas.",
-    "Under the United Nations Convention on the Law of the Sea, maritime borders extend outward from coastlines into exclusive economic zones. If a body of water is classified as an inland lake, however, bordering nations must share its waters and seabed resources equally, giving states with tiny shorelines equal power.",
-    "After the Soviet Union collapsed, five bordering countries spent nearly thirty years arguing over the Caspian. In 2018, they compromised with a unique \"special legal status\"—treating the seabed as divided property while keeping surface waters open to all five nations."
+    "Let's check your memory on recent economic puzzles and global events."
    ],
    "qs": [
+    [
+     "At 6% inflation, how long until money loses about half its buying power?",
+     "About 12 years (72 ÷ 6)."
+    ],
     [
      "Why does the legal distinction between a sea and a lake matter to bordering nations?",
      "A sea allows countries to claim exclusive economic zones based on coastline length, whereas a lake generally requires equal sharing among all border states."
@@ -78,49 +53,57 @@
    "src": []
   },
   {
+   "h": 12,
+   "t": "Story",
+   "title": "The invisible thief of bank accounts",
+   "body": [
+    "Every time you leave cash sitting in a standard checking account, a silent operator chips away at its true worth through negative real interest rates. When inflation outpaces the interest your bank pays, your purchasing power shrinks even though the numerical balance stays the same.",
+    "This stealthy wealth transfer has forced millions of savers to look for alternative vehicles, such as high-yield accounts or short-term government bonds, just to stand still."
+   ],
+   "qs": [
+    [
+     "What economic condition causes cash in a standard bank account to quietly lose purchasing power?",
+     "When inflation is higher than the interest rate paid by the bank (negative real interest rates)."
+    ]
+   ],
+   "src": []
+  },
+  {
    "h": 13,
    "t": "News",
-   "title": "US pilot rescued after jet crash in Hormuz",
+   "title": "Nvidia boss grilled on Capitol Hill",
    "body": [
-    "A US fighter jet went down in the strategic Strait of Hormuz, triggering a rapid emergency rescue operation that pulled the pilot from the water.",
-    "President Donald Trump confirmed the rescue, stating that the pilot \"is in great shape.\" Trump added that \"nobody knows exactly what happened to the plane,\" as the formal cause of the incident remains unconfirmed.",
-    "The Strait of Hormuz is a critical maritime chokepoint connecting the Persian Gulf with open oceans. A significant portion of the world's daily petroleum supply passes through this narrow corridor."
+    "Nvidia CEO Jensen Huang faced intense questioning during nearly 12 hours of closed-door testimony in Washington regarding advanced computer chips and market competition. Transcripts reveal Huang responded with phrases like \"I don't recall\" or \"I do not know\" more than 250 times.",
+    "The high-stakes hearings highlight growing congressional scrutiny over Big Tech dominance in artificial intelligence infrastructure, as lawmakers prepare for shifts in political control."
    ],
    "qs": [],
    "src": [
     [
-     "BBC: Pilot rescued after US fighter jet downed in Strait of Hormuz",
-     "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss"
+     "BBC: Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
+     "https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss"
+    ],
+    [
+     "BBC: Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
+     "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss"
+    ],
+    [
+     "BBC: The biggest revelations of Jensen Huang's week in Washington",
+     "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss"
     ]
    ]
   },
   {
    "h": 14,
    "t": "Recall",
-   "title": "Midday check",
-   "body": [],
-   "qs": [
-    [
-     "What geographic clue helped Dr. John Snow convince officials to shut down the Broad Street pump during London's 1854 cholera outbreak?",
-     "A map revealed that cholera deaths were clustered tightly around that specific pump rather than being evenly spread by bad air."
-    ],
-    [
-     "During his recent congressional testimony, roughly how many times did Nvidia CEO Jensen Huang say he did not recall or did not know?",
-     "More than 250 times (138 times \"I don't recall\" and 122 times \"I do not know\")."
-    ]
-   ],
-   "src": []
-  },
-  {
-   "h": 15,
-   "t": "Story",
-   "title": "The execution that stood alone since 1945",
+   "title": "Checking yesterday and last week",
    "body": [
-    "In late 1944, a 24-year-old American recruit named Eddie Slovik made a fatal miscalculation. Paralyzed by fear under artillery fire, he walked away from his infantry unit in France and signed a written confession, assuming he would receive a court-martial and sit out the rest of the war in prison.",
-    "Thousands of soldiers had deserted, and none had been executed in decades. But Slovik's court-martial arrived during the bloody, desperate fighting of the Battle of the Bulge. Supreme Allied Commander Dwight D. Eisenhower determined that desertion threatened army cohesion and refused clemency.",
-    "On January 31, 1945, Slovik faced a military firing squad in snowy eastern France. He became the only American soldier executed for desertion since the Civil War."
+    "A quick review of recent historical stories and legal news."
    ],
    "qs": [
+    [
+     "What economic principle does Gresham's Law describe?",
+     "The tendency of cheaper or debased currency to drive higher-value currency out of circulation as people hoard the good money."
+    ],
     [
      "Why did General Eisenhower confirm the execution of Private Eddie Slovik in 1945?",
      "To deter wartime desertion and preserve combat discipline during the Battle of the Bulge."
@@ -129,35 +112,56 @@
    "src": []
   },
   {
+   "h": 15,
+   "t": "Story",
+   "title": "The map that stopped an epidemic",
+   "body": [
+    "In 1854, a deadly cholera outbreak tore through London's Soho district, killing hundreds in days. At the time, scientists blamed \"miasma\" or bad air for spreading diseases.",
+    "A physician named John Snow refused to accept this dogma. By plotting every single death on a street map, he discovered a striking cluster around a public water pump on Broad Street. Removing the pump's handle stopped the outbreak, proving that waterborne pathogens, not bad air, were the true culprits."
+   ],
+   "qs": [
+    [
+     "What pattern on John Snow's map proved that cholera was waterborne rather than airborne?",
+     "Deaths clustered tightly around a specific public water pump rather than dispersing randomly with the wind."
+    ]
+   ],
+   "src": []
+  },
+  {
    "h": 16,
    "t": "News",
-   "title": "Former security adviser jailed over diaries",
+   "title": "Military execution carried out in Texas",
    "body": [
-    "Former White House national security adviser John Bolton has been sentenced to six months in prison for mishandling classified material.",
-    "The criminal sentence followed evidence that Bolton shared personal diary entries containing notes from high-level intelligence briefings and confidential diplomatic meetings directly with his family members.",
-    "Classified material refers to government information restricted by law to safeguard national defense and foreign relations. Bolton, who previously advised Donald Trump before leaving the administration over policy disputes, had recorded his daily official encounters in detailed private journals."
+    "The US military has carried out its first execution since 1961, executing Nidal Hasan by firing squad at Fort Hood in Texas. Hasan was convicted for the 2009 mass shooting that killed 13 unarmed personnel.",
+    "The execution followed a lengthy legal battle. Observers and journalists who witnessed the event noted it marks a rare and solemn milestone in modern American military justice."
    ],
    "qs": [],
    "src": [
     [
-     "BBC: Ex-Trump adviser John Bolton jailed for mishandling classified material",
-     "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss"
+     "BBC: US military executes Fort Hood attacker by firing squad",
+     "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss"
+    ],
+    [
+     "BBC: BBC speaks to journalist who witnessed Fort Hood firing squad execution",
+     "https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo?at_medium=RSS&at_campaign=rss"
     ]
    ]
   },
   {
    "h": 17,
    "t": "Recall",
-   "title": "Afternoon check",
-   "body": [],
+   "title": "Flashback to recent news",
+   "body": [
+    "Testing your grasp of major headlines from earlier this week."
+   ],
    "qs": [
     [
-     "What was Abraham Wald's key insight about armoring World War II bombers?",
-     "Reinforcing the parts of returning planes with bullet holes ignored survivorship bias; the planes hit in undamaged areas had crashed and never returned."
+     "What unexpected economic data was reported for the US labor market ahead of the Federal Reserve rate decision?",
+     "A surprise drop of 6,000 jobs in November, whereas economists had expected an increase of 90,000."
     ],
     [
-     "How did bordering countries ultimately resolve whether the Caspian was a sea or a lake in 2018?",
-     "They assigned it a unique \"special legal status\" that divided the seabed while keeping surface waters shared."
+     "Why was former national security adviser John Bolton sentenced to prison?",
+     "For mishandling classified material by sharing diary entries covering high-level briefings and meetings."
     ]
    ],
    "src": []
@@ -165,16 +169,15 @@
   {
    "h": 18,
    "t": "Story",
-   "title": "The messy desk that saved 200 million lives",
+   "title": "When money lost all meaning",
    "body": [
-    "In September 1928, Scottish biologist Alexander Fleming returned to his untidy London laboratory after a family vacation. On a bench near an open window sat several glass petri dishes coated with deadly Staphylococcus bacteria.",
-    "One dish looked unusual. A stray spore of blue-green mold had contaminated the plate, and directly around the mold grew a pristine, clear ring: the bacterial colonies had ruptured and dissolved. The mold was secreting a compound that killed microbes without destroying animal cells.",
-    "Fleming dubbed the substance penicillin. It took another decade for other researchers to purify and mass-produce the mold's byproduct, creating the first effective modern antibiotic and revolutionizing human medicine."
+    "In 1923, Weimar Germany experienced hyperinflation so extreme that restaurant prices doubled while customers were eating their soup. People needed wheelbarrows just to carry enough paper banknotes to buy a loaf of bread.",
+    "This catastrophic collapse happened because the government printed endless money to pay off war debts and strike wages. It serves as history's ultimate reminder of what happens when central banks lose all fiscal discipline."
    ],
    "qs": [
     [
-     "What visual evidence alerted Alexander Fleming to penicillin's antibacterial properties?",
-     "A clear halo around the mold colony where the surrounding bacteria had been destroyed."
+     "What primary action by the German government triggered the extreme hyperinflation of 1923?",
+     "Printing endless amounts of paper money to cover debts and government expenses."
     ]
    ],
    "src": []
@@ -182,16 +185,18 @@
   {
    "h": 19,
    "t": "Recall",
-   "title": "Evening check",
-   "body": [],
+   "title": "Memory check: historical lessons",
+   "body": [
+    "A quick look back at foundational concepts we explored previously."
+   ],
    "qs": [
     [
-     "What economic term describes the painful combination of high inflation and stagnant economic growth?",
-     "Stagflation."
+     "What visual evidence alerted Alexander Fleming to penicillin's antibacterial properties?",
+     "A clear halo around the mold colony where the surrounding bacteria had been destroyed."
     ],
     [
-     "Why was former US national security adviser John Bolton sentenced to six months in prison?",
-     "For mishandling classified material by sharing sensitive diary entries of high-level briefings with his family."
+     "At 6% inflation, roughly how many years does it take for money to lose half its buying power?",
+     "About 12 years (using the Rule of 72: 72 divided by 6)."
     ]
    ],
    "src": []
@@ -199,16 +204,14 @@
   {
    "h": 20,
    "t": "Connect",
-   "title": "Chokepoints of water and silicon",
+   "title": "Connecting data streams",
    "body": [
-    "Global stability often depends on surprisingly fragile bottlenecks, whether carved into natural coastlines or etched onto microscopic silicon wafers.",
-    "Consider the Strait of Hormuz, where the recent downing of an American fighter jet underscored regional vulnerabilities. Roughly a fifth of the world's petroleum flows through this narrow waterway. If shipping halts there, energy markets worldwide immediately face shockwaves.",
-    "A comparable bottleneck governs advanced computing. Modern artificial intelligence relies on specialized chips designed by a tiny handful of corporations like Nvidia. Just as international trade requires safe passage through maritime straits, tomorrow's digital economy hinges on maintaining secure, open pathways for physical microchips."
+    "Consider how modern financial infrastructure intersects with political oversight: as Wall Street pushes toward 24-hour trading to satisfy global market demands, tech executives like Nvidia's Jensen Huang face intense legislative grilling in Washington over chips, market power, and security. Both stories highlight how fast-moving technological and financial systems are slamming headfirst into traditional regulatory boundaries."
    ],
    "qs": [
     [
-     "In what way does the global supply of advanced microchips mirror a maritime strait?",
-     "Both serve as critical, concentrated bottlenecks where worldwide systems depend on narrow and vulnerable points of control."
+     "How do the expansion of 24-hour stock trading and the congressional scrutiny of Nvidia share a common theme?",
+     "Both represent modern, high-speed economic juggernauts colliding with traditional regulatory and political oversight."
     ]
    ],
    "src": []
@@ -217,19 +220,21 @@
    "h": 21,
    "t": "Night recap",
    "title": "Night recap",
-   "body": [],
+   "body": [
+    "Let's lock in three key takeaways from today before you rest."
+   ],
    "qs": [
     [
-     "What distinction does Eddie Slovik hold in modern American military history?",
-     "He was the only US soldier executed for desertion since the Civil War and the last American executed by a military firing squad."
+     "What structural shift are five major US stock exchanges introducing to capture global investor demand?",
+     "Round-the-clock, all-night share trading."
     ],
     [
-     "How did Alexander Fleming accidentally stumble upon penicillin in 1928?",
-     "He observed that mold contaminating an untidy petri dish had dissolved the surrounding Staphylococcus bacteria."
+     "Approximately how many times did Nvidia CEO Jensen Huang say 'I don't recall' or 'I don't know' during his closed-door Capitol Hill testimony?",
+     "More than 250 times."
     ],
     [
-     "What happened to the US fighter jet that went down in the Strait of Hormuz?",
-     "The plane went down due to undetermined causes, but the pilot was successfully rescued and reported to be in great shape."
+     "What historic method of execution was recently used by the US military at Fort Hood for the first time since 1961?",
+     "A firing squad."
     ]
    ],
    "src": []

@@ -47,5 +47,54 @@
   "q": "What is stagflation?",
   "a": "High inflation together with weak or no growth.",
   "type": "Story"
+ },
+ {
+  "date": "2026-12-05",
+  "title": "Why bad money chases out the good",
+  "q": "What does Gresham's Law describe?",
+  "a": "The economic principle that cheaper or debased currency tends to drive higher-value, pure currency out of circulation because people hoard the good money.",
+  "type": "Story"
+ },
+ {
+  "date": "2026-12-05",
+  "title": "Tech boss questioned over chips and secrets",
+  "q": "",
+  "a": "",
+  "type": "News"
+ },
+ {
+  "date": "2026-12-05",
+  "title": "A sea that refused to be a lake",
+  "q": "Why does the legal distinction between a sea and a lake matter to bordering nations?",
+  "a": "A sea allows countries to claim exclusive economic zones based on coastline length, whereas a lake generally requires equal sharing among all border states.",
+  "type": "Story"
+ },
+ {
+  "date": "2026-12-05",
+  "title": "US pilot rescued after jet crash in Hormuz",
+  "q": "",
+  "a": "",
+  "type": "News"
+ },
+ {
+  "date": "2026-12-05",
+  "title": "The execution that stood alone since 1945",
+  "q": "Why did General Eisenhower confirm the execution of Private Eddie Slovik in 1945?",
+  "a": "To deter wartime desertion and preserve combat discipline during the Battle of the Bulge.",
+  "type": "Story"
+ },
+ {
+  "date": "2026-12-05",
+  "title": "Former security adviser jailed over diaries",
+  "q": "",
+  "a": "",
+  "type": "News"
+ },
+ {
+  "date": "2026-12-05",
+  "title": "The messy desk that saved 200 million lives",
+  "q": "What visual evidence alerted Alexander Fleming to penicillin's antibacterial properties?",
+  "a": "A clear halo around the mold colony where the surrounding bacteria had been destroyed.",
+  "type": "Story"
  }
 ]
