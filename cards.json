@@ -1,13 +1,14 @@
 {
- "date": "2026-12-06",
+ "date": "2026-12-07",
  "cards": [
   {
    "h": 9,
    "t": "Story",
    "title": "The debt that nearly swallowed America",
    "body": [
-    "In 1790, the newly formed United States faced a staggering national debt from the Revolutionary War, threatening to tear the young republic apart before it truly began. Treasury Secretary Alexander Hamilton pushed a controversial plan for the federal government to assume the debts of all individual states, arguing that a shared burden would bind the states together and build national credit.",
-    "To win over opponents like Thomas Jefferson, Hamilton agreed to move the nation's capital to the South along the Potomac River. This political horse-trade created Washington, D.C., and established the country's financial credibility in global markets virtually overnight."
+    "In 1790, the newly formed United States was drowning in war debt, and northern states were stuck with huge unpaid bills while southern states had paid theirs off. Treasury Secretary Alexander Hamilton proposed that the federal government take on all state debts to build national credit and unite the fractured young republic.",
+    "Naturally, the plan faced fierce opposition from southern lawmakers who felt cheated. Hamilton ultimately cut a legendary behind-the-scenes deal with Thomas Jefferson and James Madison: he agreed to move the nation's permanent capital south to the Potomac River in exchange for their votes on the debt plan.",
+    "What major compromise did Alexander Hamilton make to secure support for assuming state debts?"
    ],
    "qs": [
     [
@@ -20,34 +21,39 @@
   {
    "h": 10,
    "t": "News",
-   "title": "Wall Street goes all-night",
+   "title": "Friendly fire near Hormuz",
    "body": [
-    "Wall Street is officially stepping into the 24-hour economy. Five major US stock exchanges, including the tech-heavy Nasdaq, are launching round-the-clock share trading to capture global demand.",
-    "Proponents claim this shift offers unmatched flexibility for international investors, while critics and market watchers dispute whether continuous trading will actually improve liquidity or simply amplify late-night volatility during thin trading hours."
+    "The US military has confirmed that a fighter jet downed near the Strait of Hormuz was actually the result of a friendly fire incident. The F-16 jet was accidentally targeted by another US aircraft, forcing the pilot to eject safely before being rescued by a drone boat.",
+    "Background: The Strait of Hormuz is a vital and heavily patrolled maritime chokepoint connecting the Persian Gulf with the Gulf of Oman, where military tensions have frequently run high. Officials claimed the incident was an accident, though investigations are ongoing."
    ],
-   "qs": [],
+   "qs": [
+    [
+     "What happened to the US pilot whose jet was downed near Hormuz?",
+     "The pilot ejected safely, was picked up by a drone boat, and the incident was classified as friendly fire."
+    ]
+   ],
    "src": [
     [
-     "BBC: Wall Street to launch all-night share trading",
-     "https://www.bbc.co.uk/news/articles/c94gnlype6g8o?at_medium=RSS&at_campaign=rss"
+     "BBC: Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+     "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss"
     ]
    ]
   },
   {
    "h": 11,
    "t": "Recall",
-   "title": "Quick checks from recent days",
+   "title": "Recall: Debt, Chokepoints, and Floods",
    "body": [
-    "Let's check your memory on recent economic puzzles and global events."
+    "Let's test your memory on recent economic and historical concepts before moving forward."
    ],
    "qs": [
     [
-     "At 6% inflation, how long until money loses about half its buying power?",
-     "About 12 years (72 ÷ 6)."
+     "What major compromise did Alexander Hamilton make to secure support for assuming state debts?",
+     "He agreed to relocate the nation's capital to the South along the Potomac River."
     ],
     [
-     "Why does the legal distinction between a sea and a lake matter to bordering nations?",
-     "A sea allows countries to claim exclusive economic zones based on coastline length, whereas a lake generally requires equal sharing among all border states."
+     "What did John Snow's famous map of Soho prove about the 1854 cholera outbreak?",
+     "That deaths clustered around a specific public water pump rather than spreading through bad air."
     ]
    ],
    "src": []
@@ -55,15 +61,16 @@
   {
    "h": 12,
    "t": "Story",
-   "title": "The invisible thief of bank accounts",
+   "title": "When money lost all meaning",
    "body": [
-    "Every time you leave cash sitting in a standard checking account, a silent operator chips away at its true worth through negative real interest rates. When inflation outpaces the interest your bank pays, your purchasing power shrinks even though the numerical balance stays the same.",
-    "This stealthy wealth transfer has forced millions of savers to look for alternative vehicles, such as high-yield accounts or short-term government bonds, just to stand still."
+    "In 1923, Weimar Germany experienced hyperinflation so severe that people needed wheelbarrows just to carry enough paper money to buy a loaf of bread. Prices doubled every few days, wiping out life savings and turning the middle class into paupers overnight.",
+    "This economic catastrophe happened because the German government printed endless amounts of paper money to pay off massive war debts and cover public expenses. When a government creates money out of thin air without economic growth to back it, currency quickly loses its value.",
+    "What primary action by the German government triggered the extreme hyperinflation of 1923?"
    ],
    "qs": [
     [
-     "What economic condition causes cash in a standard bank account to quietly lose purchasing power?",
-     "When inflation is higher than the interest rate paid by the bank (negative real interest rates)."
+     "What primary action by the German government triggered the extreme hyperinflation of 1923?",
+     "Printing endless amounts of paper money to cover debts and government expenses."
     ]
    ],
    "src": []
@@ -71,42 +78,47 @@
   {
    "h": 13,
    "t": "News",
-   "title": "Nvidia boss grilled on Capitol Hill",
+   "title": "Wall Street goes all-night",
    "body": [
-    "Nvidia CEO Jensen Huang faced intense questioning during nearly 12 hours of closed-door testimony in Washington regarding advanced computer chips and market competition. Transcripts reveal Huang responded with phrases like \"I don't recall\" or \"I do not know\" more than 250 times.",
-    "The high-stakes hearings highlight growing congressional scrutiny over Big Tech dominance in artificial intelligence infrastructure, as lawmakers prepare for shifts in political control."
+    "Major stock exchanges in the United States, including the tech-heavy Nasdaq, have officially launched round-the-clock share trading. Investors in key Asian financial hubs can now trade US shares easily during their own daytime working hours.",
+    "Background: Traditional US stock markets operated on fixed daytime schedules for centuries. Proponents claim 23-hour trading increases global market access, while critics warn it could amplify volatility and strain financial oversight."
    ],
-   "qs": [],
+   "qs": [
+    [
+     "Which major US stock exchange is involved in the new 23-hour trading schedule?",
+     "The Nasdaq (among others)."
+    ]
+   ],
    "src": [
     [
-     "BBC: Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
-     "https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss"
+     "BBC: New 23-hour-a-day Wall Street trading kicks off",
+     "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss"
     ],
     [
-     "BBC: Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
-     "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss"
+     "BBC: New 23-hour-a-day Wall Street trading kicks off",
+     "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss"
     ],
     [
-     "BBC: The biggest revelations of Jensen Huang's week in Washington",
-     "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss"
+     "BBC: Wall Street to launch all-night share trading",
+     "https://www.bbc.co.uk/news/articles/c94gnlype6g8o?at_medium=RSS&at_campaign=rss"
     ]
    ]
   },
   {
    "h": 14,
    "t": "Recall",
-   "title": "Checking yesterday and last week",
+   "title": "Recall: Hyperinflation and Markets",
    "body": [
-    "A quick review of recent historical stories and legal news."
+    "Keep those economic gears turning with a look back at currency disasters and trading rules."
    ],
    "qs": [
     [
-     "What economic principle does Gresham's Law describe?",
-     "The tendency of cheaper or debased currency to drive higher-value currency out of circulation as people hoard the good money."
+     "What primary action by the German government triggered the extreme hyperinflation of 1923?",
+     "Printing endless amounts of paper money to cover debts and government expenses."
     ],
     [
-     "Why did General Eisenhower confirm the execution of Private Eddie Slovik in 1945?",
-     "To deter wartime desertion and preserve combat discipline during the Battle of the Bulge."
+     "What economic condition causes cash in a standard bank account to quietly lose purchasing power?",
+     "When inflation is higher than the interest rate paid by the bank (negative real interest rates)."
     ]
    ],
    "src": []
@@ -116,8 +128,9 @@
    "t": "Story",
    "title": "The map that stopped an epidemic",
    "body": [
-    "In 1854, a deadly cholera outbreak tore through London's Soho district, killing hundreds in days. At the time, scientists blamed \"miasma\" or bad air for spreading diseases.",
-    "A physician named John Snow refused to accept this dogma. By plotting every single death on a street map, he discovered a striking cluster around a public water pump on Broad Street. Removing the pump's handle stopped the outbreak, proving that waterborne pathogens, not bad air, were the true culprits."
+    "In 1854, a brutal cholera outbreak struck London, killing hundreds in days. At the time, most scientists believed diseases spread through 'bad air' or miasma, but one brave physician named John Snow suspected water was the culprit.",
+    "Snow plotted every single death on a street map. The visual evidence was undeniable: fatalities clustered tightly around a single public water pump on Broad Street. Removing the pump handle halted the epidemic and revolutionized public health.",
+    "What pattern on John Snow's map proved that cholera was waterborne rather than airborne?"
    ],
    "qs": [
     [
@@ -130,38 +143,43 @@
   {
    "h": 16,
    "t": "News",
-   "title": "Military execution carried out in Texas",
+   "title": "OpenAI and government security ties",
    "body": [
-    "The US military has carried out its first execution since 1961, executing Nidal Hasan by firing squad at Fort Hood in Texas. Hasan was convicted for the 2009 mass shooting that killed 13 unarmed personnel.",
-    "The execution followed a lengthy legal battle. Observers and journalists who witnessed the event noted it marks a rare and solemn milestone in modern American military justice."
+    "OpenAI leadership has announced that the US government is seeking closer institutional ties with artificial intelligence firms to manage emerging security risks. This follows joint statements from OpenAI and Anthropic noting their models have successfully spotted flaws in security infrastructure.",
+    "Background: As advanced AI models become more powerful, lawmakers globally are debating how to balance innovation with rigorous oversight. Critics dispute whether voluntary partnerships are enough to prevent misuse, while tech executives warn against restrictive laws."
    ],
-   "qs": [],
+   "qs": [
+    [
+     "Why are AI firms like OpenAI and Anthropic working closer with the US government?",
+     "To address security risks after their models found flaws in security systems."
+    ]
+   ],
    "src": [
     [
-     "BBC: US military executes Fort Hood attacker by firing squad",
-     "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss"
+     "BBC: OpenAI boss says US government wants closer ties with AI firms over security risks",
+     "https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&at_campaign=rss"
     ],
     [
-     "BBC: BBC speaks to journalist who witnessed Fort Hood firing squad execution",
-     "https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo?at_medium=RSS&at_campaign=rss"
+     "BBC: OpenAI boss says US government wants closer ties with AI firms over security risks",
+     "https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&at_campaign=rss"
     ]
    ]
   },
   {
    "h": 17,
    "t": "Recall",
-   "title": "Flashback to recent news",
+   "title": "Recall: Public Health and Past Ideas",
    "body": [
-    "Testing your grasp of major headlines from earlier this week."
+    "Time to check your retention from earlier medical history and economic lessons."
    ],
    "qs": [
     [
-     "What unexpected economic data was reported for the US labor market ahead of the Federal Reserve rate decision?",
-     "A surprise drop of 6,000 jobs in November, whereas economists had expected an increase of 90,000."
+     "What pattern on John Snow's map proved that cholera was waterborne rather than airborne?",
+     "Deaths clustered tightly around a specific public water pump rather than dispersing randomly with the wind."
     ],
     [
-     "Why was former national security adviser John Bolton sentenced to prison?",
-     "For mishandling classified material by sharing diary entries covering high-level briefings and meetings."
+     "What visual evidence alerted Alexander Fleming to penicillin's antibacterial properties?",
+     "A clear halo around the mold colony where the surrounding bacteria had been destroyed."
     ]
    ],
    "src": []
@@ -169,15 +187,16 @@
   {
    "h": 18,
    "t": "Story",
-   "title": "When money lost all meaning",
+   "title": "Why bad money chases out the good",
    "body": [
-    "In 1923, Weimar Germany experienced hyperinflation so extreme that restaurant prices doubled while customers were eating their soup. People needed wheelbarrows just to carry enough paper banknotes to buy a loaf of bread.",
-    "This catastrophic collapse happened because the government printed endless money to pay off war debts and strike wages. It serves as history's ultimate reminder of what happens when central banks lose all fiscal discipline."
+    "Back in the 16th century, financier Sir Thomas Gresham popularized an observation that still rules economics: bad money drives out good. When a government circulates two forms of currency with equal face value—say, pure silver coins and debased copper-mixed coins—people will hoard the pure silver and spend the cheap copper.",
+    "The principle proves that whenever people are given a choice between holding a reliable store of value and an inferior one, they will quietly hoard the strong asset and pass the weaker one along to everyone else.",
+    "What does Gresham's Law describe?"
    ],
    "qs": [
     [
-     "What primary action by the German government triggered the extreme hyperinflation of 1923?",
-     "Printing endless amounts of paper money to cover debts and government expenses."
+     "What does Gresham's Law describe?",
+     "The economic principle that cheaper or debased currency tends to drive higher-value, pure currency out of circulation because people hoard the good money."
     ]
    ],
    "src": []
@@ -185,18 +204,18 @@
   {
    "h": 19,
    "t": "Recall",
-   "title": "Memory check: historical lessons",
+   "title": "Recall: Gresham's Law and Recent News",
    "body": [
-    "A quick look back at foundational concepts we explored previously."
+    "Test your grasp of economic theory and today's headlines."
    ],
    "qs": [
     [
-     "What visual evidence alerted Alexander Fleming to penicillin's antibacterial properties?",
-     "A clear halo around the mold colony where the surrounding bacteria had been destroyed."
+     "What does Gresham's Law describe?",
+     "The economic principle that cheaper or debased currency tends to drive higher-value, pure currency out of circulation because people hoard the good money."
     ],
     [
-     "At 6% inflation, roughly how many years does it take for money to lose half its buying power?",
-     "About 12 years (using the Rule of 72: 72 divided by 6)."
+     "What incident occurred regarding a US fighter jet near the Strait of Hormuz?",
+     "It was accidentally shot down in a friendly fire incident, and the pilot successfully ejected and was rescued."
     ]
    ],
    "src": []
@@ -204,14 +223,15 @@
   {
    "h": 20,
    "t": "Connect",
-   "title": "Connecting data streams",
+   "title": "Connect: The Price of Stability",
    "body": [
-    "Consider how modern financial infrastructure intersects with political oversight: as Wall Street pushes toward 24-hour trading to satisfy global market demands, tech executives like Nvidia's Jensen Huang face intense legislative grilling in Washington over chips, market power, and security. Both stories highlight how fast-moving technological and financial systems are slamming headfirst into traditional regulatory boundaries."
+    "We've looked at how hyperinflation destroys currency value and how central banks manage monetary systems. Think about the mechanics of money creation and market confidence.",
+    "What do hyperinflation and a lack of banking interest relative to inflation share in common regarding purchasing power?"
    ],
    "qs": [
     [
-     "How do the expansion of 24-hour stock trading and the congressional scrutiny of Nvidia share a common theme?",
-     "Both represent modern, high-speed economic juggernauts colliding with traditional regulatory and political oversight."
+     "What do hyperinflation and negative real interest rates share in common regarding purchasing power?",
+     "Both erode the real value of money, either rapidly through uncontrolled currency creation or gradually when inflation outpaces savings interest rates."
     ]
    ],
    "src": []
@@ -219,22 +239,22 @@
   {
    "h": 21,
    "t": "Night recap",
-   "title": "Night recap",
+   "title": "Night recap: Today's core takeaways",
    "body": [
-    "Let's lock in three key takeaways from today before you rest."
+    "Let's lock in your learning for the day with a final review of key stories and historical facts."
    ],
    "qs": [
     [
-     "What structural shift are five major US stock exchanges introducing to capture global investor demand?",
-     "Round-the-clock, all-night share trading."
+     "What major compromise did Alexander Hamilton make to secure support for assuming state debts?",
+     "He agreed to relocate the nation's capital to the South along the Potomac River."
     ],
     [
-     "Approximately how many times did Nvidia CEO Jensen Huang say 'I don't recall' or 'I don't know' during his closed-door Capitol Hill testimony?",
-     "More than 250 times."
+     "What primary action by the German government triggered the extreme hyperinflation of 1923?",
+     "Printing endless amounts of paper money to cover debts and government expenses."
     ],
     [
-     "What historic method of execution was recently used by the US military at Fort Hood for the first time since 1961?",
-     "A firing squad."
+     "What pattern on John Snow's map proved that cholera was waterborne rather than airborne?",
+     "Deaths clustered tightly around a specific public water pump rather than dispersing randomly with the wind."
     ]
    ],
    "src": []

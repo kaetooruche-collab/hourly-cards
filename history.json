@@ -96,5 +96,54 @@
   "q": "What visual evidence alerted Alexander Fleming to penicillin's antibacterial properties?",
   "a": "A clear halo around the mold colony where the surrounding bacteria had been destroyed.",
   "type": "Story"
+ },
+ {
+  "date": "2026-12-06",
+  "title": "The debt that nearly swallowed America",
+  "q": "What major compromise did Alexander Hamilton make to secure support for assuming state debts?",
+  "a": "He agreed to relocate the nation's capital to the South along the Potomac River.",
+  "type": "Story"
+ },
+ {
+  "date": "2026-12-06",
+  "title": "Wall Street goes all-night",
+  "q": "",
+  "a": "",
+  "type": "News"
+ },
+ {
+  "date": "2026-12-06",
+  "title": "The invisible thief of bank accounts",
+  "q": "What economic condition causes cash in a standard bank account to quietly lose purchasing power?",
+  "a": "When inflation is higher than the interest rate paid by the bank (negative real interest rates).",
+  "type": "Story"
+ },
+ {
+  "date": "2026-12-06",
+  "title": "Nvidia boss grilled on Capitol Hill",
+  "q": "",
+  "a": "",
+  "type": "News"
+ },
+ {
+  "date": "2026-12-06",
+  "title": "The map that stopped an epidemic",
+  "q": "What pattern on John Snow's map proved that cholera was waterborne rather than airborne?",
+  "a": "Deaths clustered tightly around a specific public water pump rather than dispersing randomly with the wind.",
+  "type": "Story"
+ },
+ {
+  "date": "2026-12-06",
+  "title": "Military execution carried out in Texas",
+  "q": "",
+  "a": "",
+  "type": "News"
+ },
+ {
+  "date": "2026-12-06",
+  "title": "When money lost all meaning",
+  "q": "What primary action by the German government triggered the extreme hyperinflation of 1923?",
+  "a": "Printing endless amounts of paper money to cover debts and government expenses.",
+  "type": "Story"
  }
 ]
