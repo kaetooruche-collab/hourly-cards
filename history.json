@@ -145,5 +145,54 @@
   "q": "What primary action by the German government triggered the extreme hyperinflation of 1923?",
   "a": "Printing endless amounts of paper money to cover debts and government expenses.",
   "type": "Story"
+ },
+ {
+  "date": "2026-12-07",
+  "title": "The debt that nearly swallowed America",
+  "q": "What major compromise did Alexander Hamilton make to secure support for assuming state debts?",
+  "a": "He agreed to relocate the nation's capital to the South along the Potomac River.",
+  "type": "Story"
+ },
+ {
+  "date": "2026-12-07",
+  "title": "Friendly fire near Hormuz",
+  "q": "What happened to the US pilot whose jet was downed near Hormuz?",
+  "a": "The pilot ejected safely, was picked up by a drone boat, and the incident was classified as friendly fire.",
+  "type": "News"
+ },
+ {
+  "date": "2026-12-07",
+  "title": "When money lost all meaning",
+  "q": "What primary action by the German government triggered the extreme hyperinflation of 1923?",
+  "a": "Printing endless amounts of paper money to cover debts and government expenses.",
+  "type": "Story"
+ },
+ {
+  "date": "2026-12-07",
+  "title": "Wall Street goes all-night",
+  "q": "Which major US stock exchange is involved in the new 23-hour trading schedule?",
+  "a": "The Nasdaq (among others).",
+  "type": "News"
+ },
+ {
+  "date": "2026-12-07",
+  "title": "The map that stopped an epidemic",
+  "q": "What pattern on John Snow's map proved that cholera was waterborne rather than airborne?",
+  "a": "Deaths clustered tightly around a specific public water pump rather than dispersing randomly with the wind.",
+  "type": "Story"
+ },
+ {
+  "date": "2026-12-07",
+  "title": "OpenAI and government security ties",
+  "q": "Why are AI firms like OpenAI and Anthropic working closer with the US government?",
+  "a": "To address security risks after their models found flaws in security systems.",
+  "type": "News"
+ },
+ {
+  "date": "2026-12-07",
+  "title": "Why bad money chases out the good",
+  "q": "What does Gresham's Law describe?",
+  "a": "The economic principle that cheaper or debased currency tends to drive higher-value, pure currency out of circulation because people hoard the good money.",
+  "type": "Story"
  }
 ]

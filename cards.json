@@ -1,19 +1,18 @@
 {
- "date": "2026-12-07",
+ "date": "2026-12-09",
  "cards": [
   {
    "h": 9,
    "t": "Story",
-   "title": "The debt that nearly swallowed America",
+   "title": "The island where money rests on the ocean floor",
    "body": [
-    "In 1790, the newly formed United States was drowning in war debt, and northern states were stuck with huge unpaid bills while southern states had paid theirs off. Treasury Secretary Alexander Hamilton proposed that the federal government take on all state debts to build national credit and unite the fractured young republic.",
-    "Naturally, the plan faced fierce opposition from southern lawmakers who felt cheated. Hamilton ultimately cut a legendary behind-the-scenes deal with Thomas Jefferson and James Madison: he agreed to move the nation's permanent capital south to the Potomac River in exchange for their votes on the debt plan.",
-    "What major compromise did Alexander Hamilton make to secure support for assuming state debts?"
+    "On the Micronesian island of Yap, traditional wealth was measured in \"rai\"—massive limestone discs up to twelve feet in diameter. Because these heavy stones had to be quarried hundreds of miles away in Palau and paddled back on canoes, moving them around Yap was difficult and dangerous.",
+    "Instead of physically moving the stones during transactions, islanders simply announced changes of ownership to the community. In one famous incident, a canoe crew lost a massive stone to the ocean floor during a storm. The survivors swore the stone was genuine, so the village agreed it still held value. For generations, that invisible sunken disc bought goods just like cash."
    ],
    "qs": [
     [
-     "What major compromise did Alexander Hamilton make to secure support for assuming state debts?",
-     "He agreed to relocate the nation's capital to the South along the Potomac River."
+     "What determined the purchasing power of a Yap rai stone even after it sank to the seabed?",
+     "Shared community consensus that acknowledged the stone existed and recognized who owned it."
     ]
    ],
    "src": []
@@ -21,39 +20,37 @@
   {
    "h": 10,
    "t": "News",
-   "title": "Friendly fire near Hormuz",
+   "title": "Houthi missile strikes Riyadh skyscraper",
    "body": [
-    "The US military has confirmed that a fighter jet downed near the Strait of Hormuz was actually the result of a friendly fire incident. The F-16 jet was accidentally targeted by another US aircraft, forcing the pilot to eject safely before being rescued by a drone boat.",
-    "Background: The Strait of Hormuz is a vital and heavily patrolled maritime chokepoint connecting the Persian Gulf with the Gulf of Oman, where military tensions have frequently run high. Officials claimed the incident was an accident, though investigations are ongoing."
+    "A projectile launched by Yemen's Houthi rebels struck a skyscraper in Riyadh, injuring at least 13 people, according to Saudi Arabian officials.",
+    "The Iran-backed Houthi movement had warned prior to the Tuesday night strike that it was preparing an attack against the Kingdom Tower in the Saudi capital. Emergency teams responded to the resulting damage in the city."
    ],
    "qs": [
     [
-     "What happened to the US pilot whose jet was downed near Hormuz?",
-     "The pilot ejected safely, was picked up by a drone boat, and the incident was classified as friendly fire."
+     "Which high-profile building did Houthi rebels target in Riyadh?",
+     "The Kingdom Tower skyscraper."
     ]
    ],
    "src": [
     [
-     "BBC: Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
-     "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss"
+     "BBC: Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
+     "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss"
     ]
    ]
   },
   {
    "h": 11,
    "t": "Recall",
-   "title": "Recall: Debt, Chokepoints, and Floods",
-   "body": [
-    "Let's test your memory on recent economic and historical concepts before moving forward."
-   ],
+   "title": "Recall: Stone money and German paper",
+   "body": [],
    "qs": [
     [
-     "What major compromise did Alexander Hamilton make to secure support for assuming state debts?",
-     "He agreed to relocate the nation's capital to the South along the Potomac River."
+     "How could an owner on the island of Yap spend a limestone rai stone that was lying on the ocean floor?",
+     "The community maintained a collective agreement recognizing the stone's existence and legal owner."
     ],
     [
-     "What did John Snow's famous map of Soho prove about the 1854 cholera outbreak?",
-     "That deaths clustered around a specific public water pump rather than spreading through bad air."
+     "What primary action by the German government triggered the extreme hyperinflation of 1923?",
+     "Printing vast amounts of unbacked paper currency to pay debts and government expenses."
     ]
    ],
    "src": []
@@ -61,16 +58,16 @@
   {
    "h": 12,
    "t": "Story",
-   "title": "When money lost all meaning",
+   "title": "The desert nobody wants to claim",
    "body": [
-    "In 1923, Weimar Germany experienced hyperinflation so severe that people needed wheelbarrows just to carry enough paper money to buy a loaf of bread. Prices doubled every few days, wiping out life savings and turning the middle class into paupers overnight.",
-    "This economic catastrophe happened because the German government printed endless amounts of paper money to pay off massive war debts and cover public expenses. When a government creates money out of thin air without economic growth to back it, currency quickly loses its value.",
-    "What primary action by the German government triggered the extreme hyperinflation of 1923?"
+    "Tucked between Egypt and Sudan lies Bir Tawil, an 800-square-mile patch of barren sand that neither country claims. It is one of the only habitable zones on Earth classified as terra nullius—land belonging to no sovereign state.",
+    "This geopolitical oddity comes from two conflicting colonial maps. An 1899 British treaty drew a straight border granting Bir Tawil to Egypt, while a 1902 administrative adjustment reassigned it to Sudan.",
+    "Crucially, the 1902 map also awarded Egypt the far richer, coastal Hala'ib Triangle. Because claiming Bir Tawil under one treaty means legally surrendering Hala'ib under the other, both Cairo and Khartoum officially reject sovereignty over Bir Tawil."
    ],
    "qs": [
     [
-     "What primary action by the German government triggered the extreme hyperinflation of 1923?",
-     "Printing endless amounts of paper money to cover debts and government expenses."
+     "Why do both Egypt and Sudan refuse to assert sovereignty over Bir Tawil?",
+     "Claiming Bir Tawil requires accepting a boundary map that forfeits their claim to the more valuable coastal Hala'ib Triangle."
     ]
    ],
    "src": []
@@ -78,47 +75,37 @@
   {
    "h": 13,
    "t": "News",
-   "title": "Wall Street goes all-night",
+   "title": "Australia issues first fine under teen social media ban",
    "body": [
-    "Major stock exchanges in the United States, including the tech-heavy Nasdaq, have officially launched round-the-clock share trading. Investors in key Asian financial hubs can now trade US shares easily during their own daytime working hours.",
-    "Background: Traditional US stock markets operated on fixed daytime schedules for centuries. Proponents claim 23-hour trading increases global market access, while critics warn it could amplify volatility and strain financial oversight."
+    "TikTok has become the first platform penalized under Australia's newly enacted social media restrictions for minors. Regulators levied a fine of £184,000 against the video app.",
+    "The Australian government accused TikTok of breaching statutory rules designed to block children under the age of 16 from holding accounts. The penalty marks the initial enforcement action under the country's youth digital media legislation."
    ],
    "qs": [
     [
-     "Which major US stock exchange is involved in the new 23-hour trading schedule?",
-     "The Nasdaq (among others)."
+     "Why was TikTok fined £184,000 by Australian authorities?",
+     "For breaching restrictions barring users under the age of 16 from using the platform."
     ]
    ],
    "src": [
     [
-     "BBC: New 23-hour-a-day Wall Street trading kicks off",
-     "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss"
-    ],
-    [
-     "BBC: New 23-hour-a-day Wall Street trading kicks off",
-     "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss"
-    ],
-    [
-     "BBC: Wall Street to launch all-night share trading",
-     "https://www.bbc.co.uk/news/articles/c94gnlype6g8o?at_medium=RSS&at_campaign=rss"
+     "BBC: TikTok first company to be fined under Australia's social media ban",
+     "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss"
     ]
    ]
   },
   {
    "h": 14,
    "t": "Recall",
-   "title": "Recall: Hyperinflation and Markets",
-   "body": [
-    "Keep those economic gears turning with a look back at currency disasters and trading rules."
-   ],
+   "title": "Recall: Desert borders and capital deals",
+   "body": [],
    "qs": [
     [
-     "What primary action by the German government triggered the extreme hyperinflation of 1923?",
-     "Printing endless amounts of paper money to cover debts and government expenses."
+     "Why does Bir Tawil remain unclaimed by either of its bordering nations?",
+     "Because claiming it would invalidate their respective legal arguments for owning the resource-rich Hala'ib Triangle."
     ],
     [
-     "What economic condition causes cash in a standard bank account to quietly lose purchasing power?",
-     "When inflation is higher than the interest rate paid by the bank (negative real interest rates)."
+     "What major political compromise did Alexander Hamilton make to secure support for federal assumption of state debts?",
+     "He agreed to relocate the permanent national capital southward along the Potomac River."
     ]
    ],
    "src": []
@@ -126,16 +113,16 @@
   {
    "h": 15,
    "t": "Story",
-   "title": "The map that stopped an epidemic",
+   "title": "The secret milling machines that quieted Soviet submarines",
    "body": [
-    "In 1854, a brutal cholera outbreak struck London, killing hundreds in days. At the time, most scientists believed diseases spread through 'bad air' or miasma, but one brave physician named John Snow suspected water was the culprit.",
-    "Snow plotted every single death on a street map. The visual evidence was undeniable: fatalities clustered tightly around a single public water pump on Broad Street. Removing the pump handle halted the epidemic and revolutionized public health.",
-    "What pattern on John Snow's map proved that cholera was waterborne rather than airborne?"
+    "In the early 1980s, the US Navy discovered a terrifying shift: Soviet nuclear submarines had suddenly become whisper-quiet, slipping past NATO sonar barriers without detection.",
+    "Intelligence tracking soon uncovered the cause. Japan's Toshiba Machine and Norway's Kongsberg Våpenfabrikk had secretly sold computerized multi-axis milling machines to the Soviet Union. These high-precision tools enabled Soviet naval yards to carve propeller blades with microscopic accuracy.",
+    "The resulting blades eliminated cavitation—the noisy formation and collapse of vapor bubbles in turbulent water. The sale shattered Cold War export controls and triggered widespread international penalties."
    ],
    "qs": [
     [
-     "What pattern on John Snow's map proved that cholera was waterborne rather than airborne?",
-     "Deaths clustered tightly around a specific public water pump rather than dispersing randomly with the wind."
+     "How did illicitly acquired milling machines help Soviet submarines evade Western sonar?",
+     "They carved propellers with such precision that they eliminated cavitation noise in the water."
     ]
    ],
    "src": []
@@ -143,43 +130,41 @@
   {
    "h": 16,
    "t": "News",
-   "title": "OpenAI and government security ties",
+   "title": "Executive charged with diverting billions in AI chips to China",
    "body": [
-    "OpenAI leadership has announced that the US government is seeking closer institutional ties with artificial intelligence firms to manage emerging security risks. This follows joint statements from OpenAI and Anthropic noting their models have successfully spotted flaws in security infrastructure.",
-    "Background: As advanced AI models become more powerful, lawmakers globally are debating how to balance innovation with rigorous oversight. Critics dispute whether voluntary partnerships are enough to prevent misuse, while tech executives warn against restrictive laws."
+    "An executive tied to Singapore-based technology firm Megaspeed has been charged with diverting billions of dollars worth of Nvidia computer chips to China.",
+    "Megaspeed has emerged as a central player in an expanding international controversy surrounding the distribution of Nvidia hardware. The charges follow strict trade curbs imposed by the United States to limit the flow of high-end artificial intelligence semiconductors to Chinese buyers over security concerns."
    ],
    "qs": [
     [
-     "Why are AI firms like OpenAI and Anthropic working closer with the US government?",
-     "To address security risks after their models found flaws in security systems."
+     "What criminal activity was the Megaspeed-linked executive charged with?",
+     "Diverting billions of dollars worth of advanced Nvidia AI chips to China."
     ]
    ],
    "src": [
     [
-     "BBC: OpenAI boss says US government wants closer ties with AI firms over security risks",
-     "https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&at_campaign=rss"
+     "BBC: Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+     "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss"
     ],
     [
-     "BBC: OpenAI boss says US government wants closer ties with AI firms over security risks",
-     "https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&at_campaign=rss"
+     "BBC: Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+     "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss"
     ]
    ]
   },
   {
    "h": 17,
    "t": "Recall",
-   "title": "Recall: Public Health and Past Ideas",
-   "body": [
-    "Time to check your retention from earlier medical history and economic lessons."
-   ],
+   "title": "Recall: Propeller noise and economic stagnation",
+   "body": [],
    "qs": [
     [
-     "What pattern on John Snow's map proved that cholera was waterborne rather than airborne?",
-     "Deaths clustered tightly around a specific public water pump rather than dispersing randomly with the wind."
+     "What acoustic phenomenon did Soviet shipbuilders eliminate using illegally imported Toshiba milling gear?",
+     "Cavitation noise caused by turbulent propeller blades."
     ],
     [
-     "What visual evidence alerted Alexander Fleming to penicillin's antibacterial properties?",
-     "A clear halo around the mold colony where the surrounding bacteria had been destroyed."
+     "What economic term describes the painful combination of high inflation alongside stagnant or negative growth?",
+     "Stagflation."
     ]
    ],
    "src": []
@@ -187,16 +172,16 @@
   {
    "h": 18,
    "t": "Story",
-   "title": "Why bad money chases out the good",
+   "title": "The ancient food that refuses to rot",
    "body": [
-    "Back in the 16th century, financier Sir Thomas Gresham popularized an observation that still rules economics: bad money drives out good. When a government circulates two forms of currency with equal face value—say, pure silver coins and debased copper-mixed coins—people will hoard the pure silver and spend the cheap copper.",
-    "The principle proves that whenever people are given a choice between holding a reliable store of value and an inferior one, they will quietly hoard the strong asset and pass the weaker one along to everyone else.",
-    "What does Gresham's Law describe?"
+    "When archaeologists unearthed 3,000-year-old tombs in Egypt, they found jars of preserved honey that remained completely unspoiled and safe to eat.",
+    "Honey survives millennia thanks to hostile biochemistry. Because it contains roughly 80 percent sugar and minimal water, it exerts intense osmotic pressure. When a bacterium lands in honey, water is violently pulled out of the microbe's cell walls, desiccating and destroying it.",
+    "In addition, worker bees introduce an enzyme called glucose oxidase. This enzyme breaks down sugars into trace amounts of hydrogen peroxide, creating a continuous chemical shield against microbial life."
    ],
    "qs": [
     [
-     "What does Gresham's Law describe?",
-     "The economic principle that cheaper or debased currency tends to drive higher-value, pure currency out of circulation because people hoard the good money."
+     "What cellular mechanism causes honey to kill invading bacteria?",
+     "Osmosis, which pulls moisture out of bacterial cells and rapidly dehydrates them."
     ]
    ],
    "src": []
@@ -204,18 +189,16 @@
   {
    "h": 19,
    "t": "Recall",
-   "title": "Recall: Gresham's Law and Recent News",
-   "body": [
-    "Test your grasp of economic theory and today's headlines."
-   ],
+   "title": "Recall: Tomb honey and bad money",
+   "body": [],
    "qs": [
     [
-     "What does Gresham's Law describe?",
-     "The economic principle that cheaper or debased currency tends to drive higher-value, pure currency out of circulation because people hoard the good money."
+     "What two primary factors allow honey to remain free of bacterial contamination for thousands of years?",
+     "Extreme osmotic dehydration from low water content and enzyme-produced hydrogen peroxide."
     ],
     [
-     "What incident occurred regarding a US fighter jet near the Strait of Hormuz?",
-     "It was accidentally shot down in a friendly fire incident, and the pilot successfully ejected and was rescued."
+     "What does Gresham's Law state regarding money in circulation?",
+     "Overvalued or debased currency tends to drive pure, higher-value currency out of circulation because people hoard the good money."
     ]
    ],
    "src": []
@@ -223,15 +206,15 @@
   {
    "h": 20,
    "t": "Connect",
-   "title": "Connect: The Price of Stability",
+   "title": "Choke points in the shadow of trade controls",
    "body": [
-    "We've looked at how hyperinflation destroys currency value and how central banks manage monetary systems. Think about the mechanics of money creation and market confidence.",
-    "What do hyperinflation and a lack of banking interest relative to inflation share in common regarding purchasing power?"
+    "Four decades ago, Moscow used third-party European and Japanese firms to sneak computerized milling tools past Western embargoes to build quiet submarines. Today, prosecutors allege Singaporean intermediaries diverted billions in restricted Nvidia processors to Chinese buyers.",
+    "Both episodes demonstrate the mechanics of technological choke points. Whenever a superpower attempts to guard military advantages by restricting advanced dual-use hardware, the prohibited technology becomes exceptionally lucrative, creating strong financial incentives for shell companies to exploit international loopholes."
    ],
    "qs": [
     [
-     "What do hyperinflation and negative real interest rates share in common regarding purchasing power?",
-     "Both erode the real value of money, either rapidly through uncontrolled currency creation or gradually when inflation outpaces savings interest rates."
+     "What structural vulnerability links the Cold War Toshiba scandal to current allegations against Megaspeed?",
+     "The reliance of embargoed nations on third-party foreign intermediaries to smuggle restricted high-tech hardware."
     ]
    ],
    "src": []
@@ -239,22 +222,20 @@
   {
    "h": 21,
    "t": "Night recap",
-   "title": "Night recap: Today's core takeaways",
-   "body": [
-    "Let's lock in your learning for the day with a final review of key stories and historical facts."
-   ],
+   "title": "Night recap: Today's core ideas",
+   "body": [],
    "qs": [
     [
-     "What major compromise did Alexander Hamilton make to secure support for assuming state debts?",
-     "He agreed to relocate the nation's capital to the South along the Potomac River."
+     "How did Yap villagers treat a massive limestone rai stone that sank to the bottom of the ocean?",
+     "They agreed it retained full value and allowed it to be spent through community consensus."
     ],
     [
-     "What primary action by the German government triggered the extreme hyperinflation of 1923?",
-     "Printing endless amounts of paper money to cover debts and government expenses."
+     "Under what legislation was TikTok fined £184,000 by Australia today?",
+     "A national ban prohibiting individuals under the age of 16 from using social media."
     ],
     [
-     "What pattern on John Snow's map proved that cholera was waterborne rather than airborne?",
-     "Deaths clustered tightly around a specific public water pump rather than dispersing randomly with the wind."
+     "What did an executive linked to the Singaporean company Megaspeed allegedly do with Nvidia processors?",
+     "Diverted billions of dollars worth of advanced AI chips to China in breach of trade restrictions."
     ]
    ],
    "src": []
