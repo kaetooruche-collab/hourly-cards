@@ -194,5 +194,54 @@
   "q": "What does Gresham's Law describe?",
   "a": "The economic principle that cheaper or debased currency tends to drive higher-value, pure currency out of circulation because people hoard the good money.",
   "type": "Story"
+ },
+ {
+  "date": "2026-12-09",
+  "title": "The island where money rests on the ocean floor",
+  "q": "What determined the purchasing power of a Yap rai stone even after it sank to the seabed?",
+  "a": "Shared community consensus that acknowledged the stone existed and recognized who owned it.",
+  "type": "Story"
+ },
+ {
+  "date": "2026-12-09",
+  "title": "Houthi missile strikes Riyadh skyscraper",
+  "q": "Which high-profile building did Houthi rebels target in Riyadh?",
+  "a": "The Kingdom Tower skyscraper.",
+  "type": "News"
+ },
+ {
+  "date": "2026-12-09",
+  "title": "The desert nobody wants to claim",
+  "q": "Why do both Egypt and Sudan refuse to assert sovereignty over Bir Tawil?",
+  "a": "Claiming Bir Tawil requires accepting a boundary map that forfeits their claim to the more valuable coastal Hala'ib Triangle.",
+  "type": "Story"
+ },
+ {
+  "date": "2026-12-09",
+  "title": "Australia issues first fine under teen social media ban",
+  "q": "Why was TikTok fined £184,000 by Australian authorities?",
+  "a": "For breaching restrictions barring users under the age of 16 from using the platform.",
+  "type": "News"
+ },
+ {
+  "date": "2026-12-09",
+  "title": "The secret milling machines that quieted Soviet submarines",
+  "q": "How did illicitly acquired milling machines help Soviet submarines evade Western sonar?",
+  "a": "They carved propellers with such precision that they eliminated cavitation noise in the water.",
+  "type": "Story"
+ },
+ {
+  "date": "2026-12-09",
+  "title": "Executive charged with diverting billions in AI chips to China",
+  "q": "What criminal activity was the Megaspeed-linked executive charged with?",
+  "a": "Diverting billions of dollars worth of advanced Nvidia AI chips to China.",
+  "type": "News"
+ },
+ {
+  "date": "2026-12-09",
+  "title": "The ancient food that refuses to rot",
+  "q": "What cellular mechanism causes honey to kill invading bacteria?",
+  "a": "Osmosis, which pulls moisture out of bacterial cells and rapidly dehydrates them.",
+  "type": "Story"
  }
 ]

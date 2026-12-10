@@ -1,15 +1,111 @@
 {
- "date": "2026-12-09",
+ "date": "2026-12-10",
  "cards": [
   {
    "h": 9,
    "t": "Story",
-   "title": "The island where money rests on the ocean floor",
+   "title": "The debt that nearly swallowed America",
    "body": [
-    "On the Micronesian island of Yap, traditional wealth was measured in \"rai\"—massive limestone discs up to twelve feet in diameter. Because these heavy stones had to be quarried hundreds of miles away in Palau and paddled back on canoes, moving them around Yap was difficult and dangerous.",
-    "Instead of physically moving the stones during transactions, islanders simply announced changes of ownership to the community. In one famous incident, a canoe crew lost a massive stone to the ocean floor during a storm. The survivors swore the stone was genuine, so the village agreed it still held value. For generations, that invisible sunken disc bought goods just like cash."
+    "After the American Revolutionary War, the newly formed United States was drowning in state and national debt. To fix this, Treasury Secretary Alexander Hamilton proposed that the federal government assume all the separate state debts, combining them into one massive national obligation.",
+    "This move infuriated southern states like Virginia, which had already paid off most of their own debts and did not want to pay for northern states' bills. Hamilton struck a clever political bargain: he agreed to move the nation's permanent capital from New York to the South along the Potomac River in exchange for southern votes on his debt plan."
    ],
    "qs": [
+    [
+     "What major compromise did Alexander Hamilton make to secure support for assuming state debts?",
+     "He agreed to relocate the nation's capital to the South along the Potomac River."
+    ]
+   ],
+   "src": []
+  },
+  {
+   "h": 10,
+   "t": "News",
+   "title": "US inflation steady at 3.7%",
+   "body": [
+    "Background: The United States Consumer Price Index measures the average change over time in the prices paid by urban consumers for a market basket of consumer goods and services.",
+    "US inflation held steady at 3.7% in November, buoyed by lower petrol prices that helped ease the pace of rising costs. It is claimed that price pressures are cooling in certain sectors, though housing and service costs remain sticky."
+   ],
+   "qs": [
+    [
+     "What was the US inflation rate in November?",
+     "3.7%."
+    ]
+   ],
+   "src": [
+    [
+     "BBC: US inflation steady at 3.7% - here's what is happening with prices",
+     "https://www.bbc.co.uk/news/articles/cwy8lx3pg4k2o?at_medium=RSS&at_campaign=rss"
+    ]
+   ]
+  },
+  {
+   "h": 11,
+   "t": "Recall",
+   "title": "Checking yesterday's prices and power",
+   "body": [
+    "Let's check your memory from the past few days. Think back to recent news and economic stories before moving forward."
+   ],
+   "qs": [
+    [
+     "What happened to the US pilot whose jet was downed near Hormuz?",
+     "The pilot ejected safely, was picked up by a drone boat, and the incident was classified as friendly fire."
+    ],
+    [
+     "Which major US stock exchange is involved in the new 23-hour trading schedule?",
+     "The Nasdaq (among others)."
+    ]
+   ],
+   "src": []
+  },
+  {
+   "h": 12,
+   "t": "Story",
+   "title": "When money lost all meaning",
+   "body": [
+    "In 1923, Germany experienced one of the most famous episodes of hyperinflation in history. A loaf of bread that cost one mark in 1918 cost over 200 billion marks by late 1923, forcing workers to be paid twice a day so they could rush out and buy food before prices doubled again.",
+    "The primary trigger was the Weimar government printing endless quantities of paper money to pay off massive war reparations and cover domestic expenses. When money loses its scarcity, it rapidly loses all purchasing power."
+   ],
+   "qs": [
+    [
+     "What primary action by the German government triggered the extreme hyperinflation of 1923?",
+     "Printing endless amounts of paper money to cover debts and government expenses."
+    ]
+   ],
+   "src": []
+  },
+  {
+   "h": 13,
+   "t": "News",
+   "title": "Federal Reserve hikes US interest rate",
+   "body": [
+    "Background: Central banks raise interest rates to cool down economic activity and tame rising prices by making borrowing more expensive.",
+    "The US Federal Reserve raised interest rates and signaled further increases for 2027. This move came despite sharp criticism from President Trump, who claimed higher rates are unfair and hinder the government's ability to manage its national debt."
+   ],
+   "qs": [
+    [
+     "What did the Federal Reserve do regarding interest rates despite criticism from President Trump?",
+     "It hiked US interest rates and signaled further rises likely in 2027."
+    ]
+   ],
+   "src": [
+    [
+     "BBC: Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+     "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss"
+    ]
+   ]
+  },
+  {
+   "h": 14,
+   "t": "Recall",
+   "title": "Checking older currency and map lessons",
+   "body": [
+    "Time to test your long-term memory across earlier economic and historical cards."
+   ],
+   "qs": [
+    [
+     "At 6% inflation, how long until money loses about half its buying power?",
+     "About 12 years (72 ÷ 6)."
+    ],
     [
      "What determined the purchasing power of a Yap rai stone even after it sank to the seabed?",
      "Shared community consensus that acknowledged the stone existed and recognized who owned it."
@@ -18,111 +114,17 @@
    "src": []
   },
   {
-   "h": 10,
-   "t": "News",
-   "title": "Houthi missile strikes Riyadh skyscraper",
-   "body": [
-    "A projectile launched by Yemen's Houthi rebels struck a skyscraper in Riyadh, injuring at least 13 people, according to Saudi Arabian officials.",
-    "The Iran-backed Houthi movement had warned prior to the Tuesday night strike that it was preparing an attack against the Kingdom Tower in the Saudi capital. Emergency teams responded to the resulting damage in the city."
-   ],
-   "qs": [
-    [
-     "Which high-profile building did Houthi rebels target in Riyadh?",
-     "The Kingdom Tower skyscraper."
-    ]
-   ],
-   "src": [
-    [
-     "BBC: Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
-     "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss"
-    ]
-   ]
-  },
-  {
-   "h": 11,
-   "t": "Recall",
-   "title": "Recall: Stone money and German paper",
-   "body": [],
-   "qs": [
-    [
-     "How could an owner on the island of Yap spend a limestone rai stone that was lying on the ocean floor?",
-     "The community maintained a collective agreement recognizing the stone's existence and legal owner."
-    ],
-    [
-     "What primary action by the German government triggered the extreme hyperinflation of 1923?",
-     "Printing vast amounts of unbacked paper currency to pay debts and government expenses."
-    ]
-   ],
-   "src": []
-  },
-  {
-   "h": 12,
-   "t": "Story",
-   "title": "The desert nobody wants to claim",
-   "body": [
-    "Tucked between Egypt and Sudan lies Bir Tawil, an 800-square-mile patch of barren sand that neither country claims. It is one of the only habitable zones on Earth classified as terra nullius—land belonging to no sovereign state.",
-    "This geopolitical oddity comes from two conflicting colonial maps. An 1899 British treaty drew a straight border granting Bir Tawil to Egypt, while a 1902 administrative adjustment reassigned it to Sudan.",
-    "Crucially, the 1902 map also awarded Egypt the far richer, coastal Hala'ib Triangle. Because claiming Bir Tawil under one treaty means legally surrendering Hala'ib under the other, both Cairo and Khartoum officially reject sovereignty over Bir Tawil."
-   ],
-   "qs": [
-    [
-     "Why do both Egypt and Sudan refuse to assert sovereignty over Bir Tawil?",
-     "Claiming Bir Tawil requires accepting a boundary map that forfeits their claim to the more valuable coastal Hala'ib Triangle."
-    ]
-   ],
-   "src": []
-  },
-  {
-   "h": 13,
-   "t": "News",
-   "title": "Australia issues first fine under teen social media ban",
-   "body": [
-    "TikTok has become the first platform penalized under Australia's newly enacted social media restrictions for minors. Regulators levied a fine of £184,000 against the video app.",
-    "The Australian government accused TikTok of breaching statutory rules designed to block children under the age of 16 from holding accounts. The penalty marks the initial enforcement action under the country's youth digital media legislation."
-   ],
-   "qs": [
-    [
-     "Why was TikTok fined £184,000 by Australian authorities?",
-     "For breaching restrictions barring users under the age of 16 from using the platform."
-    ]
-   ],
-   "src": [
-    [
-     "BBC: TikTok first company to be fined under Australia's social media ban",
-     "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss"
-    ]
-   ]
-  },
-  {
-   "h": 14,
-   "t": "Recall",
-   "title": "Recall: Desert borders and capital deals",
-   "body": [],
-   "qs": [
-    [
-     "Why does Bir Tawil remain unclaimed by either of its bordering nations?",
-     "Because claiming it would invalidate their respective legal arguments for owning the resource-rich Hala'ib Triangle."
-    ],
-    [
-     "What major political compromise did Alexander Hamilton make to secure support for federal assumption of state debts?",
-     "He agreed to relocate the permanent national capital southward along the Potomac River."
-    ]
-   ],
-   "src": []
-  },
-  {
    "h": 15,
    "t": "Story",
-   "title": "The secret milling machines that quieted Soviet submarines",
+   "title": "The map that stopped an epidemic",
    "body": [
-    "In the early 1980s, the US Navy discovered a terrifying shift: Soviet nuclear submarines had suddenly become whisper-quiet, slipping past NATO sonar barriers without detection.",
-    "Intelligence tracking soon uncovered the cause. Japan's Toshiba Machine and Norway's Kongsberg Våpenfabrikk had secretly sold computerized multi-axis milling machines to the Soviet Union. These high-precision tools enabled Soviet naval yards to carve propeller blades with microscopic accuracy.",
-    "The resulting blades eliminated cavitation—the noisy formation and collapse of vapor bubbles in turbulent water. The sale shattered Cold War export controls and triggered widespread international penalties."
+    "In 1854, a brutal cholera outbreak struck London, and medical orthodoxy insisted the disease spread through 'miasma' or bad air. A physician named John Snow doubted this theory and decided to map every single death around Soho.",
+    "His map revealed a startling pattern: deaths were clustered tightly around a public water pump on Broad Street rather than dispersing randomly with the wind. Removing the pump handle halted the outbreak, proving cholera was waterborne and laying the foundation for modern epidemiology."
    ],
    "qs": [
     [
-     "How did illicitly acquired milling machines help Soviet submarines evade Western sonar?",
-     "They carved propellers with such precision that they eliminated cavitation noise in the water."
+     "What pattern on John Snow's map proved that cholera was waterborne rather than airborne?",
+     "Deaths clustered tightly around a specific public water pump rather than dispersing randomly with the wind."
     ]
    ],
    "src": []
@@ -130,41 +132,39 @@
   {
    "h": 16,
    "t": "News",
-   "title": "Executive charged with diverting billions in AI chips to China",
+   "title": "2027 'virtually certain' to be world's hottest",
    "body": [
-    "An executive tied to Singapore-based technology firm Megaspeed has been charged with diverting billions of dollars worth of Nvidia computer chips to China.",
-    "Megaspeed has emerged as a central player in an expanding international controversy surrounding the distribution of Nvidia hardware. The charges follow strict trade curbs imposed by the United States to limit the flow of high-end artificial intelligence semiconductors to Chinese buyers over security concerns."
+    "Background: El Niño is a naturally occurring climate pattern characterized by warmer-than-average ocean surface temperatures in the central and eastern tropical Pacific.",
+    "The UK Met Office announced that 2027 is 'virtually certain' to be the hottest year on record worldwide. Scientists claim that the warming boost from a powerful El Niño stacked on top of human-induced climate change will drive global temperatures to unprecedented levels."
    ],
    "qs": [
     [
-     "What criminal activity was the Megaspeed-linked executive charged with?",
-     "Diverting billions of dollars worth of advanced Nvidia AI chips to China."
+     "Why is 2027 forecast to be the world's hottest year on record?",
+     "Because the warming effect of El Niño will stack on top of human-induced climate change."
     ]
    ],
    "src": [
     [
-     "BBC: Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
-     "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss"
-    ],
-    [
-     "BBC: Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
-     "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss"
+     "BBC: 2027 'virtually certain' to be world's hottest on record, says Met Office",
+     "https://www.bbc.co.uk/weather/articles/c95y1ez21rmjo?at_medium=RSS&at_campaign=rss"
     ]
    ]
   },
   {
    "h": 17,
    "t": "Recall",
-   "title": "Recall: Propeller noise and economic stagnation",
-   "body": [],
+   "title": "Checking recent headlines and ancient foods",
+   "body": [
+    "Let's see how well you retained recent news and historical facts from the past week."
+   ],
    "qs": [
     [
-     "What acoustic phenomenon did Soviet shipbuilders eliminate using illegally imported Toshiba milling gear?",
-     "Cavitation noise caused by turbulent propeller blades."
+     "Which high-profile building did Houthi rebels target in Riyadh?",
+     "The Kingdom Tower skyscraper."
     ],
     [
-     "What economic term describes the painful combination of high inflation alongside stagnant or negative growth?",
-     "Stagflation."
+     "What cellular mechanism causes honey to kill invading bacteria?",
+     "Osmosis, which pulls moisture out of bacterial cells and rapidly dehydrate them."
     ]
    ],
    "src": []
@@ -172,16 +172,15 @@
   {
    "h": 18,
    "t": "Story",
-   "title": "The ancient food that refuses to rot",
+   "title": "Why bad money chases out the good",
    "body": [
-    "When archaeologists unearthed 3,000-year-old tombs in Egypt, they found jars of preserved honey that remained completely unspoiled and safe to eat.",
-    "Honey survives millennia thanks to hostile biochemistry. Because it contains roughly 80 percent sugar and minimal water, it exerts intense osmotic pressure. When a bacterium lands in honey, water is violently pulled out of the microbe's cell walls, desiccating and destroying it.",
-    "In addition, worker bees introduce an enzyme called glucose oxidase. This enzyme breaks down sugars into trace amounts of hydrogen peroxide, creating a continuous chemical shield against microbial life."
+    "In 16th-century England, financier Thomas Gresham popularized an economic observation: bad money drives out good money. When a government officially values two coins at the same face value, but one contains less precious metal than the other, citizens quickly catch on.",
+    "People hoard the pure, heavy coins (the good money) and spend the debased, clipped coins (the bad money) at shops. Consequently, the pure coins vanish from circulation, leaving only the inferior currency behind in everyday trade."
    ],
    "qs": [
     [
-     "What cellular mechanism causes honey to kill invading bacteria?",
-     "Osmosis, which pulls moisture out of bacterial cells and rapidly dehydrates them."
+     "What does Gresham's Law describe?",
+     "The economic principle that cheaper or debased currency tends to drive higher-value, pure currency out of circulation because people hoard the good money."
     ]
    ],
    "src": []
@@ -189,16 +188,18 @@
   {
    "h": 19,
    "t": "Recall",
-   "title": "Recall: Tomb honey and bad money",
-   "body": [],
+   "title": "Checking your grasp of economic rules and borders",
+   "body": [
+    "Test your memory on economic principles and disputed geography from previous sessions."
+   ],
    "qs": [
     [
-     "What two primary factors allow honey to remain free of bacterial contamination for thousands of years?",
-     "Extreme osmotic dehydration from low water content and enzyme-produced hydrogen peroxide."
+     "Why do both Egypt and Sudan refuse to assert sovereignty over Bir Tawil?",
+     "Claiming Bir Tawil requires accepting a boundary map that forfeits their claim to the more valuable coastal Hala'ib Triangle."
     ],
     [
-     "What does Gresham's Law state regarding money in circulation?",
-     "Overvalued or debased currency tends to drive pure, higher-value currency out of circulation because people hoard the good money."
+     "What economic condition causes cash in a standard bank account to quietly lose purchasing power?",
+     "When inflation is higher than the interest rate paid by the bank (negative real interest rates)."
     ]
    ],
    "src": []
@@ -206,15 +207,14 @@
   {
    "h": 20,
    "t": "Connect",
-   "title": "Choke points in the shadow of trade controls",
+   "title": "Connecting monetary policy to physical value",
    "body": [
-    "Four decades ago, Moscow used third-party European and Japanese firms to sneak computerized milling tools past Western embargoes to build quiet submarines. Today, prosecutors allege Singaporean intermediaries diverted billions in restricted Nvidia processors to Chinese buyers.",
-    "Both episodes demonstrate the mechanics of technological choke points. Whenever a superpower attempts to guard military advantages by restricting advanced dual-use hardware, the prohibited technology becomes exceptionally lucrative, creating strong financial incentives for shell companies to exploit international loopholes."
+    "Today we looked at central banks raising interest rates to combat inflation, and past cards explored how excessive money printing destroyed the German mark in 1923. Both ideas show how the perceived value of money relies heavily on trust, scarcity, and institutional discipline."
    ],
    "qs": [
     [
-     "What structural vulnerability links the Cold War Toshiba scandal to current allegations against Megaspeed?",
-     "The reliance of embargoed nations on third-party foreign intermediaries to smuggle restricted high-tech hardware."
+     "How do high interest rates set by a central bank theoretically affect the purchasing power of money in an economy?",
+     "They make borrowing more expensive and slow down economic activity, which typically helps curb inflation and protect the currency's purchasing power."
     ]
    ],
    "src": []
@@ -222,20 +222,22 @@
   {
    "h": 21,
    "t": "Night recap",
-   "title": "Night recap: Today's core ideas",
-   "body": [],
+   "title": "Night recap",
+   "body": [
+    "Let's lock in everything you explored today before you log off."
+   ],
    "qs": [
     [
-     "How did Yap villagers treat a massive limestone rai stone that sank to the bottom of the ocean?",
-     "They agreed it retained full value and allowed it to be spent through community consensus."
+     "What was the US inflation rate reported for November?",
+     "3.7%."
     ],
     [
-     "Under what legislation was TikTok fined £184,000 by Australia today?",
-     "A national ban prohibiting individuals under the age of 16 from using social media."
+     "According to the UK Met Office, why is 2027 forecast to be the hottest year on record?",
+     "Because of an El Niño climate pattern stacking on top of human-induced climate change."
     ],
     [
-     "What did an executive linked to the Singaporean company Megaspeed allegedly do with Nvidia processors?",
-     "Diverted billions of dollars worth of advanced AI chips to China in breach of trade restrictions."
+     "What did the US Federal Reserve do to interest rates despite political pressure?",
+     "It hiked interest rates and signaled further rises for 2027."
     ]
    ],
    "src": []
