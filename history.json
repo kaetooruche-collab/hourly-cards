@@ -243,5 +243,54 @@
   "q": "What cellular mechanism causes honey to kill invading bacteria?",
   "a": "Osmosis, which pulls moisture out of bacterial cells and rapidly dehydrates them.",
   "type": "Story"
+ },
+ {
+  "date": "2026-12-10",
+  "title": "The debt that nearly swallowed America",
+  "q": "What major compromise did Alexander Hamilton make to secure support for assuming state debts?",
+  "a": "He agreed to relocate the nation's capital to the South along the Potomac River.",
+  "type": "Story"
+ },
+ {
+  "date": "2026-12-10",
+  "title": "US inflation steady at 3.7%",
+  "q": "What was the US inflation rate in November?",
+  "a": "3.7%.",
+  "type": "News"
+ },
+ {
+  "date": "2026-12-10",
+  "title": "When money lost all meaning",
+  "q": "What primary action by the German government triggered the extreme hyperinflation of 1923?",
+  "a": "Printing endless amounts of paper money to cover debts and government expenses.",
+  "type": "Story"
+ },
+ {
+  "date": "2026-12-10",
+  "title": "Federal Reserve hikes US interest rate",
+  "q": "What did the Federal Reserve do regarding interest rates despite criticism from President Trump?",
+  "a": "It hiked US interest rates and signaled further rises likely in 2027.",
+  "type": "News"
+ },
+ {
+  "date": "2026-12-10",
+  "title": "The map that stopped an epidemic",
+  "q": "What pattern on John Snow's map proved that cholera was waterborne rather than airborne?",
+  "a": "Deaths clustered tightly around a specific public water pump rather than dispersing randomly with the wind.",
+  "type": "Story"
+ },
+ {
+  "date": "2026-12-10",
+  "title": "2027 'virtually certain' to be world's hottest",
+  "q": "Why is 2027 forecast to be the world's hottest year on record?",
+  "a": "Because the warming effect of El Niño will stack on top of human-induced climate change.",
+  "type": "News"
+ },
+ {
+  "date": "2026-12-10",
+  "title": "Why bad money chases out the good",
+  "q": "What does Gresham's Law describe?",
+  "a": "The economic principle that cheaper or debased currency tends to drive higher-value, pure currency out of circulation because people hoard the good money.",
+  "type": "Story"
  }
 ]

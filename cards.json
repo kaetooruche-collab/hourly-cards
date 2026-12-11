@@ -1,18 +1,19 @@
 {
- "date": "2026-12-10",
+ "date": "2026-12-11",
  "cards": [
   {
    "h": 9,
    "t": "Story",
-   "title": "The debt that nearly swallowed America",
+   "title": "The Scottish gambler who broke France's economy",
    "body": [
-    "After the American Revolutionary War, the newly formed United States was drowning in state and national debt. To fix this, Treasury Secretary Alexander Hamilton proposed that the federal government assume all the separate state debts, combining them into one massive national obligation.",
-    "This move infuriated southern states like Virginia, which had already paid off most of their own debts and did not want to pay for northern states' bills. Hamilton struck a clever political bargain: he agreed to move the nation's permanent capital from New York to the South along the Potomac River in exchange for southern votes on his debt plan."
+    "In 1716, Scottish adventurer John Law took charge of French finances. He convinced the royal treasury to replace heavy gold and silver coins with paper banknotes, backed by shares in his Mississippi Company, which held monopoly trading rights to French Louisiana.",
+    "Law hyped the Louisiana territory as a tropical paradise bursting with gold and emeralds, though it was largely uninhabitable marshland. French citizens rushed to buy shares, trading real estates and family heirlooms for paper certificates whose prices soared fifty-fold.",
+    "When suspicious investors eventually tried to cash out their astronomical paper gains into physical gold coin, the royal bank ran dry. The bubble burst in 1720, leaving France bankrupt and deeply distrustful of paper money for decades."
    ],
    "qs": [
     [
-     "What major compromise did Alexander Hamilton make to secure support for assuming state debts?",
-     "He agreed to relocate the nation's capital to the South along the Potomac River."
+     "What physical backing failed to materialize when Mississippi Company investors tried to cash in their shares?",
+     "Actual gold and silver coin, as the Louisiana territory was largely swamp rather than a treasure trove."
     ]
    ],
    "src": []
@@ -20,39 +21,44 @@
   {
    "h": 10,
    "t": "News",
-   "title": "US inflation steady at 3.7%",
+   "title": "New leadership in Israel as Netanyahu is ousted",
    "body": [
-    "Background: The United States Consumer Price Index measures the average change over time in the prices paid by urban consumers for a market basket of consumer goods and services.",
-    "US inflation held steady at 3.7% in November, buoyed by lower petrol prices that helped ease the pace of rising costs. It is claimed that price pressures are cooling in certain sectors, though housing and service costs remain sticky."
+    "United States President Donald Trump has formally congratulated Gadi Eisenkot on becoming Israel's new prime minister, inviting him to visit the White House. Eisenkot took office after a new governing coalition succeeded in ousting longtime leader Benjamin Netanyahu.",
+    "Netanyahu has publicly vowed to fight on against the political transition. Background: Netanyahu served as prime minister across multiple administrations over several decades, navigating deep domestic controversies and regional conflict.",
+    "The political shift in Jerusalem coincided with benchmark global crude oil prices dropping to their lowest level since August, as traders anticipated a potential cooling of hostilities across the Middle East."
    ],
    "qs": [
     [
-     "What was the US inflation rate in November?",
-     "3.7%."
+     "Who took office as Israel's new prime minister after ousting Benjamin Netanyahu?",
+     "Gadi Eisenkot."
     ]
    ],
    "src": [
     [
-     "BBC: US inflation steady at 3.7% - here's what is happening with prices",
-     "https://www.bbc.co.uk/news/articles/cwy8lx3pg4k2o?at_medium=RSS&at_campaign=rss"
+     "BBC: Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
+     "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss"
+    ],
+    [
+     "BBC: Oil price falls to lowest since August on US-Iran war peace hopes",
+     "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss"
     ]
    ]
   },
   {
    "h": 11,
    "t": "Recall",
-   "title": "Checking yesterday's prices and power",
+   "title": "Midday review: paper wealth and central banks",
    "body": [
-    "Let's check your memory from the past few days. Think back to recent news and economic stories before moving forward."
+    "Check what you have learned from today's opening cards and recent economic news."
    ],
    "qs": [
     [
-     "What happened to the US pilot whose jet was downed near Hormuz?",
-     "The pilot ejected safely, was picked up by a drone boat, and the incident was classified as friendly fire."
+     "What distant territory's supposedly vast wealth formed the basis of John Law's 1720 French investment bubble?",
+     "French Louisiana (or the Mississippi territory)."
     ],
     [
-     "Which major US stock exchange is involved in the new 23-hour trading schedule?",
-     "The Nasdaq (among others)."
+     "What action did the US Federal Reserve take regarding interest rates on December 10 despite presidential criticism?",
+     "It hiked US interest rates."
     ]
    ],
    "src": []
@@ -60,15 +66,16 @@
   {
    "h": 12,
    "t": "Story",
-   "title": "When money lost all meaning",
+   "title": "The border drawn in just five weeks",
    "body": [
-    "In 1923, Germany experienced one of the most famous episodes of hyperinflation in history. A loaf of bread that cost one mark in 1918 cost over 200 billion marks by late 1923, forcing workers to be paid twice a day so they could rush out and buy food before prices doubled again.",
-    "The primary trigger was the Weimar government printing endless quantities of paper money to pay off massive war reparations and cover domestic expenses. When money loses its scarcity, it rapidly loses all purchasing power."
+    "In July 1947, British lawyer Sir Cyril Radcliffe arrived in India with a staggering task: draw a 4,500-kilometer boundary carving British India into two independent nations, India and Pakistan. He had never set foot in Asia and was given just forty days to finish.",
+    "Working in intense summer heat with outdated census data, Radcliffe tried to balance religious majorities while bisecting irrigation canals, rail lines, and entire villages. British authorities intentionally chose an outsider, believing complete unfamiliarity would guarantee strict impartiality.",
+    "When the Radcliffe Line was revealed, chaos followed. Up to fifteen million people fled across the newly minted borders, and communal violence claimed hundreds of thousands of lives. Radcliffe refused his 40,000-rupee fee and burned his notes before boarding a boat home."
    ],
    "qs": [
     [
-     "What primary action by the German government triggered the extreme hyperinflation of 1923?",
-     "Printing endless amounts of paper money to cover debts and government expenses."
+     "Why was British lawyer Cyril Radcliffe chosen to draw the partition border dividing India and Pakistan?",
+     "Because he had never visited India, which authorities believed would make him impartial."
     ]
    ],
    "src": []
@@ -76,39 +83,40 @@
   {
    "h": 13,
    "t": "News",
-   "title": "Federal Reserve hikes US interest rate",
+   "title": "Cyclone Kaani triggers disaster declaration in Maldives",
    "body": [
-    "Background: Central banks raise interest rates to cool down economic activity and tame rising prices by making borrowing more expensive.",
-    "The US Federal Reserve raised interest rates and signaled further increases for 2027. This move came despite sharp criticism from President Trump, who claimed higher rates are unfair and hinder the government's ability to manage its national debt."
+    "The Maldives has declared a state of national disaster as Cyclone Kaani swept across the low-lying island chain, bringing destructive storm surges, gale-force winds, and torrential rain.",
+    "The tropical cyclone struck the Maldives shortly after dumping heavy rain that caused severe flooding across neighboring Sri Lanka. Background: The Maldives is composed of roughly 1,200 coral atolls, making it the lowest-lying nation on Earth and unusually vulnerable to sea-level rises and oceanic storms.",
+    "Government officials and disaster management personnel deployed emergency response teams across vulnerable southern atolls to assist displaced residents and reinforce coastal barriers."
    ],
    "qs": [
     [
-     "What did the Federal Reserve do regarding interest rates despite criticism from President Trump?",
-     "It hiked US interest rates and signaled further rises likely in 2027."
+     "Which tropical storm prompted the Maldives to declare a state of national disaster?",
+     "Cyclone Kaani."
     ]
    ],
    "src": [
     [
-     "BBC: Federal Reserve hikes US interest rate and signals further rises likely in 2027",
-     "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss"
+     "BBC: Cyclone lashes Maldives after triggering floods in Sri Lanka",
+     "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss"
     ]
    ]
   },
   {
    "h": 14,
    "t": "Recall",
-   "title": "Checking older currency and map lessons",
+   "title": "Afternoon review: disputed borders and unclaimed lands",
    "body": [
-    "Time to test your long-term memory across earlier economic and historical cards."
+    "Test your grasp of territorial demarcations and historical frontiers."
    ],
    "qs": [
     [
-     "At 6% inflation, how long until money loses about half its buying power?",
-     "About 12 years (72 ÷ 6)."
+     "Roughly how long was Cyril Radcliffe given to draw the partition borders of India and Pakistan in 1947?",
+     "Forty days (or about five weeks)."
     ],
     [
-     "What determined the purchasing power of a Yap rai stone even after it sank to the seabed?",
-     "Shared community consensus that acknowledged the stone existed and recognized who owned it."
+     "Why do both Egypt and Sudan refuse to assert sovereignty over the desert territory of Bir Tawil?",
+     "Claiming Bir Tawil requires accepting a border map that forfeits their claim to the more valuable coastal Hala'ib Triangle."
     ]
    ],
    "src": []
@@ -116,15 +124,16 @@
   {
    "h": 15,
    "t": "Story",
-   "title": "The map that stopped an epidemic",
+   "title": "The secret club forged by wartime codes",
    "body": [
-    "In 1854, a brutal cholera outbreak struck London, and medical orthodoxy insisted the disease spread through 'miasma' or bad air. A physician named John Snow doubted this theory and decided to map every single death around Soho.",
-    "His map revealed a startling pattern: deaths were clustered tightly around a public water pump on Broad Street rather than dispersing randomly with the wind. Removing the pump handle halted the outbreak, proving cholera was waterborne and laying the foundation for modern epidemiology."
+    "During the Second World War, British and American mathematicians gathered at Bletchley Park to break encrypted Nazi radio transmissions. Their breakthrough intelligence sharing proved so vital that in 1946, Washington and London codified the partnership into an enduring treaty, soon adding Canada, Australia, and New Zealand.",
+    "The pact created the \"Five Eyes\" alliance. Member countries pledged not to spy on one another and agreed to divide global surveillance, sharing raw intercepted data.",
+    "Because Ottawa had direct access to massive British and American foreign espionage networks, Canadian leaders decided they did not need an overseas spy agency of their own, relying instead on allied intelligence for decades."
    ],
    "qs": [
     [
-     "What pattern on John Snow's map proved that cholera was waterborne rather than airborne?",
-     "Deaths clustered tightly around a specific public water pump rather than dispersing randomly with the wind."
+     "What is the name of the postwar intelligence alliance formed between Britain, the United States, Canada, Australia, and New Zealand?",
+     "The Five Eyes alliance."
     ]
    ],
    "src": []
@@ -132,39 +141,40 @@
   {
    "h": 16,
    "t": "News",
-   "title": "2027 'virtually certain' to be world's hottest",
+   "title": "Canada reveals covert effort to launch foreign spy agency",
    "body": [
-    "Background: El Niño is a naturally occurring climate pattern characterized by warmer-than-average ocean surface temperatures in the central and eastern tropical Pacific.",
-    "The UK Met Office announced that 2027 is 'virtually certain' to be the hottest year on record worldwide. Scientists claim that the warming boost from a powerful El Niño stacked on top of human-induced climate change will drive global temperatures to unprecedented levels."
+    "Canada has been working behind closed doors to establish its first dedicated foreign espionage agency, according to public remarks by Mark Carney. The move would give Ottawa overseas intelligence capabilities akin to the American CIA or the British Secret Intelligence Service, known as MI6.",
+    "Currently, Canada stands as the sole member of the Group of Seven (G7) major industrialized economies without a dedicated foreign spy branch. For decades, the nation has depended almost exclusively on intelligence provided by Western allies.",
+    "Policy debates have centered on whether to expand Canada's existing domestic intelligence agency, CSIS, or to build an independent overseas human-intelligence agency from scratch."
    ],
    "qs": [
     [
-     "Why is 2027 forecast to be the world's hottest year on record?",
-     "Because the warming effect of El Niño will stack on top of human-induced climate change."
+     "Canada is currently the only member of which international group lacking a dedicated foreign spy agency?",
+     "The Group of Seven (G7)."
     ]
    ],
    "src": [
     [
-     "BBC: 2027 'virtually certain' to be world's hottest on record, says Met Office",
-     "https://www.bbc.co.uk/weather/articles/c95y1ez21rmjo?at_medium=RSS&at_campaign=rss"
+     "BBC: Canada has been quietly building its first ever foreign spy service, Carney says",
+     "https://www.bbc.co.uk/news/articles/cmqj51yddq10o?at_medium=RSS&at_campaign=rss"
     ]
    ]
   },
   {
    "h": 17,
    "t": "Recall",
-   "title": "Checking recent headlines and ancient foods",
+   "title": "Evening review: intelligence and inflation rules",
    "body": [
-    "Let's see how well you retained recent news and historical facts from the past week."
+    "Recall today's intelligence history alongside past financial math."
    ],
    "qs": [
     [
-     "Which high-profile building did Houthi rebels target in Riyadh?",
-     "The Kingdom Tower skyscraper."
+     "Where did British and American codebreakers initially forge the intelligence-sharing partnership that became Five Eyes?",
+     "Bletchley Park."
     ],
     [
-     "What cellular mechanism causes honey to kill invading bacteria?",
-     "Osmosis, which pulls moisture out of bacterial cells and rapidly dehydrate them."
+     "Under the Rule of 72, roughly how many years does it take for money to lose half its buying power at 6% annual inflation?",
+     "About 12 years (72 divided by 6)."
     ]
    ],
    "src": []
@@ -172,15 +182,16 @@
   {
    "h": 18,
    "t": "Story",
-   "title": "Why bad money chases out the good",
+   "title": "The doctor who was mocked for washing his hands",
    "body": [
-    "In 16th-century England, financier Thomas Gresham popularized an economic observation: bad money drives out good money. When a government officially values two coins at the same face value, but one contains less precious metal than the other, citizens quickly catch on.",
-    "People hoard the pure, heavy coins (the good money) and spend the debased, clipped coins (the bad money) at shops. Consequently, the pure coins vanish from circulation, leaving only the inferior currency behind in everyday trade."
+    "In 1847, Hungarian physician Ignaz Semmelweis observed a grim anomaly at Vienna General Hospital. Mothers delivering babies in the clinic staffed by doctors and medical students were dying of childbed fever at triple the rate of mothers cared for by midwives.",
+    "Semmelweis discovered that doctors frequently walked straight from performing autopsies in the morgue into delivery rooms without washing. He deduced that physicians were carrying invisible \"cadaverous particles\" directly into laboring patients.",
+    "He instituted mandatory handwashing with a chlorinated lime solution. Maternity ward death rates collapsed from 18% to under 2%. Yet Europe's medical establishment felt insulted by the claim that gentlemen's hands could be unclean, dismissing his work and destroying his career."
    ],
    "qs": [
     [
-     "What does Gresham's Law describe?",
-     "The economic principle that cheaper or debased currency tends to drive higher-value, pure currency out of circulation because people hoard the good money."
+     "What hygiene procedure did Ignaz Semmelweis introduce to dramatically reduce maternity ward death rates in Vienna?",
+     "Washing hands and surgical instruments in a chlorinated lime solution."
     ]
    ],
    "src": []
@@ -188,18 +199,18 @@
   {
    "h": 19,
    "t": "Recall",
-   "title": "Checking your grasp of economic rules and borders",
+   "title": "Late review: invisible particles and natural preservation",
    "body": [
-    "Test your memory on economic principles and disputed geography from previous sessions."
+    "Check your understanding of microscopic processes and medical history."
    ],
    "qs": [
     [
-     "Why do both Egypt and Sudan refuse to assert sovereignty over Bir Tawil?",
-     "Claiming Bir Tawil requires accepting a boundary map that forfeits their claim to the more valuable coastal Hala'ib Triangle."
+     "What did Ignaz Semmelweis deduce doctors were carrying on their hands from autopsy tables into maternity wards?",
+     "\"Cadaverous particles\" (infectious matter from cadavers)."
     ],
     [
-     "What economic condition causes cash in a standard bank account to quietly lose purchasing power?",
-     "When inflation is higher than the interest rate paid by the bank (negative real interest rates)."
+     "What biological process enables raw honey to kill invading bacteria by drawing moisture out of microbial cells?",
+     "Osmosis."
     ]
    ],
    "src": []
@@ -207,14 +218,16 @@
   {
    "h": 20,
    "t": "Connect",
-   "title": "Connecting monetary policy to physical value",
+   "title": "Connect: The hidden danger of borrowed eyes",
    "body": [
-    "Today we looked at central banks raising interest rates to combat inflation, and past cards explored how excessive money printing destroyed the German mark in 1923. Both ideas show how the perceived value of money relies heavily on trust, scarcity, and institutional discipline."
+    "When nations lack firsthand observation, critical decisions end up resting on borrowed assumptions. In 1947, Sir Cyril Radcliffe had to partition India using secondhand census reports and colonial maps, without ever examining the ground himself.",
+    "Similarly, Canada spent decades relying on the Five Eyes alliance for foreign intelligence rather than running its own overseas espionage network. In both cases, relying on external sources meant accepting blind spots where foreign partners chose not to look.",
+    "Whether drawing borders through populated valleys or safeguarding modern state security, outsourcing basic observation limits a government's ability to verify reality for itself."
    ],
    "qs": [
     [
-     "How do high interest rates set by a central bank theoretically affect the purchasing power of money in an economy?",
-     "They make borrowing more expensive and slow down economic activity, which typically helps curb inflation and protect the currency's purchasing power."
+     "What structural risk links Cyril Radcliffe's boundary work in 1947 with Canada's traditional reliance on allied intelligence?",
+     "The danger of blind spots caused by relying on external, secondhand information rather than independent, firsthand observation."
     ]
    ],
    "src": []
@@ -222,22 +235,22 @@
   {
    "h": 21,
    "t": "Night recap",
-   "title": "Night recap",
+   "title": "Night recap: Leaders, storms, and rising heat",
    "body": [
-    "Let's lock in everything you explored today before you log off."
+    "Finish your day by reviewing key news developments and climate projections."
    ],
    "qs": [
     [
-     "What was the US inflation rate reported for November?",
-     "3.7%."
+     "Who replaced Benjamin Netanyahu as prime minister of Israel?",
+     "Gadi Eisenkot."
     ],
     [
-     "According to the UK Met Office, why is 2027 forecast to be the hottest year on record?",
-     "Because of an El Niño climate pattern stacking on top of human-induced climate change."
+     "Which low-lying island nation declared a state of national disaster ahead of Cyclone Kaani?",
+     "The Maldives."
     ],
     [
-     "What did the US Federal Reserve do to interest rates despite political pressure?",
-     "It hiked interest rates and signaled further rises for 2027."
+     "Why do climate forecasters predict that 2027 is virtually certain to become the hottest year on record?",
+     "Because the warming effects of El Niño will stack on top of baseline human-induced climate change."
     ]
    ],
    "src": []
