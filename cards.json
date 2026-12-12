@@ -1,14 +1,70 @@
 {
- "date": "2026-12-11",
+ "date": "2026-12-12",
  "cards": [
   {
    "h": 9,
    "t": "Story",
+   "title": "The currency that used giant stone wheels",
+   "body": [
+    "Imagine using a heavy stone disk the size of a cart wheel as pocket change. On the remote Pacific island of Yap, inhabitants traded massive, intricately carved limestone wheels known as rai stones. Because moving these colossal tokens was practically impossible, they rarely changed physical locations when ownership shifted.\n\nInstead, the community relied on a shared verbal ledger. Everyone simply agreed on who owned which stone. If a giant rai sank to the ocean floor during transport by canoe, its economic value remained intact because the community consensus stayed unbroken. Our modern digital bank balances operate on the exact same invisible trust.\n\nWhat determined the purchasing power of a Yap rai stone even after it sank to the seabed?"
+   ],
+   "qs": [
+    [
+     "What determined the purchasing power of a Yap rai stone even after it sank to the seabed?",
+     "Shared community consensus that acknowledged the stone existed and recognized who owned it."
+    ]
+   ],
+   "src": []
+  },
+  {
+   "h": 10,
+   "t": "News",
+   "title": "Tragedy strikes a Serbian explosives facility",
+   "body": [
+    "A massive explosion at an explosives factory in Serbia has left at least 11 people dead and over 1,600 injured, according to local officials. Survivors described waking up to violent blasts that rocked nearby homes and shattered windows.\n\nLocal authorities have called the disaster a catastrophe as rescue teams search through the debris. Investigations are underway to determine what triggered the devastating detonation at the plant."
+   ],
+   "qs": [
+    [
+     "How many people were reported killed in the Serbian explosives factory blasts?",
+     "At least 11 people."
+    ]
+   ],
+   "src": [
+    [
+     "BBC: 'It's a catastrophe': Moment blast rips through Serbia explosives factory",
+     "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss"
+    ],
+    [
+     "BBC: Serbia explosion survivors describe waking to screams and blasts rocking homes",
+     "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss"
+    ]
+   ]
+  },
+  {
+   "h": 11,
+   "t": "Recall",
+   "title": "Checking your memory on recent facts",
+   "body": [
+    "Let's test what you've picked up over the last few days, looking back at recent events and economic concepts."
+   ],
+   "qs": [
+    [
+     "Which country is Canada currently the sole G7 member lacking a dedicated agency for?",
+     "A dedicated foreign spy agency."
+    ],
+    [
+     "What economic principle describes how cheaper currency drives out pure currency?",
+     "Gresham's Law."
+    ]
+   ],
+   "src": []
+  },
+  {
+   "h": 12,
+   "t": "Story",
    "title": "The Scottish gambler who broke France's economy",
    "body": [
-    "In 1716, Scottish adventurer John Law took charge of French finances. He convinced the royal treasury to replace heavy gold and silver coins with paper banknotes, backed by shares in his Mississippi Company, which held monopoly trading rights to French Louisiana.",
-    "Law hyped the Louisiana territory as a tropical paradise bursting with gold and emeralds, though it was largely uninhabitable marshland. French citizens rushed to buy shares, trading real estates and family heirlooms for paper certificates whose prices soared fifty-fold.",
-    "When suspicious investors eventually tried to cash out their astronomical paper gains into physical gold coin, the royal bank ran dry. The bubble burst in 1720, leaving France bankrupt and deeply distrustful of paper money for decades."
+    "John Law was a convicted murderer and mathematical genius who convinced the French crown in 1716 to let him start a national bank printing paper money. Soon, he added the Mississippi Company, promising investors unimaginable riches from France's vast North American territories.\n\nInvestors flooded the venture with hard coin, driving share prices into an absolute frenzy. But when people finally demanded to cash out their paper profits for actual gold and silver, the Louisiana territory turned out to be mostly swampland. There were no gold mines, and the entire financial bubble burst spectacularly.\n\nWhat physical backing failed to materialize when Mississippi Company investors tried to cash in their shares?"
    ],
    "qs": [
     [
@@ -19,58 +75,54 @@
    "src": []
   },
   {
-   "h": 10,
+   "h": 13,
    "t": "News",
-   "title": "New leadership in Israel as Netanyahu is ousted",
+   "title": "Jensen Huang faces tough questions in Washington",
    "body": [
-    "United States President Donald Trump has formally congratulated Gadi Eisenkot on becoming Israel's new prime minister, inviting him to visit the White House. Eisenkot took office after a new governing coalition succeeded in ousting longtime leader Benjamin Netanyahu.",
-    "Netanyahu has publicly vowed to fight on against the political transition. Background: Netanyahu served as prime minister across multiple administrations over several decades, navigating deep domestic controversies and regional conflict.",
-    "The political shift in Jerusalem coincided with benchmark global crude oil prices dropping to their lowest level since August, as traders anticipated a potential cooling of hostilities across the Middle East."
+    "Nvidia boss Jensen Huang has faced heavy scrutiny from US lawmakers following admissions that the firm's advanced artificial intelligence chips were smuggled into China. Lawmakers expressed anger over national security vulnerabilities, despite Huang's pledges to overhaul chip sales.\n\nDuring his testimony, Huang also raised eyebrows by expressing uncertainty over whether he personally held the necessary security clearance. The claims have intensified political pressure on tech executives regarding export controls."
    ],
    "qs": [
     [
-     "Who took office as Israel's new prime minister after ousting Benjamin Netanyahu?",
-     "Gadi Eisenkot."
+     "What security issue sparked anger among US lawmakers during Jensen Huang's testimony?",
+     "The smuggling of advanced Nvidia AI chips into China."
     ]
    ],
    "src": [
     [
-     "BBC: Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
-     "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss"
+     "BBC: Jensen Huang was unsure if he had security clearance. How is that possible?",
+     "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss"
     ],
     [
-     "BBC: Oil price falls to lowest since August on US-Iran war peace hopes",
-     "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss"
+     "BBC: Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
+     "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss"
     ]
    ]
   },
   {
-   "h": 11,
+   "h": 14,
    "t": "Recall",
-   "title": "Midday review: paper wealth and central banks",
+   "title": "Reviewing geography and history",
    "body": [
-    "Check what you have learned from today's opening cards and recent economic news."
+    "Time to check your retention of earlier stories and past learning cards from your knowledge bank."
    ],
    "qs": [
     [
-     "What distant territory's supposedly vast wealth formed the basis of John Law's 1720 French investment bubble?",
-     "French Louisiana (or the Mississippi territory)."
+     "Why do both Egypt and Sudan refuse to assert sovereignty over Bir Tawil?",
+     "Claiming Bir Tawil requires accepting a boundary map that forfeits their claim to the more valuable coastal Hala'ib Triangle."
     ],
     [
-     "What action did the US Federal Reserve take regarding interest rates on December 10 despite presidential criticism?",
-     "It hiked US interest rates."
+     "What hygiene procedure did Ignaz Semmelweis introduce to dramatically reduce maternity ward death rates in Vienna?",
+     "Washing hands and surgical instruments in a chlorinated lime solution."
     ]
    ],
    "src": []
   },
   {
-   "h": 12,
+   "h": 15,
    "t": "Story",
    "title": "The border drawn in just five weeks",
    "body": [
-    "In July 1947, British lawyer Sir Cyril Radcliffe arrived in India with a staggering task: draw a 4,500-kilometer boundary carving British India into two independent nations, India and Pakistan. He had never set foot in Asia and was given just forty days to finish.",
-    "Working in intense summer heat with outdated census data, Radcliffe tried to balance religious majorities while bisecting irrigation canals, rail lines, and entire villages. British authorities intentionally chose an outsider, believing complete unfamiliarity would guarantee strict impartiality.",
-    "When the Radcliffe Line was revealed, chaos followed. Up to fifteen million people fled across the newly minted borders, and communal violence claimed hundreds of thousands of lives. Radcliffe refused his 40,000-rupee fee and burned his notes before boarding a boat home."
+    "When the British decided to partition India and Pakistan in 1947, they needed a map drawn with absolute speed. They hired British lawyer Cyril Radcliffe, who had never set foot in India before. The logic was simple: a total outsider would remain completely impartial to religious and political disputes.\n\nWorking in a Delhi mansion with out-of-date census reports, Radcliffe sliced through complex communities in just five weeks. His hastily drawn line triggered one of the largest mass migrations in human history, displacing 14 million people and causing immense violence.\n\nWhy was British lawyer Cyril Radcliffe chosen to draw the partition border dividing India and Pakistan?"
    ],
    "qs": [
     [
@@ -81,100 +133,40 @@
    "src": []
   },
   {
-   "h": 13,
-   "t": "News",
-   "title": "Cyclone Kaani triggers disaster declaration in Maldives",
-   "body": [
-    "The Maldives has declared a state of national disaster as Cyclone Kaani swept across the low-lying island chain, bringing destructive storm surges, gale-force winds, and torrential rain.",
-    "The tropical cyclone struck the Maldives shortly after dumping heavy rain that caused severe flooding across neighboring Sri Lanka. Background: The Maldives is composed of roughly 1,200 coral atolls, making it the lowest-lying nation on Earth and unusually vulnerable to sea-level rises and oceanic storms.",
-    "Government officials and disaster management personnel deployed emergency response teams across vulnerable southern atolls to assist displaced residents and reinforce coastal barriers."
-   ],
-   "qs": [
-    [
-     "Which tropical storm prompted the Maldives to declare a state of national disaster?",
-     "Cyclone Kaani."
-    ]
-   ],
-   "src": [
-    [
-     "BBC: Cyclone lashes Maldives after triggering floods in Sri Lanka",
-     "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss"
-    ]
-   ]
-  },
-  {
-   "h": 14,
-   "t": "Recall",
-   "title": "Afternoon review: disputed borders and unclaimed lands",
-   "body": [
-    "Test your grasp of territorial demarcations and historical frontiers."
-   ],
-   "qs": [
-    [
-     "Roughly how long was Cyril Radcliffe given to draw the partition borders of India and Pakistan in 1947?",
-     "Forty days (or about five weeks)."
-    ],
-    [
-     "Why do both Egypt and Sudan refuse to assert sovereignty over the desert territory of Bir Tawil?",
-     "Claiming Bir Tawil requires accepting a border map that forfeits their claim to the more valuable coastal Hala'ib Triangle."
-    ]
-   ],
-   "src": []
-  },
-  {
-   "h": 15,
-   "t": "Story",
-   "title": "The secret club forged by wartime codes",
-   "body": [
-    "During the Second World War, British and American mathematicians gathered at Bletchley Park to break encrypted Nazi radio transmissions. Their breakthrough intelligence sharing proved so vital that in 1946, Washington and London codified the partnership into an enduring treaty, soon adding Canada, Australia, and New Zealand.",
-    "The pact created the \"Five Eyes\" alliance. Member countries pledged not to spy on one another and agreed to divide global surveillance, sharing raw intercepted data.",
-    "Because Ottawa had direct access to massive British and American foreign espionage networks, Canadian leaders decided they did not need an overseas spy agency of their own, relying instead on allied intelligence for decades."
-   ],
-   "qs": [
-    [
-     "What is the name of the postwar intelligence alliance formed between Britain, the United States, Canada, Australia, and New Zealand?",
-     "The Five Eyes alliance."
-    ]
-   ],
-   "src": []
-  },
-  {
    "h": 16,
    "t": "News",
-   "title": "Canada reveals covert effort to launch foreign spy agency",
+   "title": "Belgian Prime Minister resigns after budget collapse",
    "body": [
-    "Canada has been working behind closed doors to establish its first dedicated foreign espionage agency, according to public remarks by Mark Carney. The move would give Ottawa overseas intelligence capabilities akin to the American CIA or the British Secret Intelligence Service, known as MI6.",
-    "Currently, Canada stands as the sole member of the Group of Seven (G7) major industrialized economies without a dedicated foreign spy branch. For decades, the nation has depended almost exclusively on intelligence provided by Western allies.",
-    "Policy debates have centered on whether to expand Canada's existing domestic intelligence agency, CSIS, or to build an independent overseas human-intelligence agency from scratch."
+    "Belgium's political landscape has been thrown into turmoil after Prime Minister Bart De Wever resigned following months of failed negotiations over the national budget. The deadlock left coalition partners unable to compromise on fiscal reforms.\n\nBackground: Belgium's complex federal system frequently struggles to form stable majorities among its distinct linguistic regions. De Wever's departure now threatens to trigger extended political paralysis in Brussels."
    ],
    "qs": [
     [
-     "Canada is currently the only member of which international group lacking a dedicated foreign spy agency?",
-     "The Group of Seven (G7)."
+     "Who resigned as Belgium's prime minister following failed budget negotiations?",
+     "Bart De Wever."
     ]
    ],
    "src": [
     [
-     "BBC: Canada has been quietly building its first ever foreign spy service, Carney says",
-     "https://www.bbc.co.uk/news/articles/cmqj51yddq10o?at_medium=RSS&at_campaign=rss"
+     "BBC: Belgium's prime minister resigns after failed budget negotiations",
+     "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss"
     ]
    ]
   },
   {
    "h": 17,
    "t": "Recall",
-   "title": "Evening review: intelligence and inflation rules",
+   "title": "Testing recent tech and economic milestones",
    "body": [
-    "Recall today's intelligence history alongside past financial math."
+    "Let's look back at some of the recent technological and economic developments covered earlier this week."
    ],
    "qs": [
     [
-     "Where did British and American codebreakers initially forge the intelligence-sharing partnership that became Five Eyes?",
-     "Bletchley Park."
+     "What criminal activity was the Megaspeed-linked executive charged with?",
+     "Diverting billions of dollars worth of advanced Nvidia AI chips to China."
     ],
     [
-     "Under the Rule of 72, roughly how many years does it take for money to lose half its buying power at 6% annual inflation?",
-     "About 12 years (72 divided by 6)."
+     "What major compromise did Alexander Hamilton make to secure support for assuming state debts?",
+     "He agreed to relocate the nation's capital to the South along the Potomac River."
     ]
    ],
    "src": []
@@ -184,9 +176,7 @@
    "t": "Story",
    "title": "The doctor who was mocked for washing his hands",
    "body": [
-    "In 1847, Hungarian physician Ignaz Semmelweis observed a grim anomaly at Vienna General Hospital. Mothers delivering babies in the clinic staffed by doctors and medical students were dying of childbed fever at triple the rate of mothers cared for by midwives.",
-    "Semmelweis discovered that doctors frequently walked straight from performing autopsies in the morgue into delivery rooms without washing. He deduced that physicians were carrying invisible \"cadaverous particles\" directly into laboring patients.",
-    "He instituted mandatory handwashing with a chlorinated lime solution. Maternity ward death rates collapsed from 18% to under 2%. Yet Europe's medical establishment felt insulted by the claim that gentlemen's hands could be unclean, dismissing his work and destroying his career."
+    "In the 1840s, Ignaz Semmelweis noticed a grim puzzle at a Vienna hospital. Maternity patients treated by doctors coming straight from autopsies died at a terrifying rate compared to those delivered by midwives. He concluded that doctors were carrying invisible 'cadaver particles' on their hands.\n\nHis solution was shockingly simple: compel medical staff to wash their hands in a chlorinated lime solution before touching patients. Death rates plummeted overnight. Yet the medical establishment mocked him mercilessly, unable to accept that gentlemen doctors could be spreading disease.\n\nWhat hygiene procedure did Ignaz Semmelweis introduce to dramatically reduce maternity ward death rates in Vienna?"
    ],
    "qs": [
     [
@@ -199,18 +189,18 @@
   {
    "h": 19,
    "t": "Recall",
-   "title": "Late review: invisible particles and natural preservation",
+   "title": "Quick check on recent geopolitical events",
    "body": [
-    "Check your understanding of microscopic processes and medical history."
+    "Time to review some of the major international shifts we've examined over the past week."
    ],
    "qs": [
     [
-     "What did Ignaz Semmelweis deduce doctors were carrying on their hands from autopsy tables into maternity wards?",
-     "\"Cadaverous particles\" (infectious matter from cadavers)."
+     "Who took office as Israel's new prime minister after ousting Benjamin Netanyahu?",
+     "Gadi Eisenkot."
     ],
     [
-     "What biological process enables raw honey to kill invading bacteria by drawing moisture out of microbial cells?",
-     "Osmosis."
+     "Which tropical storm prompted the Maldives to declare a state of national disaster?",
+     "Cyclone Kaani."
     ]
    ],
    "src": []
@@ -218,16 +208,14 @@
   {
    "h": 20,
    "t": "Connect",
-   "title": "Connect: The hidden danger of borrowed eyes",
+   "title": "Connecting political tension to supply chains",
    "body": [
-    "When nations lack firsthand observation, critical decisions end up resting on borrowed assumptions. In 1947, Sir Cyril Radcliffe had to partition India using secondhand census reports and colonial maps, without ever examining the ground himself.",
-    "Similarly, Canada spent decades relying on the Five Eyes alliance for foreign intelligence rather than running its own overseas espionage network. In both cases, relying on external sources meant accepting blind spots where foreign partners chose not to look.",
-    "Whether drawing borders through populated valleys or safeguarding modern state security, outsourcing basic observation limits a government's ability to verify reality for itself."
+    "Global conflicts often have immediate ripples in unexpected tech boardrooms. When geopolitical friction rises around semiconductor supply lines and export restrictions, executives like Nvidia's Jensen Huang find themselves grilled in Washington over how microchips end up in restricted territories.\n\nHow do geopolitical export controls directly intersect with semiconductor manufacturing leadership?"
    ],
    "qs": [
     [
-     "What structural risk links Cyril Radcliffe's boundary work in 1947 with Canada's traditional reliance on allied intelligence?",
-     "The danger of blind spots caused by relying on external, secondhand information rather than independent, firsthand observation."
+     "How do export controls intersect with semiconductor leadership?",
+     "Governments hold technology executives legally accountable for preventing advanced microchips from reaching restricted geopolitical rivals through illicit supply chain smuggling."
     ]
    ],
    "src": []
@@ -235,22 +223,22 @@
   {
    "h": 21,
    "t": "Night recap",
-   "title": "Night recap: Leaders, storms, and rising heat",
+   "title": "Night recap of today's learning",
    "body": [
-    "Finish your day by reviewing key news developments and climate projections."
+    "Let's review the key insights from today to lock them into your memory for tomorrow."
    ],
    "qs": [
     [
-     "Who replaced Benjamin Netanyahu as prime minister of Israel?",
-     "Gadi Eisenkot."
+     "What major disaster occurred in Serbia involving an industrial plant?",
+     "Explosions at an explosives factory killed at least 11 people and injured over 1,600."
     ],
     [
-     "Which low-lying island nation declared a state of national disaster ahead of Cyclone Kaani?",
-     "The Maldives."
+     "Why did Belgian Prime Minister Bart De Wever resign?",
+     "After months of failed negotiations over the country's budget."
     ],
     [
-     "Why do climate forecasters predict that 2027 is virtually certain to become the hottest year on record?",
-     "Because the warming effects of El Niño will stack on top of baseline human-induced climate change."
+     "Who drew the 1947 partition border dividing India and Pakistan?",
+     "British lawyer Cyril Radcliffe."
     ]
    ],
    "src": []

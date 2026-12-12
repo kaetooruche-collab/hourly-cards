@@ -292,5 +292,54 @@
   "q": "What does Gresham's Law describe?",
   "a": "The economic principle that cheaper or debased currency tends to drive higher-value, pure currency out of circulation because people hoard the good money.",
   "type": "Story"
+ },
+ {
+  "date": "2026-12-11",
+  "title": "The Scottish gambler who broke France's economy",
+  "q": "What physical backing failed to materialize when Mississippi Company investors tried to cash in their shares?",
+  "a": "Actual gold and silver coin, as the Louisiana territory was largely swamp rather than a treasure trove.",
+  "type": "Story"
+ },
+ {
+  "date": "2026-12-11",
+  "title": "New leadership in Israel as Netanyahu is ousted",
+  "q": "Who took office as Israel's new prime minister after ousting Benjamin Netanyahu?",
+  "a": "Gadi Eisenkot.",
+  "type": "News"
+ },
+ {
+  "date": "2026-12-11",
+  "title": "The border drawn in just five weeks",
+  "q": "Why was British lawyer Cyril Radcliffe chosen to draw the partition border dividing India and Pakistan?",
+  "a": "Because he had never visited India, which authorities believed would make him impartial.",
+  "type": "Story"
+ },
+ {
+  "date": "2026-12-11",
+  "title": "Cyclone Kaani triggers disaster declaration in Maldives",
+  "q": "Which tropical storm prompted the Maldives to declare a state of national disaster?",
+  "a": "Cyclone Kaani.",
+  "type": "News"
+ },
+ {
+  "date": "2026-12-11",
+  "title": "The secret club forged by wartime codes",
+  "q": "What is the name of the postwar intelligence alliance formed between Britain, the United States, Canada, Australia, and New Zealand?",
+  "a": "The Five Eyes alliance.",
+  "type": "Story"
+ },
+ {
+  "date": "2026-12-11",
+  "title": "Canada reveals covert effort to launch foreign spy agency",
+  "q": "Canada is currently the only member of which international group lacking a dedicated foreign spy agency?",
+  "a": "The Group of Seven (G7).",
+  "type": "News"
+ },
+ {
+  "date": "2026-12-11",
+  "title": "The doctor who was mocked for washing his hands",
+  "q": "What hygiene procedure did Ignaz Semmelweis introduce to dramatically reduce maternity ward death rates in Vienna?",
+  "a": "Washing hands and surgical instruments in a chlorinated lime solution.",
+  "type": "Story"
  }
 ]
