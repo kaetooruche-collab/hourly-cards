@@ -341,5 +341,54 @@
   "q": "What hygiene procedure did Ignaz Semmelweis introduce to dramatically reduce maternity ward death rates in Vienna?",
   "a": "Washing hands and surgical instruments in a chlorinated lime solution.",
   "type": "Story"
+ },
+ {
+  "date": "2026-12-12",
+  "title": "The currency that used giant stone wheels",
+  "q": "What determined the purchasing power of a Yap rai stone even after it sank to the seabed?",
+  "a": "Shared community consensus that acknowledged the stone existed and recognized who owned it.",
+  "type": "Story"
+ },
+ {
+  "date": "2026-12-12",
+  "title": "Tragedy strikes a Serbian explosives facility",
+  "q": "How many people were reported killed in the Serbian explosives factory blasts?",
+  "a": "At least 11 people.",
+  "type": "News"
+ },
+ {
+  "date": "2026-12-12",
+  "title": "The Scottish gambler who broke France's economy",
+  "q": "What physical backing failed to materialize when Mississippi Company investors tried to cash in their shares?",
+  "a": "Actual gold and silver coin, as the Louisiana territory was largely swamp rather than a treasure trove.",
+  "type": "Story"
+ },
+ {
+  "date": "2026-12-12",
+  "title": "Jensen Huang faces tough questions in Washington",
+  "q": "What security issue sparked anger among US lawmakers during Jensen Huang's testimony?",
+  "a": "The smuggling of advanced Nvidia AI chips into China.",
+  "type": "News"
+ },
+ {
+  "date": "2026-12-12",
+  "title": "The border drawn in just five weeks",
+  "q": "Why was British lawyer Cyril Radcliffe chosen to draw the partition border dividing India and Pakistan?",
+  "a": "Because he had never visited India, which authorities believed would make him impartial.",
+  "type": "Story"
+ },
+ {
+  "date": "2026-12-12",
+  "title": "Belgian Prime Minister resigns after budget collapse",
+  "q": "Who resigned as Belgium's prime minister following failed budget negotiations?",
+  "a": "Bart De Wever.",
+  "type": "News"
+ },
+ {
+  "date": "2026-12-12",
+  "title": "The doctor who was mocked for washing his hands",
+  "q": "What hygiene procedure did Ignaz Semmelweis introduce to dramatically reduce maternity ward death rates in Vienna?",
+  "a": "Washing hands and surgical instruments in a chlorinated lime solution.",
+  "type": "Story"
  }
 ]

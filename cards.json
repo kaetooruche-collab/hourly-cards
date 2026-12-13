@@ -1,17 +1,19 @@
 {
- "date": "2026-12-12",
+ "date": "2026-12-13",
  "cards": [
   {
    "h": 9,
    "t": "Story",
-   "title": "The currency that used giant stone wheels",
+   "title": "The wooden sticks that ran England's treasury",
    "body": [
-    "Imagine using a heavy stone disk the size of a cart wheel as pocket change. On the remote Pacific island of Yap, inhabitants traded massive, intricately carved limestone wheels known as rai stones. Because moving these colossal tokens was practically impossible, they rarely changed physical locations when ownership shifted.\n\nInstead, the community relied on a shared verbal ledger. Everyone simply agreed on who owned which stone. If a giant rai sank to the ocean floor during transport by canoe, its economic value remained intact because the community consensus stayed unbroken. Our modern digital bank balances operate on the exact same invisible trust.\n\nWhat determined the purchasing power of a Yap rai stone even after it sank to the seabed?"
+    "In the twelfth century, England solved a major accounting crisis not with paper or gold, but with sticks of hazelwood. King Henry I needed a foolproof way to record tax collections across a realm where few people could read or write.",
+    "Treasury clerks carved notches into hazelwood sticks to represent specific sums owed, then split the stick lengthwise down the center. The taxpayer kept the shorter half, known as the foil, while the king retained the longer piece, called the stock. Because the grain and irregular split were entirely unique, forging a matching receipt was impossible.",
+    "These tally sticks proved so reliable that merchants began trading the king's 'stocks' as reliable currency, originating our modern financial vocabulary."
    ],
    "qs": [
     [
-     "What determined the purchasing power of a Yap rai stone even after it sank to the seabed?",
-     "Shared community consensus that acknowledged the stone existed and recognized who owned it."
+     "Why were medieval English tally sticks split lengthwise down the center?",
+     "To prevent forgery, because the unique wood grain and notches ensured only the authentic matching halves would fit together."
     ]
    ],
    "src": []
@@ -19,42 +21,39 @@
   {
    "h": 10,
    "t": "News",
-   "title": "Tragedy strikes a Serbian explosives facility",
+   "title": "Sabotage investigated after deadly blast at Serbian plant",
    "body": [
-    "A massive explosion at an explosives factory in Serbia has left at least 11 people dead and over 1,600 injured, according to local officials. Survivors described waking up to violent blasts that rocked nearby homes and shattered windows.\n\nLocal authorities have called the disaster a catastrophe as rescue teams search through the debris. Investigations are underway to determine what triggered the devastating detonation at the plant."
+    "Thirteen people have died and nearly 1,800 were injured after a series of massive explosions tore through an explosives factory in Serbia. Thick smoke continued to rise from the destroyed site, and local authorities prevented displaced residents from returning to their homes.",
+    "Investigators announced they have not ruled out deliberate sabotage as the cause of the disaster. Background: the site manufactured industrial and military munitions, environments where volatile materials can trigger chain-reaction detonations.",
+    "Officials emphasized that the exact trigger remains unconfirmed, with forensic cordons maintained as emergency workers search the debris."
    ],
-   "qs": [
-    [
-     "How many people were reported killed in the Serbian explosives factory blasts?",
-     "At least 11 people."
-    ]
-   ],
+   "qs": [],
    "src": [
     [
-     "BBC: 'It's a catastrophe': Moment blast rips through Serbia explosives factory",
-     "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss"
+     "BBC: Smoke rises from site of Serbia blast as cause remains unclear",
+     "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss"
     ],
     [
-     "BBC: Serbia explosion survivors describe waking to screams and blasts rocking homes",
-     "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss"
+     "BBC: What we know about the deadly Serbia factory blast",
+     "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo?at_medium=RSS&at_campaign=rss"
     ]
    ]
   },
   {
    "h": 11,
    "t": "Recall",
-   "title": "Checking your memory on recent facts",
+   "title": "Midday review: Treasury sticks and European resignations",
    "body": [
-    "Let's test what you've picked up over the last few days, looking back at recent events and economic concepts."
+    "Test your memory on the ancient methods of record-keeping and political developments from earlier this week."
    ],
    "qs": [
     [
-     "Which country is Canada currently the sole G7 member lacking a dedicated agency for?",
-     "A dedicated foreign spy agency."
+     "Why were medieval English tally sticks split into two matching halves?",
+     "To prevent counterfeiting, as the unique wood grain ensured only the original pieces could fit together."
     ],
     [
-     "What economic principle describes how cheaper currency drives out pure currency?",
-     "Gresham's Law."
+     "Who resigned as Belgium's prime minister following failed budget negotiations?",
+     "Bart De Wever."
     ]
    ],
    "src": []
@@ -62,14 +61,16 @@
   {
    "h": 12,
    "t": "Story",
-   "title": "The Scottish gambler who broke France's economy",
+   "title": "The town where borders cut through living rooms",
    "body": [
-    "John Law was a convicted murderer and mathematical genius who convinced the French crown in 1716 to let him start a national bank printing paper money. Soon, he added the Mississippi Company, promising investors unimaginable riches from France's vast North American territories.\n\nInvestors flooded the venture with hard coin, driving share prices into an absolute frenzy. But when people finally demanded to cash out their paper profits for actual gold and silver, the Louisiana territory turned out to be mostly swampland. There were no gold mines, and the entire financial bubble burst spectacularly.\n\nWhat physical backing failed to materialize when Mississippi Company investors tried to cash in their shares?"
+    "In the border town of Baarle, a single stride across the pavement carries you between Belgium and the Netherlands. The boundary is not a clean line, but an intricate patchwork of twenty-two Belgian enclaves inside Dutch territory, alongside several Dutch counter-enclaves inside Belgium.",
+    "This geopolitical maze originated in medieval land deals between twelfth-century dukes. Today, white painted crosses mark national borders slicing through sidewalks, restaurants, and living rooms.",
+    "To resolve administrative confusion, the town instituted the 'front door rule.' A resident's nationality and local tax obligations belong to whichever country their front door opens into. When a border splits a front door directly, the house receives two separate addresses and national flags."
    ],
    "qs": [
     [
-     "What physical backing failed to materialize when Mississippi Company investors tried to cash in their shares?",
-     "Actual gold and silver coin, as the Louisiana territory was largely swamp rather than a treasure trove."
+     "How does the divided town of Baarle determine whether a household pays taxes to Belgium or the Netherlands?",
+     "Through the 'front door rule,' where a property's jurisdiction is determined by the side of the border where its front door opens."
     ]
    ],
    "src": []
@@ -77,42 +78,35 @@
   {
    "h": 13,
    "t": "News",
-   "title": "Jensen Huang faces tough questions in Washington",
+   "title": "Canada and India conclude broad bilateral tariff deal",
    "body": [
-    "Nvidia boss Jensen Huang has faced heavy scrutiny from US lawmakers following admissions that the firm's advanced artificial intelligence chips were smuggled into China. Lawmakers expressed anger over national security vulnerabilities, despite Huang's pledges to overhaul chip sales.\n\nDuring his testimony, Huang also raised eyebrows by expressing uncertainty over whether he personally held the necessary security clearance. The claims have intensified political pressure on tech executives regarding export controls."
+    "Canada and India have concluded formal negotiations to cut or eliminate the majority of bilateral tariffs between the two nations, Canadian leader Carney announced. Bilateral tariffs are cross-border import duties charged on goods shipped directly between two partner nations.",
+    "Leaders from both countries confirmed the breakthrough, describing the agreement as a significant milestone to deepen international commerce and lower supply costs. Background: diplomatic and trade negotiations between Ottawa and New Delhi had experienced protracted friction over regional supply protectionism.",
+    "Officials stated the accord will open access for major export sectors, though full schedules for phasing out specific tariff lines have not yet been released."
    ],
-   "qs": [
-    [
-     "What security issue sparked anger among US lawmakers during Jensen Huang's testimony?",
-     "The smuggling of advanced Nvidia AI chips into China."
-    ]
-   ],
+   "qs": [],
    "src": [
     [
-     "BBC: Jensen Huang was unsure if he had security clearance. How is that possible?",
-     "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss"
-    ],
-    [
-     "BBC: Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
-     "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss"
+     "BBC: Canada and India will cut or eliminate most bilateral tariffs, Carney says",
+     "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss"
     ]
    ]
   },
   {
    "h": 14,
    "t": "Recall",
-   "title": "Reviewing geography and history",
+   "title": "Afternoon check: Divided doorways and interest rates",
    "body": [
-    "Time to check your retention of earlier stories and past learning cards from your knowledge bank."
+    "Review your recall on today's geographic peculiarities and economic decisions from recent days."
    ],
    "qs": [
     [
-     "Why do both Egypt and Sudan refuse to assert sovereignty over Bir Tawil?",
-     "Claiming Bir Tawil requires accepting a boundary map that forfeits their claim to the more valuable coastal Hala'ib Triangle."
+     "Under Baarle's municipal rules, what physical architectural feature determines which nation's tax laws apply to a residence?",
+     "The front door."
     ],
     [
-     "What hygiene procedure did Ignaz Semmelweis introduce to dramatically reduce maternity ward death rates in Vienna?",
-     "Washing hands and surgical instruments in a chlorinated lime solution."
+     "What did the US Federal Reserve do regarding interest rates in December 2026?",
+     "It hiked US interest rates and signaled that further increases were likely in 2027."
     ]
    ],
    "src": []
@@ -120,14 +114,16 @@
   {
    "h": 15,
    "t": "Story",
-   "title": "The border drawn in just five weeks",
+   "title": "When Catalonia lost its ancient laws",
    "body": [
-    "When the British decided to partition India and Pakistan in 1947, they needed a map drawn with absolute speed. They hired British lawyer Cyril Radcliffe, who had never set foot in India before. The logic was simple: a total outsider would remain completely impartial to religious and political disputes.\n\nWorking in a Delhi mansion with out-of-date census reports, Radcliffe sliced through complex communities in just five weeks. His hastily drawn line triggered one of the largest mass migrations in human history, displacing 14 million people and causing immense violence.\n\nWhy was British lawyer Cyril Radcliffe chosen to draw the partition border dividing India and Pakistan?"
+    "Catalonia was not originally a Spanish province, but a self-governing principality with its own parliament, constitution, and legal rights under the Crown of Aragon. That centuries-old self-governance vanished abruptly in 1714 after the brutal fourteen-month siege of Barcelona during the War of the Spanish Succession.",
+    "After capturing the city, King Philip V decreed the Nueva Planta, which abolished all traditional Catalan constitutions, administrative bodies, and legal rights to create a centralized Spanish crown. Catalan was banned from official administration and legal courts.",
+    "Today, Catalans celebrate their National Day on September 11 not to honor a triumph, but to commemorate the 1714 defeat that dismantled their regional autonomy."
    ],
    "qs": [
     [
-     "Why was British lawyer Cyril Radcliffe chosen to draw the partition border dividing India and Pakistan?",
-     "Because he had never visited India, which authorities believed would make him impartial."
+     "Which legal decrees dismantled Catalonia's regional autonomy and institutions after the 1714 siege of Barcelona?",
+     "The Nueva Planta decrees issued by King Philip V."
     ]
    ],
    "src": []
@@ -135,38 +131,35 @@
   {
    "h": 16,
    "t": "News",
-   "title": "Belgian Prime Minister resigns after budget collapse",
+   "title": "Ukraine and Russia back Trump-led holiday ceasefire plans",
    "body": [
-    "Belgium's political landscape has been thrown into turmoil after Prime Minister Bart De Wever resigned following months of failed negotiations over the national budget. The deadlock left coalition partners unable to compromise on fiscal reforms.\n\nBackground: Belgium's complex federal system frequently struggles to form stable majorities among its distinct linguistic regions. De Wever's departure now threatens to trigger extended political paralysis in Brussels."
+    "Both Ukraine and Russia have signaled support for proposed Christmas and New Year ceasefires backed by US President Donald Trump. A ceasefire is an agreed temporary cessation of active combat operations between conflicting forces.",
+    "Russian President Vladimir Putin and Ukrainian President Volodymyr Zelensky held separate telephone discussions with Trump to evaluate the initiative. The proposed pause in hostilities was paired with talks regarding a reciprocal exchange of captured prisoners.",
+    "Background: multiple previous holiday ceasefire attempts in the conflict collapsed amid mutual claims of violations. Officials noted that monitoring mechanisms and formal enforcement criteria for the proposed truce remain unfinalized."
    ],
-   "qs": [
-    [
-     "Who resigned as Belgium's prime minister following failed budget negotiations?",
-     "Bart De Wever."
-    ]
-   ],
+   "qs": [],
    "src": [
     [
-     "BBC: Belgium's prime minister resigns after failed budget negotiations",
-     "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss"
+     "BBC: Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+     "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss"
     ]
    ]
   },
   {
    "h": 17,
    "t": "Recall",
-   "title": "Testing recent tech and economic milestones",
+   "title": "Late day checkpoint: Sieges and capital deals",
    "body": [
-    "Let's look back at some of the recent technological and economic developments covered earlier this week."
+    "Quickly test your memory on regional political history and founding compromises."
    ],
    "qs": [
     [
-     "What criminal activity was the Megaspeed-linked executive charged with?",
-     "Diverting billions of dollars worth of advanced Nvidia AI chips to China."
+     "Which royal decrees stripped Catalonia of its historic parliament and autonomy in the early eighteenth century?",
+     "The Nueva Planta decrees."
     ],
     [
-     "What major compromise did Alexander Hamilton make to secure support for assuming state debts?",
-     "He agreed to relocate the nation's capital to the South along the Potomac River."
+     "What major compromise did Alexander Hamilton make to win Southern support for assuming state debts in 1790?",
+     "He agreed to place the national capital in the South along the Potomac River."
     ]
    ],
    "src": []
@@ -174,14 +167,16 @@
   {
    "h": 18,
    "t": "Story",
-   "title": "The doctor who was mocked for washing his hands",
+   "title": "The first clinical trial began with twelve scurvy sailors",
    "body": [
-    "In the 1840s, Ignaz Semmelweis noticed a grim puzzle at a Vienna hospital. Maternity patients treated by doctors coming straight from autopsies died at a terrifying rate compared to those delivered by midwives. He concluded that doctors were carrying invisible 'cadaver particles' on their hands.\n\nHis solution was shockingly simple: compel medical staff to wash their hands in a chlorinated lime solution before touching patients. Death rates plummeted overnight. Yet the medical establishment mocked him mercilessly, unable to accept that gentlemen doctors could be spreading disease.\n\nWhat hygiene procedure did Ignaz Semmelweis introduce to dramatically reduce maternity ward death rates in Vienna?"
+    "In 1747, Royal Navy physician James Lind conducted the earliest recorded controlled clinical trial on board the warship HMS Salisbury. Scurvy—a horrifying sickness marked by hemorrhaging gums, reopened old wounds, and severe exhaustion—was killing far more sailors than enemy naval engagements.",
+    "Lind selected twelve scurvy-afflicted seamen with comparable symptoms, kept their basic food identical, and divided them into pairs receiving distinct daily treatments: cider, sulfuric acid, vinegar, seawater, garlic paste, or two oranges and a lemon.",
+    "Within six days, the pair fed citrus fruits experienced a remarkable recovery, with one returning to shipboard duties. Lind had proved the cure, though the Admiralty waited decades before mandating citrus rations."
    ],
    "qs": [
     [
-     "What hygiene procedure did Ignaz Semmelweis introduce to dramatically reduce maternity ward death rates in Vienna?",
-     "Washing hands and surgical instruments in a chlorinated lime solution."
+     "What medical breakthrough did James Lind achieve aboard HMS Salisbury in 1747?",
+     "He conducted the first controlled clinical trial, proving that citrus fruits cure scurvy."
     ]
    ],
    "src": []
@@ -189,18 +184,18 @@
   {
    "h": 19,
    "t": "Recall",
-   "title": "Quick check on recent geopolitical events",
+   "title": "Evening recall: Medical tests and diplomatic calls",
    "body": [
-    "Time to review some of the major international shifts we've examined over the past week."
+    "Test yourself on historical scientific experiments and today's diplomatic announcements."
    ],
    "qs": [
     [
-     "Who took office as Israel's new prime minister after ousting Benjamin Netanyahu?",
-     "Gadi Eisenkot."
+     "Which treatment proved successful during James Lind's scurvy experiment on naval sailors?",
+     "Oranges and lemons (citrus fruits)."
     ],
     [
-     "Which tropical storm prompted the Maldives to declare a state of national disaster?",
-     "Cyclone Kaani."
+     "Which two warring nations signaled support for a Trump-backed holiday ceasefire proposal?",
+     "Ukraine and Russia."
     ]
    ],
    "src": []
@@ -208,14 +203,16 @@
   {
    "h": 20,
    "t": "Connect",
-   "title": "Connecting political tension to supply chains",
+   "title": "Physical solutions for invisible borders",
    "body": [
-    "Global conflicts often have immediate ripples in unexpected tech boardrooms. When geopolitical friction rises around semiconductor supply lines and export restrictions, executives like Nvidia's Jensen Huang find themselves grilled in Washington over how microchips end up in restricted territories.\n\nHow do geopolitical export controls directly intersect with semiconductor manufacturing leadership?"
+    "Modern civilization relies heavily on invisible agreements, like fiscal debt and national jurisdictions. When these legal abstractions cause friction, societies frequently anchor them to tangible physical artifacts.",
+    "In medieval England, trust in the monarch's debt relied on the natural grain of split hazelwood tally sticks. In the town of Baarle, conflicting sovereignty and fiscal claims were settled not by moving borders, but by identifying which side of a boundary a front door swings into.",
+    "Both systems reveal that when human institutions grow overly complex, people create clarity by turning abstract legal concepts into tamper-evident physical objects."
    ],
    "qs": [
     [
-     "How do export controls intersect with semiconductor leadership?",
-     "Governments hold technology executives legally accountable for preventing advanced microchips from reaching restricted geopolitical rivals through illicit supply chain smuggling."
+     "How do medieval English tally sticks and Baarle's 'front door rule' share a common strategy for governance?",
+     "Both turn complex, abstract legal relationships—tax debt and international jurisdiction—into visible, physical objects that are difficult to dispute."
     ]
    ],
    "src": []
@@ -223,22 +220,22 @@
   {
    "h": 21,
    "t": "Night recap",
-   "title": "Night recap of today's learning",
+   "title": "Night recap: Trade deals, explosions, and bad money",
    "body": [
-    "Let's review the key insights from today to lock them into your memory for tomorrow."
+    "Consolidate today's key insights alongside critical facts from recent days before closing your review."
    ],
    "qs": [
     [
-     "What major disaster occurred in Serbia involving an industrial plant?",
-     "Explosions at an explosives factory killed at least 11 people and injured over 1,600."
+     "What major economic trade accord did Canada and India announce today?",
+     "They concluded negotiations to cut or eliminate the majority of bilateral tariffs between them."
     ],
     [
-     "Why did Belgian Prime Minister Bart De Wever resign?",
-     "After months of failed negotiations over the country's budget."
+     "How many people were killed in the Serbian factory explosion according to the latest figures?",
+     "Thirteen people."
     ],
     [
-     "Who drew the 1947 partition border dividing India and Pakistan?",
-     "British lawyer Cyril Radcliffe."
+     "What economic principle states that bad money drives out good money when both circulate at equal face value?",
+     "Gresham's Law."
     ]
    ],
    "src": []
