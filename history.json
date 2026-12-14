@@ -439,5 +439,54 @@
   "q": "What medical breakthrough did James Lind achieve aboard HMS Salisbury in 1747?",
   "a": "He conducted the first controlled clinical trial, proving that citrus fruits cure scurvy.",
   "type": "Story"
+ },
+ {
+  "date": "2026-12-14",
+  "title": "The debt token that used notched sticks",
+  "q": "Why were medieval English tally sticks split lengthwise down the center?",
+  "a": "To prevent forgery, because the unique wood grain and notches ensured only the authentic matching halves would fit together.",
+  "type": "Story"
+ },
+ {
+  "date": "2026-12-14",
+  "title": "Earthquake strikes remote Chinese region",
+  "q": "How many people were reported killed in the Gansu earthquake?",
+  "a": "At least 61 people.",
+  "type": "News"
+ },
+ {
+  "date": "2026-12-14",
+  "title": "The currency shaped by a shared promise",
+  "q": "What determined the purchasing power of a Yap rai stone even after it sank to the seabed?",
+  "a": "Shared community consensus that acknowledged the stone existed and recognized who owned it.",
+  "type": "Story"
+ },
+ {
+  "date": "2026-12-14",
+  "title": "Ceasefire and inquiries take center stage",
+  "q": "What did Russia confirm regarding holiday periods in Ukraine?",
+  "a": "Christmas and New Year ceasefires.",
+  "type": "News"
+ },
+ {
+  "date": "2026-12-14",
+  "title": "The island nobody wanted to govern",
+  "q": "Why do both Egypt and Sudan refuse to assert sovereignty over Bir Tawil?",
+  "a": "Claiming Bir Tawil requires accepting a boundary map that forfeits their claim to the more valuable coastal Hala'ib Triangle.",
+  "type": "Story"
+ },
+ {
+  "date": "2026-12-14",
+  "title": "BP exits North Sea in multi-billion dollar deal",
+  "q": "How much was BP's deal to exit the North Sea?",
+  "a": "$3.6 billion.",
+  "type": "News"
+ },
+ {
+  "date": "2026-12-14",
+  "title": "The quiet machines that blinded sonars",
+  "q": "How did illicitly acquired milling machines help Soviet submarines evade Western sonar?",
+  "a": "They carved propellers with such precision that they eliminated cavitation noise in the water.",
+  "type": "Story"
  }
 ]

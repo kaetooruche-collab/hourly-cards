@@ -1,18 +1,19 @@
 {
- "date": "2026-12-14",
+ "date": "2026-12-15",
  "cards": [
   {
    "h": 9,
    "t": "Story",
-   "title": "The debt token that used notched sticks",
+   "title": "The slow poison in Rome's silver coins",
    "body": [
-    "Before paper money became common, medieval England ran its treasury using 'tally sticks'—hazel wood notched to record taxes and debts. The stick was split lengthwise down the center so both the king and the taxpayer kept a matching half.",
-    "This clever physical hack prevented forgery because the unique wood grain and hand-carved notches meant only the authentic matching piece would fit. It is a stunning reminder of how physical security outsmarted counterfeiters long before digital encryption existed."
+    "If you melted down a Roman silver coin in 50 AD, it was almost pure silver. Two centuries later, that same coin looked like bronze with a paper-thin wash of silver that flaked off in your fingers.",
+    "Emperor Nero started the trick when his imperial treasury ran low. Instead of raising taxes, he secretly melted down the denarius—Rome's standard silver coin—and mixed in cheap copper, creating more coins out of the same silver hoard.",
+    "Debasement (lowering the precious metal content of currency) allowed emperors to pay soldiers with cheaper money. But shopkeepers quickly caught on and jacked up prices, triggering runaway inflation that crippled the empire's economy."
    ],
    "qs": [
     [
-     "Why were medieval English tally sticks split lengthwise down the center?",
-     "To prevent forgery, because the unique wood grain and notches ensured only the authentic matching halves would fit together."
+     "What method did Roman emperors use to secretly stretch their treasury funds?",
+     "They debased the currency by mixing cheap copper into silver coins to produce more money with less silver."
     ]
    ],
    "src": []
@@ -20,75 +21,16 @@
   {
    "h": 10,
    "t": "News",
-   "title": "Earthquake strikes remote Chinese region",
+   "title": "Israel approves official inquiry into October 7",
    "body": [
-    "A magnitude 5.8 earthquake struck Gansu province in China's north-west, killing at least 61 people and injuring many more. Rescue teams are racing against freezing weather conditions to find survivors trapped in collapsed buildings and homes.",
-    "Background: The mountainous region is prone to seismic activity. Officials claim dozens remain trapped as rescue operations continue in heavy snow."
+    "Israel's newly formed cabinet has formally approved a state commission of inquiry into the 7 October 2023 attack. This decision marks the first time Israeli authorities will officially investigate the intelligence and operational breakdowns that enabled the Hamas-led assault.",
+    "Background: The previous administration under Benjamin Netanyahu had firmly resisted establishing an official state inquiry while the military was actively fighting in Gaza.",
+    "Newly installed Prime Minister Gadi Eisenkot, who took office after ousting Netanyahu last week, pushed the inquiry through as one of his cabinet's initial acts. Eisenkot also secured plans to meet President Donald Trump in Florida next week."
    ],
    "qs": [
     [
-     "How many people were reported killed in the Gansu earthquake?",
-     "At least 61 people."
-    ]
-   ],
-   "src": [
-    [
-     "BBC: China earthquake kills 61 as rescuers search for survivors in freezing weather",
-     "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss"
-    ],
-    [
-     "BBC: Scores killed as earthquake strikes mountainous Chinese region",
-     "https://www.bbc.co.uk/news/videos/c98r7638km4eo?at_medium=RSS&at_campaign=rss"
-    ]
-   ]
-  },
-  {
-   "h": 11,
-   "t": "Recall",
-   "title": "Recall: Ancient tokens and modern worries",
-   "body": [
-    "Let's check your memory on recent economic and historical concepts before moving forward."
-   ],
-   "qs": [
-    [
-     "What physical backing failed to materialize when Mississippi Company investors tried to cash in their shares?",
-     "Actual gold and silver coin, as the Louisiana territory was largely swamp rather than a treasure trove."
-    ],
-    [
-     "Why were medieval English tally sticks split lengthwise down the center?",
-     "To prevent forgery, because the unique wood grain and notches ensured only the authentic matching halves would fit together."
-    ]
-   ],
-   "src": []
-  },
-  {
-   "h": 12,
-   "t": "Story",
-   "title": "The currency shaped by a shared promise",
-   "body": [
-    "On the remote island of Yap, the local currency consisted of massive, heavy stone wheels known as rai stones. Because these stones were too cumbersome to move during transactions, residents simply left them in place and relied entirely on a community memory bank to track who owned what.",
-    "In one famous instance, a large stone sank to the ocean floor while being transported on a boat. The community agreed that the stone's economic power remained completely unaffected because everyone still recognized its ownership. What is money, after all, if not a shared story?"
-   ],
-   "qs": [
-    [
-     "What determined the purchasing power of a Yap rai stone even after it sank to the seabed?",
-     "Shared community consensus that acknowledged the stone existed and recognized who owned it."
-    ]
-   ],
-   "src": []
-  },
-  {
-   "h": 13,
-   "t": "News",
-   "title": "Ceasefire and inquiries take center stage",
-   "body": [
-    "Russia has confirmed Christmas and New Year ceasefires in Ukraine, potentially giving troops a few days of respite. Meanwhile, Israel's new cabinet has approved an official inquiry into the security failures surrounding the October 7, 2023 attack.",
-    "Background: The inquiry marks the first time authorities will formally investigate the events leading up to the Hamas-led assault. Disputed points remain over the exact terms and long-term durability of the proposed holiday truces."
-   ],
-   "qs": [
-    [
-     "What did Russia confirm regarding holiday periods in Ukraine?",
-     "Christmas and New Year ceasefires."
+     "What did Israel's new cabinet approve regarding the 7 October 2023 attack?",
+     "An official state inquiry into the authorities' security and intelligence failures."
     ]
    ],
    "src": [
@@ -97,26 +39,84 @@
      "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss"
     ],
     [
-     "BBC: Russia confirms Christmas and New Year ceasefires in Ukraine",
-     "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss"
+     "BBC: Trump to host new Israeli PM in Florida next week",
+     "https://www.bbc.co.uk/news/articles/cqn7046m1k77o?at_medium=RSS&at_campaign=rss"
+    ]
+   ]
+  },
+  {
+   "h": 11,
+   "t": "Recall",
+   "title": "Morning recall",
+   "body": [],
+   "qs": [
+    [
+     "What was the economic consequence when Roman emperors diluted the silver content of their coins?",
+     "Shopkeepers raised prices, triggering runaway inflation across the empire."
+    ],
+    [
+     "How many people were confirmed killed in the recent earthquake in Gansu, China?",
+     "At least 61 people."
+    ]
+   ],
+   "src": []
+  },
+  {
+   "h": 12,
+   "t": "Story",
+   "title": "The tiny country born from a zinc mine",
+   "body": [
+    "In 1816, two European powers could not agree on who owned a single zinc quarry. Rather than going to war, Prussia and the Netherlands drew borders around it and invented an entirely neutral wedge of land called Neutral Moresnet.",
+    "The pocket territory covered barely 3.4 square kilometers and was co-governed by a joint commission. With no military service, lower import tariffs, and unregulated distillation of gin, it became a quirky haven for smugglers and miners alike.",
+    "Neutral Moresnet survived as a stateless curiosity for over a century until Germany annexed it during the First World War."
+   ],
+   "qs": [
+    [
+     "Why was the neutral microstate of Neutral Moresnet established in 1816?",
+     "Prussia and the Netherlands could not agree on who owned a valuable local zinc mine, so they declared the area neutral."
+    ]
+   ],
+   "src": []
+  },
+  {
+   "h": 13,
+   "t": "News",
+   "title": "Satellite images reveal scale of Serbian factory blast",
+   "body": [
+    "A catastrophic explosion at an arms manufacturing facility in Serbia has caused widespread devastation. Analysis of satellite imagery by BBC Verify shows that more than 2,000 buildings were damaged or destroyed by the blast at the Prva Iskra plant.",
+    "The facility manufactures explosives and military defense materials. While emergency crews clear debris and aid victims, the precise cause of the catastrophe remains fiercely contested.",
+    "Authorities and local observers are weighing several competing explanations. Speculation continues to swirl between workplace negligence, sudden mechanical failure, or deliberate foreign sabotage."
+   ],
+   "qs": [
+    [
+     "How many buildings were damaged or destroyed in the blast at Serbia's Prva Iskra plant?",
+     "More than 2,000 buildings."
+    ]
+   ],
+   "src": [
+    [
+     "BBC: In the absence of answers, rumours swirl over deadly Serbian explosion",
+     "https://www.bbc.co.uk/news/articles/cm702ly4n49eo?at_medium=RSS&at_campaign=rss"
+    ],
+    [
+     "BBC: Satellite images reveal scale of Serbia blast damage",
+     "https://www.bbc.co.uk/news/videos/cw8084m18ry3o?at_medium=RSS&at_campaign=rss"
     ]
    ]
   },
   {
    "h": 14,
    "t": "Recall",
-   "title": "Recall: Recent conflicts and historic boundaries",
-   "body": [
-    "Time to test your grasp of recent global news and geographical quirks."
-   ],
+   "title": "Midday recall",
+   "body": [],
    "qs": [
     [
-     "Who took office as Israel's new prime minister after ousting Benjamin Netanyahu?",
-     "Gadi Eisenkot."
+     "What unusual status did Neutral Moresnet hold for more than a century?",
+     "It was a neutral, semi-independent territory co-governed because of an unresolved dispute over a zinc mine."
     ],
     [
-     "How does the divided town of Baarle determine whether a household pays taxes to Belgium or the Netherlands?",
-     "Through the 'front door rule,' where a property's jurisdiction is determined by the side of the border where its front door opens."
+     "Who stepped down as Belgium's prime minister following the collapse of national budget talks?",
+     "Bart De Wever."
     ]
    ],
    "src": []
@@ -124,15 +124,16 @@
   {
    "h": 15,
    "t": "Story",
-   "title": "The island nobody wanted to govern",
+   "title": "The inquiry that brought down Golda Meir",
    "body": [
-    "Between Egypt and Sudan lies Bir Tawil, a barren 2,060-square-kilometer patch of land that neither nation claims. The strange political vacuum exists because of conflicting colonial maps drawn in the late 19th and early 20th centuries.",
-    "If either country claimed Bir Tawil, it would legally forfeit its claim to the much larger and more valuable Hala'ib Triangle nearby. Consequently, both nations pretend Bir Tawil does not exist on their official maps, making it one of the few unclaimed land areas on Earth. Why fight over sand when a coast is at stake?"
+    "In October 1973, surprise attacks on Yom Kippur shattered Israel's belief that its borders were impregnable. Public fury was so intense that the government formed the Agranat Commission, an independent judicial panel tasked with dissecting how the military missed every warning sign.",
+    "The commission found that intelligence chiefs suffered from 'the concept'—a stubborn cognitive bias assuming Arab armies would never attack without superior air power.",
+    "Although the inquiry cleared Prime Minister Golda Meir of direct military culpability, the public felt betrayed by the government's complacency. The resulting political storm forced Meir to resign just months later."
    ],
    "qs": [
     [
-     "Why do both Egypt and Sudan refuse to assert sovereignty over Bir Tawil?",
-     "Claiming Bir Tawil requires accepting a boundary map that forfeits their claim to the more valuable coastal Hala'ib Triangle."
+     "What did the 1974 Agranat Commission identify as a primary cause of Israel's military unpreparedness?",
+     "Intelligence chiefs suffered from a rigid bias ('the concept') that blinded them to evidence of an imminent invasion."
     ]
    ],
    "src": []
@@ -140,39 +141,38 @@
   {
    "h": 16,
    "t": "News",
-   "title": "BP exits North Sea in multi-billion dollar deal",
+   "title": "Dozens trapped after blast in Indian coal mine",
    "body": [
-    "Energy giant BP has agreed to a $3.6 billion deal to exit the North Sea after operating there for 60 years. The major corporate pivot is expected to trigger intense debate across Britain regarding future energy strategies and domestic oil production.",
-    "Background: The North Sea has been a cornerstone of UK energy supply for decades. Critics and supporters dispute what this sale means for national energy security versus climate transition goals."
+    "Emergency crews in West Bengal, India, are racing against time to reach over 50 workers trapped deep underground. A violent explosion tore through a coal mine early Monday, collapsing subterranean access tunnels and cutting off communications.",
+    "Rescue teams equipped with specialized gear are attempting to stabilize the collapsed shafts to reach the missing miners.",
+    "Underground coal explosions frequently occur when pockets of flammable methane gas or combustible coal dust ignite. Officials have not yet confirmed the explosion's cause as teams focus on circulating breathable air into the trapped chambers."
    ],
    "qs": [
     [
-     "How much was BP's deal to exit the North Sea?",
-     "$3.6 billion."
+     "What occurred at a coal mine in West Bengal, India?",
+     "An underground explosion trapped more than 50 workers."
     ]
    ],
    "src": [
     [
-     "BBC: BP agrees $3.6bn deal to exit North Sea after 60 years",
-     "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss"
+     "BBC: Race to find survivors as dozens feared trapped in India coal mine",
+     "https://www.bbc.co.uk/news/articles/c32l5875vrpqo?at_medium=RSS&at_campaign=rss"
     ]
    ]
   },
   {
    "h": 17,
    "t": "Recall",
-   "title": "Recall: Economics, borders, and recent headlines",
-   "body": [
-    "Let's see how well you recall recent historical lessons and news items."
-   ],
+   "title": "Afternoon recall",
+   "body": [],
    "qs": [
     [
-     "Which legal decrees dismantled Catalonia's regional autonomy and institutions after the 1714 siege of Barcelona?",
-     "The Nueva Planta decrees issued by King Philip V."
+     "Why did Israeli Prime Minister Golda Meir resign following the publication of the Agranat Commission report?",
+     "Public outrage over the revealed systemic failures and security complacency forced her out of office."
     ],
     [
-     "What was the primary cause of the massive blast in Barić, Serbia, according to officials?",
-     "The cause remains unclear, and officials have warned against speculation."
+     "What happened to the American pilot whose aircraft went down near the Strait of Hormuz?",
+     "The pilot ejected safely, was rescued by a drone boat, and the crash was determined to be friendly fire."
     ]
    ],
    "src": []
@@ -180,15 +180,16 @@
   {
    "h": 18,
    "t": "Story",
-   "title": "The quiet machines that blinded sonars",
+   "title": "Why early blood transfusions were a coin toss",
    "body": [
-    "During the Cold War, the United States desperately wanted to keep its submarines quiet, but a massive espionage breach changed everything. A Japanese firm illegally sold advanced computer-controlled milling machines to the Soviet Union in the early 1980s.",
-    "These precision machines allowed Soviet shipyards to carve propeller blades with microscopic accuracy. The result was a dramatic reduction in cavitation noise—the tiny exploding bubbles that normally give away a submarine's location to sonar. Sometimes, a tiny gear changes the balance of global power."
+    "Until 1900, getting a blood transfusion was essentially Russian roulette. A patient might miraculously revive, or they might suffer violent fever, black urine, and swift kidney failure. Doctors believed all human blood was identical and blamed deaths on bad technique.",
+    "Austrian scientist Karl Landsteiner suspected chemistry was at fault. He gathered blood samples from his laboratory colleagues, separated the red cells from the liquid serum, and mixed them in glass test tubes.",
+    "Some combinations blended smoothly, while others clumped together like sour milk. Landsteiner had discovered blood groups (A, B, and O). Transfusions only succeed when donor and recipient types match, preventing the immune system from attacking foreign red cells."
    ],
    "qs": [
     [
-     "How did illicitly acquired milling machines help Soviet submarines evade Western sonar?",
-     "They carved propellers with such precision that they eliminated cavitation noise in the water."
+     "What caused transfusions to frequently kill patients before Karl Landsteiner's discovery?",
+     "Incompatible blood types caused the recipient's immune antibodies to attack donor blood cells, making them clump lethally."
     ]
    ],
    "src": []
@@ -196,18 +197,16 @@
   {
    "h": 19,
    "t": "Recall",
-   "title": "Recall: Cold War tech and medieval finance",
-   "body": [
-    "A quick look back at some of our most intriguing historical deep dives."
-   ],
+   "title": "Late recall",
+   "body": [],
    "qs": [
     [
-     "How did illicitly acquired milling machines help Soviet submarines evade Western sonar?",
-     "They carved propellers with such precision that they eliminated cavitation noise in the water."
+     "How did Karl Landsteiner discover human blood groups in 1900?",
+     "He cross-mixed red blood cells and serum from his lab colleagues and observed which pairs clumped together."
     ],
     [
-     "Why were medieval English tally sticks split lengthwise down the center?",
-     "To prevent forgery, because the unique wood grain and notches ensured only the authentic matching halves would fit together."
+     "How much was BP's deal to sell off its North Sea oil and gas assets after 60 years?",
+     "$3.6 billion."
     ]
    ],
    "src": []
@@ -215,15 +214,16 @@
   {
    "h": 20,
    "t": "Connect",
-   "title": "Connecting monetary symbols and geopolitical voids",
+   "title": "The political fallout of wartime investigations",
    "body": [
-    "Both the stone wheels of Yap and the unclaimed sands of Bir Tawil demonstrate the immense power of human agreement. Whether it is a giant stone whose purchasing power survives at the bottom of the sea through sheer consensus, or a desert left empty because mapmakers drew lines that nations refuse to cross, physical reality often takes a backseat to human rules.",
-    "What psychological factor do Yap's rai stones and the unclaimed territory of Bir Tawil share in common? They both derive their status entirely from what societies choose to acknowledge—or refuse to acknowledge—on a collective map."
+    "Today's decision by Israel to investigate the October 7 intelligence breakdown mirrors the fateful inquiry launched after the 1973 Yom Kippur War. In both cases, unexpected military strikes shattered public faith in national defense strategies.",
+    "State commissions of inquiry do more than uncover tactical errors; they hold institutional mirrors up to political leadership. In 1974, the Agranat Commission's findings galvanized civil protests that ultimately forced Prime Minister Golda Meir from power.",
+    "As Israel's new cabinet launches this long-delayed inquiry, it faces the same delicate balance: investigating deep structural failures without paralyzing the armed forces or shielding top decision-makers from public accountability."
    ],
    "qs": [
     [
-     "What psychological factor do Yap's rai stones and the unclaimed territory of Bir Tawil share in common?",
-     "They both derive their status entirely from what societies choose to acknowledge—or refuse to acknowledge—on a collective map."
+     "Why do independent inquiries into military surprises often create severe political upheaval?",
+     "They uncover systemic complacency and intelligence blind spots, destroying public trust in the governing leaders."
     ]
    ],
    "src": []
@@ -231,22 +231,20 @@
   {
    "h": 21,
    "t": "Night recap",
-   "title": "Night recap: Earthquakes, tally sticks, and stones",
-   "body": [
-    "Let's lock in everything you covered today before you call it a night."
-   ],
+   "title": "Night recap",
+   "body": [],
    "qs": [
     [
-     "How many people were reported killed in the Gansu earthquake?",
-     "At least 61 people."
+     "What happens physiologically when incompatible blood groups are mixed in a patient's veins?",
+     "Antibodies in the recipient's serum attack foreign red blood cells, causing them to clump (agglutinate) and burst."
     ],
     [
-     "Why were medieval English tally sticks split lengthwise down the center?",
-     "To prevent forgery, because the unique wood grain and notches ensured only the authentic matching halves would fit together."
+     "What physical asset failed to materialize when Mississippi Company investors tried to redeem their paper shares in 1720?",
+     "Actual gold and silver coin, because the company's Louisiana colony was mostly undeveloped wilderness."
     ],
     [
-     "What determined the purchasing power of a Yap rai stone even after it sank to the seabed?",
-     "Shared community consensus that acknowledged the stone existed and recognized who owned it."
+     "Why do Egypt and Sudan both refuse to lay claim to the desert region of Bir Tawil?",
+     "Claiming Bir Tawil requires accepting a boundary map that forfeits their claim to the more valuable Hala'ib Triangle."
     ]
    ],
    "src": []
