@@ -390,5 +390,54 @@
   "q": "What hygiene procedure did Ignaz Semmelweis introduce to dramatically reduce maternity ward death rates in Vienna?",
   "a": "Washing hands and surgical instruments in a chlorinated lime solution.",
   "type": "Story"
+ },
+ {
+  "date": "2026-12-13",
+  "title": "The wooden sticks that ran England's treasury",
+  "q": "Why were medieval English tally sticks split lengthwise down the center?",
+  "a": "To prevent forgery, because the unique wood grain and notches ensured only the authentic matching halves would fit together.",
+  "type": "Story"
+ },
+ {
+  "date": "2026-12-13",
+  "title": "Sabotage investigated after deadly blast at Serbian plant",
+  "q": "",
+  "a": "",
+  "type": "News"
+ },
+ {
+  "date": "2026-12-13",
+  "title": "The town where borders cut through living rooms",
+  "q": "How does the divided town of Baarle determine whether a household pays taxes to Belgium or the Netherlands?",
+  "a": "Through the 'front door rule,' where a property's jurisdiction is determined by the side of the border where its front door opens.",
+  "type": "Story"
+ },
+ {
+  "date": "2026-12-13",
+  "title": "Canada and India conclude broad bilateral tariff deal",
+  "q": "",
+  "a": "",
+  "type": "News"
+ },
+ {
+  "date": "2026-12-13",
+  "title": "When Catalonia lost its ancient laws",
+  "q": "Which legal decrees dismantled Catalonia's regional autonomy and institutions after the 1714 siege of Barcelona?",
+  "a": "The Nueva Planta decrees issued by King Philip V.",
+  "type": "Story"
+ },
+ {
+  "date": "2026-12-13",
+  "title": "Ukraine and Russia back Trump-led holiday ceasefire plans",
+  "q": "",
+  "a": "",
+  "type": "News"
+ },
+ {
+  "date": "2026-12-13",
+  "title": "The first clinical trial began with twelve scurvy sailors",
+  "q": "What medical breakthrough did James Lind achieve aboard HMS Salisbury in 1747?",
+  "a": "He conducted the first controlled clinical trial, proving that citrus fruits cure scurvy.",
+  "type": "Story"
  }
 ]

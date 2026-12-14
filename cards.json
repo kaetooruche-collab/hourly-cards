@@ -1,14 +1,13 @@
 {
- "date": "2026-12-13",
+ "date": "2026-12-14",
  "cards": [
   {
    "h": 9,
    "t": "Story",
-   "title": "The wooden sticks that ran England's treasury",
+   "title": "The debt token that used notched sticks",
    "body": [
-    "In the twelfth century, England solved a major accounting crisis not with paper or gold, but with sticks of hazelwood. King Henry I needed a foolproof way to record tax collections across a realm where few people could read or write.",
-    "Treasury clerks carved notches into hazelwood sticks to represent specific sums owed, then split the stick lengthwise down the center. The taxpayer kept the shorter half, known as the foil, while the king retained the longer piece, called the stock. Because the grain and irregular split were entirely unique, forging a matching receipt was impossible.",
-    "These tally sticks proved so reliable that merchants began trading the king's 'stocks' as reliable currency, originating our modern financial vocabulary."
+    "Before paper money became common, medieval England ran its treasury using 'tally sticks'—hazel wood notched to record taxes and debts. The stick was split lengthwise down the center so both the king and the taxpayer kept a matching half.",
+    "This clever physical hack prevented forgery because the unique wood grain and hand-carved notches meant only the authentic matching piece would fit. It is a stunning reminder of how physical security outsmarted counterfeiters long before digital encryption existed."
    ],
    "qs": [
     [
@@ -21,39 +20,43 @@
   {
    "h": 10,
    "t": "News",
-   "title": "Sabotage investigated after deadly blast at Serbian plant",
+   "title": "Earthquake strikes remote Chinese region",
    "body": [
-    "Thirteen people have died and nearly 1,800 were injured after a series of massive explosions tore through an explosives factory in Serbia. Thick smoke continued to rise from the destroyed site, and local authorities prevented displaced residents from returning to their homes.",
-    "Investigators announced they have not ruled out deliberate sabotage as the cause of the disaster. Background: the site manufactured industrial and military munitions, environments where volatile materials can trigger chain-reaction detonations.",
-    "Officials emphasized that the exact trigger remains unconfirmed, with forensic cordons maintained as emergency workers search the debris."
+    "A magnitude 5.8 earthquake struck Gansu province in China's north-west, killing at least 61 people and injuring many more. Rescue teams are racing against freezing weather conditions to find survivors trapped in collapsed buildings and homes.",
+    "Background: The mountainous region is prone to seismic activity. Officials claim dozens remain trapped as rescue operations continue in heavy snow."
    ],
-   "qs": [],
+   "qs": [
+    [
+     "How many people were reported killed in the Gansu earthquake?",
+     "At least 61 people."
+    ]
+   ],
    "src": [
     [
-     "BBC: Smoke rises from site of Serbia blast as cause remains unclear",
-     "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss"
+     "BBC: China earthquake kills 61 as rescuers search for survivors in freezing weather",
+     "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss"
     ],
     [
-     "BBC: What we know about the deadly Serbia factory blast",
-     "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo?at_medium=RSS&at_campaign=rss"
+     "BBC: Scores killed as earthquake strikes mountainous Chinese region",
+     "https://www.bbc.co.uk/news/videos/c98r7638km4eo?at_medium=RSS&at_campaign=rss"
     ]
    ]
   },
   {
    "h": 11,
    "t": "Recall",
-   "title": "Midday review: Treasury sticks and European resignations",
+   "title": "Recall: Ancient tokens and modern worries",
    "body": [
-    "Test your memory on the ancient methods of record-keeping and political developments from earlier this week."
+    "Let's check your memory on recent economic and historical concepts before moving forward."
    ],
    "qs": [
     [
-     "Why were medieval English tally sticks split into two matching halves?",
-     "To prevent counterfeiting, as the unique wood grain ensured only the original pieces could fit together."
+     "What physical backing failed to materialize when Mississippi Company investors tried to cash in their shares?",
+     "Actual gold and silver coin, as the Louisiana territory was largely swamp rather than a treasure trove."
     ],
     [
-     "Who resigned as Belgium's prime minister following failed budget negotiations?",
-     "Bart De Wever."
+     "Why were medieval English tally sticks split lengthwise down the center?",
+     "To prevent forgery, because the unique wood grain and notches ensured only the authentic matching halves would fit together."
     ]
    ],
    "src": []
@@ -61,13 +64,56 @@
   {
    "h": 12,
    "t": "Story",
-   "title": "The town where borders cut through living rooms",
+   "title": "The currency shaped by a shared promise",
    "body": [
-    "In the border town of Baarle, a single stride across the pavement carries you between Belgium and the Netherlands. The boundary is not a clean line, but an intricate patchwork of twenty-two Belgian enclaves inside Dutch territory, alongside several Dutch counter-enclaves inside Belgium.",
-    "This geopolitical maze originated in medieval land deals between twelfth-century dukes. Today, white painted crosses mark national borders slicing through sidewalks, restaurants, and living rooms.",
-    "To resolve administrative confusion, the town instituted the 'front door rule.' A resident's nationality and local tax obligations belong to whichever country their front door opens into. When a border splits a front door directly, the house receives two separate addresses and national flags."
+    "On the remote island of Yap, the local currency consisted of massive, heavy stone wheels known as rai stones. Because these stones were too cumbersome to move during transactions, residents simply left them in place and relied entirely on a community memory bank to track who owned what.",
+    "In one famous instance, a large stone sank to the ocean floor while being transported on a boat. The community agreed that the stone's economic power remained completely unaffected because everyone still recognized its ownership. What is money, after all, if not a shared story?"
    ],
    "qs": [
+    [
+     "What determined the purchasing power of a Yap rai stone even after it sank to the seabed?",
+     "Shared community consensus that acknowledged the stone existed and recognized who owned it."
+    ]
+   ],
+   "src": []
+  },
+  {
+   "h": 13,
+   "t": "News",
+   "title": "Ceasefire and inquiries take center stage",
+   "body": [
+    "Russia has confirmed Christmas and New Year ceasefires in Ukraine, potentially giving troops a few days of respite. Meanwhile, Israel's new cabinet has approved an official inquiry into the security failures surrounding the October 7, 2023 attack.",
+    "Background: The inquiry marks the first time authorities will formally investigate the events leading up to the Hamas-led assault. Disputed points remain over the exact terms and long-term durability of the proposed holiday truces."
+   ],
+   "qs": [
+    [
+     "What did Russia confirm regarding holiday periods in Ukraine?",
+     "Christmas and New Year ceasefires."
+    ]
+   ],
+   "src": [
+    [
+     "BBC: Israel's new cabinet approves inquiry into 7 October 2023 attack",
+     "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss"
+    ],
+    [
+     "BBC: Russia confirms Christmas and New Year ceasefires in Ukraine",
+     "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss"
+    ]
+   ]
+  },
+  {
+   "h": 14,
+   "t": "Recall",
+   "title": "Recall: Recent conflicts and historic boundaries",
+   "body": [
+    "Time to test your grasp of recent global news and geographical quirks."
+   ],
+   "qs": [
+    [
+     "Who took office as Israel's new prime minister after ousting Benjamin Netanyahu?",
+     "Gadi Eisenkot."
+    ],
     [
      "How does the divided town of Baarle determine whether a household pays taxes to Belgium or the Netherlands?",
      "Through the 'front door rule,' where a property's jurisdiction is determined by the side of the border where its front door opens."
@@ -76,54 +122,17 @@
    "src": []
   },
   {
-   "h": 13,
-   "t": "News",
-   "title": "Canada and India conclude broad bilateral tariff deal",
-   "body": [
-    "Canada and India have concluded formal negotiations to cut or eliminate the majority of bilateral tariffs between the two nations, Canadian leader Carney announced. Bilateral tariffs are cross-border import duties charged on goods shipped directly between two partner nations.",
-    "Leaders from both countries confirmed the breakthrough, describing the agreement as a significant milestone to deepen international commerce and lower supply costs. Background: diplomatic and trade negotiations between Ottawa and New Delhi had experienced protracted friction over regional supply protectionism.",
-    "Officials stated the accord will open access for major export sectors, though full schedules for phasing out specific tariff lines have not yet been released."
-   ],
-   "qs": [],
-   "src": [
-    [
-     "BBC: Canada and India will cut or eliminate most bilateral tariffs, Carney says",
-     "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss"
-    ]
-   ]
-  },
-  {
-   "h": 14,
-   "t": "Recall",
-   "title": "Afternoon check: Divided doorways and interest rates",
-   "body": [
-    "Review your recall on today's geographic peculiarities and economic decisions from recent days."
-   ],
-   "qs": [
-    [
-     "Under Baarle's municipal rules, what physical architectural feature determines which nation's tax laws apply to a residence?",
-     "The front door."
-    ],
-    [
-     "What did the US Federal Reserve do regarding interest rates in December 2026?",
-     "It hiked US interest rates and signaled that further increases were likely in 2027."
-    ]
-   ],
-   "src": []
-  },
-  {
    "h": 15,
    "t": "Story",
-   "title": "When Catalonia lost its ancient laws",
+   "title": "The island nobody wanted to govern",
    "body": [
-    "Catalonia was not originally a Spanish province, but a self-governing principality with its own parliament, constitution, and legal rights under the Crown of Aragon. That centuries-old self-governance vanished abruptly in 1714 after the brutal fourteen-month siege of Barcelona during the War of the Spanish Succession.",
-    "After capturing the city, King Philip V decreed the Nueva Planta, which abolished all traditional Catalan constitutions, administrative bodies, and legal rights to create a centralized Spanish crown. Catalan was banned from official administration and legal courts.",
-    "Today, Catalans celebrate their National Day on September 11 not to honor a triumph, but to commemorate the 1714 defeat that dismantled their regional autonomy."
+    "Between Egypt and Sudan lies Bir Tawil, a barren 2,060-square-kilometer patch of land that neither nation claims. The strange political vacuum exists because of conflicting colonial maps drawn in the late 19th and early 20th centuries.",
+    "If either country claimed Bir Tawil, it would legally forfeit its claim to the much larger and more valuable Hala'ib Triangle nearby. Consequently, both nations pretend Bir Tawil does not exist on their official maps, making it one of the few unclaimed land areas on Earth. Why fight over sand when a coast is at stake?"
    ],
    "qs": [
     [
-     "Which legal decrees dismantled Catalonia's regional autonomy and institutions after the 1714 siege of Barcelona?",
-     "The Nueva Planta decrees issued by King Philip V."
+     "Why do both Egypt and Sudan refuse to assert sovereignty over Bir Tawil?",
+     "Claiming Bir Tawil requires accepting a boundary map that forfeits their claim to the more valuable coastal Hala'ib Triangle."
     ]
    ],
    "src": []
@@ -131,35 +140,39 @@
   {
    "h": 16,
    "t": "News",
-   "title": "Ukraine and Russia back Trump-led holiday ceasefire plans",
+   "title": "BP exits North Sea in multi-billion dollar deal",
    "body": [
-    "Both Ukraine and Russia have signaled support for proposed Christmas and New Year ceasefires backed by US President Donald Trump. A ceasefire is an agreed temporary cessation of active combat operations between conflicting forces.",
-    "Russian President Vladimir Putin and Ukrainian President Volodymyr Zelensky held separate telephone discussions with Trump to evaluate the initiative. The proposed pause in hostilities was paired with talks regarding a reciprocal exchange of captured prisoners.",
-    "Background: multiple previous holiday ceasefire attempts in the conflict collapsed amid mutual claims of violations. Officials noted that monitoring mechanisms and formal enforcement criteria for the proposed truce remain unfinalized."
+    "Energy giant BP has agreed to a $3.6 billion deal to exit the North Sea after operating there for 60 years. The major corporate pivot is expected to trigger intense debate across Britain regarding future energy strategies and domestic oil production.",
+    "Background: The North Sea has been a cornerstone of UK energy supply for decades. Critics and supporters dispute what this sale means for national energy security versus climate transition goals."
    ],
-   "qs": [],
+   "qs": [
+    [
+     "How much was BP's deal to exit the North Sea?",
+     "$3.6 billion."
+    ]
+   ],
    "src": [
     [
-     "BBC: Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
-     "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss"
+     "BBC: BP agrees $3.6bn deal to exit North Sea after 60 years",
+     "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss"
     ]
    ]
   },
   {
    "h": 17,
    "t": "Recall",
-   "title": "Late day checkpoint: Sieges and capital deals",
+   "title": "Recall: Economics, borders, and recent headlines",
    "body": [
-    "Quickly test your memory on regional political history and founding compromises."
+    "Let's see how well you recall recent historical lessons and news items."
    ],
    "qs": [
     [
-     "Which royal decrees stripped Catalonia of its historic parliament and autonomy in the early eighteenth century?",
-     "The Nueva Planta decrees."
+     "Which legal decrees dismantled Catalonia's regional autonomy and institutions after the 1714 siege of Barcelona?",
+     "The Nueva Planta decrees issued by King Philip V."
     ],
     [
-     "What major compromise did Alexander Hamilton make to win Southern support for assuming state debts in 1790?",
-     "He agreed to place the national capital in the South along the Potomac River."
+     "What was the primary cause of the massive blast in Barić, Serbia, according to officials?",
+     "The cause remains unclear, and officials have warned against speculation."
     ]
    ],
    "src": []
@@ -167,16 +180,15 @@
   {
    "h": 18,
    "t": "Story",
-   "title": "The first clinical trial began with twelve scurvy sailors",
+   "title": "The quiet machines that blinded sonars",
    "body": [
-    "In 1747, Royal Navy physician James Lind conducted the earliest recorded controlled clinical trial on board the warship HMS Salisbury. Scurvy—a horrifying sickness marked by hemorrhaging gums, reopened old wounds, and severe exhaustion—was killing far more sailors than enemy naval engagements.",
-    "Lind selected twelve scurvy-afflicted seamen with comparable symptoms, kept their basic food identical, and divided them into pairs receiving distinct daily treatments: cider, sulfuric acid, vinegar, seawater, garlic paste, or two oranges and a lemon.",
-    "Within six days, the pair fed citrus fruits experienced a remarkable recovery, with one returning to shipboard duties. Lind had proved the cure, though the Admiralty waited decades before mandating citrus rations."
+    "During the Cold War, the United States desperately wanted to keep its submarines quiet, but a massive espionage breach changed everything. A Japanese firm illegally sold advanced computer-controlled milling machines to the Soviet Union in the early 1980s.",
+    "These precision machines allowed Soviet shipyards to carve propeller blades with microscopic accuracy. The result was a dramatic reduction in cavitation noise—the tiny exploding bubbles that normally give away a submarine's location to sonar. Sometimes, a tiny gear changes the balance of global power."
    ],
    "qs": [
     [
-     "What medical breakthrough did James Lind achieve aboard HMS Salisbury in 1747?",
-     "He conducted the first controlled clinical trial, proving that citrus fruits cure scurvy."
+     "How did illicitly acquired milling machines help Soviet submarines evade Western sonar?",
+     "They carved propellers with such precision that they eliminated cavitation noise in the water."
     ]
    ],
    "src": []
@@ -184,18 +196,18 @@
   {
    "h": 19,
    "t": "Recall",
-   "title": "Evening recall: Medical tests and diplomatic calls",
+   "title": "Recall: Cold War tech and medieval finance",
    "body": [
-    "Test yourself on historical scientific experiments and today's diplomatic announcements."
+    "A quick look back at some of our most intriguing historical deep dives."
    ],
    "qs": [
     [
-     "Which treatment proved successful during James Lind's scurvy experiment on naval sailors?",
-     "Oranges and lemons (citrus fruits)."
+     "How did illicitly acquired milling machines help Soviet submarines evade Western sonar?",
+     "They carved propellers with such precision that they eliminated cavitation noise in the water."
     ],
     [
-     "Which two warring nations signaled support for a Trump-backed holiday ceasefire proposal?",
-     "Ukraine and Russia."
+     "Why were medieval English tally sticks split lengthwise down the center?",
+     "To prevent forgery, because the unique wood grain and notches ensured only the authentic matching halves would fit together."
     ]
    ],
    "src": []
@@ -203,16 +215,15 @@
   {
    "h": 20,
    "t": "Connect",
-   "title": "Physical solutions for invisible borders",
+   "title": "Connecting monetary symbols and geopolitical voids",
    "body": [
-    "Modern civilization relies heavily on invisible agreements, like fiscal debt and national jurisdictions. When these legal abstractions cause friction, societies frequently anchor them to tangible physical artifacts.",
-    "In medieval England, trust in the monarch's debt relied on the natural grain of split hazelwood tally sticks. In the town of Baarle, conflicting sovereignty and fiscal claims were settled not by moving borders, but by identifying which side of a boundary a front door swings into.",
-    "Both systems reveal that when human institutions grow overly complex, people create clarity by turning abstract legal concepts into tamper-evident physical objects."
+    "Both the stone wheels of Yap and the unclaimed sands of Bir Tawil demonstrate the immense power of human agreement. Whether it is a giant stone whose purchasing power survives at the bottom of the sea through sheer consensus, or a desert left empty because mapmakers drew lines that nations refuse to cross, physical reality often takes a backseat to human rules.",
+    "What psychological factor do Yap's rai stones and the unclaimed territory of Bir Tawil share in common? They both derive their status entirely from what societies choose to acknowledge—or refuse to acknowledge—on a collective map."
    ],
    "qs": [
     [
-     "How do medieval English tally sticks and Baarle's 'front door rule' share a common strategy for governance?",
-     "Both turn complex, abstract legal relationships—tax debt and international jurisdiction—into visible, physical objects that are difficult to dispute."
+     "What psychological factor do Yap's rai stones and the unclaimed territory of Bir Tawil share in common?",
+     "They both derive their status entirely from what societies choose to acknowledge—or refuse to acknowledge—on a collective map."
     ]
    ],
    "src": []
@@ -220,22 +231,22 @@
   {
    "h": 21,
    "t": "Night recap",
-   "title": "Night recap: Trade deals, explosions, and bad money",
+   "title": "Night recap: Earthquakes, tally sticks, and stones",
    "body": [
-    "Consolidate today's key insights alongside critical facts from recent days before closing your review."
+    "Let's lock in everything you covered today before you call it a night."
    ],
    "qs": [
     [
-     "What major economic trade accord did Canada and India announce today?",
-     "They concluded negotiations to cut or eliminate the majority of bilateral tariffs between them."
+     "How many people were reported killed in the Gansu earthquake?",
+     "At least 61 people."
     ],
     [
-     "How many people were killed in the Serbian factory explosion according to the latest figures?",
-     "Thirteen people."
+     "Why were medieval English tally sticks split lengthwise down the center?",
+     "To prevent forgery, because the unique wood grain and notches ensured only the authentic matching halves would fit together."
     ],
     [
-     "What economic principle states that bad money drives out good money when both circulate at equal face value?",
-     "Gresham's Law."
+     "What determined the purchasing power of a Yap rai stone even after it sank to the seabed?",
+     "Shared community consensus that acknowledged the stone existed and recognized who owned it."
     ]
    ],
    "src": []
