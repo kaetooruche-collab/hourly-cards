@@ -488,5 +488,54 @@
   "q": "How did illicitly acquired milling machines help Soviet submarines evade Western sonar?",
   "a": "They carved propellers with such precision that they eliminated cavitation noise in the water.",
   "type": "Story"
+ },
+ {
+  "date": "2026-12-15",
+  "title": "The slow poison in Rome's silver coins",
+  "q": "What method did Roman emperors use to secretly stretch their treasury funds?",
+  "a": "They debased the currency by mixing cheap copper into silver coins to produce more money with less silver.",
+  "type": "Story"
+ },
+ {
+  "date": "2026-12-15",
+  "title": "Israel approves official inquiry into October 7",
+  "q": "What did Israel's new cabinet approve regarding the 7 October 2023 attack?",
+  "a": "An official state inquiry into the authorities' security and intelligence failures.",
+  "type": "News"
+ },
+ {
+  "date": "2026-12-15",
+  "title": "The tiny country born from a zinc mine",
+  "q": "Why was the neutral microstate of Neutral Moresnet established in 1816?",
+  "a": "Prussia and the Netherlands could not agree on who owned a valuable local zinc mine, so they declared the area neutral.",
+  "type": "Story"
+ },
+ {
+  "date": "2026-12-15",
+  "title": "Satellite images reveal scale of Serbian factory blast",
+  "q": "How many buildings were damaged or destroyed in the blast at Serbia's Prva Iskra plant?",
+  "a": "More than 2,000 buildings.",
+  "type": "News"
+ },
+ {
+  "date": "2026-12-15",
+  "title": "The inquiry that brought down Golda Meir",
+  "q": "What did the 1974 Agranat Commission identify as a primary cause of Israel's military unpreparedness?",
+  "a": "Intelligence chiefs suffered from a rigid bias ('the concept') that blinded them to evidence of an imminent invasion.",
+  "type": "Story"
+ },
+ {
+  "date": "2026-12-15",
+  "title": "Dozens trapped after blast in Indian coal mine",
+  "q": "What occurred at a coal mine in West Bengal, India?",
+  "a": "An underground explosion trapped more than 50 workers.",
+  "type": "News"
+ },
+ {
+  "date": "2026-12-15",
+  "title": "Why early blood transfusions were a coin toss",
+  "q": "What caused transfusions to frequently kill patients before Karl Landsteiner's discovery?",
+  "a": "Incompatible blood types caused the recipient's immune antibodies to attack donor blood cells, making them clump lethally.",
+  "type": "Story"
  }
 ]
