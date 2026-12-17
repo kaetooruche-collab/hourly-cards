@@ -537,5 +537,54 @@
   "q": "What caused transfusions to frequently kill patients before Karl Landsteiner's discovery?",
   "a": "Incompatible blood types caused the recipient's immune antibodies to attack donor blood cells, making them clump lethally.",
   "type": "Story"
+ },
+ {
+  "date": "2026-12-16",
+  "title": "The weight of a stamp in the global market",
+  "q": "What economic problem emerged when colonial Virginia used tobacco as legal tender?",
+  "a": "Farmers paid taxes with low-quality, moldy leaves while hoarding the best crops.",
+  "type": "Story"
+ },
+ {
+  "date": "2026-12-16",
+  "title": "Europe votes to leave NASA and SpaceX behind",
+  "q": "Which two American entities have Europe traditionally relied upon for human spaceflight?",
+  "a": "NASA and SpaceX.",
+  "type": "News"
+ },
+ {
+  "date": "2026-12-16",
+  "title": "The maps that carved a continent in five weeks",
+  "q": "Why was British lawyer Cyril Radcliffe chosen to draw the partition border dividing India and Pakistan?",
+  "a": "Because he had never visited India, which authorities believed would make him impartial.",
+  "type": "Story"
+ },
+ {
+  "date": "2026-12-16",
+  "title": "Tesla self-driving tech gains sweeping EU approval",
+  "q": "What major regulatory milestone did Tesla's self-driving system achieve in Europe?",
+  "a": "It was approved for use across the entire European Union.",
+  "type": "News"
+ },
+ {
+  "date": "2026-12-16",
+  "title": "The poison pennies of ancient Rome",
+  "q": "How did Roman emperors secretly stretch their treasury funds during financial crises?",
+  "a": "They debased the currency by mixing cheap copper into silver coins to produce more money with less silver.",
+  "type": "Story"
+ },
+ {
+  "date": "2026-12-16",
+  "title": "BP exits the North Sea after sixty years",
+  "q": "How much was BP's deal to exit the North Sea after sixty years?",
+  "a": "$3.6 billion.",
+  "type": "News"
+ },
+ {
+  "date": "2026-12-16",
+  "title": "The doctor who washed his hands into history",
+  "q": "What hygiene procedure did Ignaz Semmelweis introduce to dramatically reduce maternity ward death rates in Vienna?",
+  "a": "Washing hands and surgical instruments in a chlorinated lime solution.",
+  "type": "Story"
  }
 ]

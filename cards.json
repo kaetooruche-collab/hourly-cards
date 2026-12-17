@@ -1,15 +1,55 @@
 {
- "date": "2026-12-16",
+ "date": "2026-12-17",
  "cards": [
   {
    "h": 9,
    "t": "Story",
-   "title": "The weight of a stamp in the global market",
+   "title": "The imaginary currency that healed a country",
    "body": [
-    "Before paper currency had serial numbers or governments backed coins with gold, confidence was sometimes pegged to the most ordinary items. In colonial Virginia, severe shortages of hard coin forced the local legislature to make tobacco leaves legal tender for paying taxes and debts. Because tobacco could be smoked, traded, or consumed, it held intrinsic utility.",
-    "However, this created a massive quality control problem. Farmers naturally tried to pay their taxes with the lowest-grade, moldy leaves while hoarding the high-grade crop for themselves. To fix this, Virginia established state-run inspection warehouses to burn substandard leaves, proving that even a primitive commodity money requires strict rules to maintain trust."
+    "Imagine curing runaway inflation with phantom money that nobody could actually spend. In 1993, Brazil was caught in hyperinflation exceeding 2,000 percent a year. Shopkeepers updated price tags twice a day, and citizens scrambled to convert paychecks into food before value evaporated overnight.",
+    "Four economists devised an audacious trick called the Unit of Real Value (URV). It had no banknotes and existed only as an official index pegged to the US dollar. Stores displayed every price in stable URVs, but shoppers paid in the old, crumbling cruzeiros at that day's conversion rate.",
+    "Once people stopped expecting daily price jumps, the government swapped the URV into tangible cash—the Brazilian real. Inflation plunged almost immediately."
    ],
    "qs": [
+    [
+     "How did Brazil use the imaginary \"Unit of Real Value\" to break runaway hyperinflation?",
+     "By listing prices in stable virtual units while charging in old currency, breaking public expectations of daily price increases before issuing the real."
+    ]
+   ],
+   "src": []
+  },
+  {
+   "h": 10,
+   "t": "News",
+   "title": "India and EU strike sweeping trade pact",
+   "body": [
+    "India and the European Union have concluded a sweeping bilateral free trade agreement, hailed by officials as the \"mother of all deals.\" The agreement opens domestic commercial markets across both economies and deepens trade cooperation.",
+    "The pact arrives as the international trading system faces turbulence from aggressive US tariff policies. Negotiators worked to eliminate long-standing regulatory barriers and slash duties on key manufactured goods and agricultural products.",
+    "Officials say the landmark partnership creates a counterweight against global trade friction, establishing secure supply chains between Europe and the world's most populous nation."
+   ],
+   "qs": [
+    [
+     "Why have commentators called the new India-EU agreement the \"mother of all deals\"?",
+     "Because it creates a landmark bilateral free trade framework opening vast domestic markets amid escalating global tariff disputes."
+    ]
+   ],
+   "src": [
+    [
+     "BBC: India and EU sign 'mother of all deals' as Trump reshapes global trade",
+     "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss"
+    ]
+   ]
+  },
+  {
+   "h": 11,
+   "t": "Recall",
+   "title": "Morning review",
+   "body": [],
+   "qs": [
+    [
+     "How did Brazil's 1994 economic plan use the \"Unit of Real Value\" to stop hyperinflation?",
+     "It listed prices in a stable virtual unit pegged to the dollar, retraining public psychological expectations before introducing the real currency."
+    ],
     [
      "What economic problem emerged when colonial Virginia used tobacco as legal tender?",
      "Farmers paid taxes with low-quality, moldy leaves while hoarding the best crops."
@@ -18,63 +58,18 @@
    "src": []
   },
   {
-   "h": 10,
-   "t": "News",
-   "title": "Europe votes to leave NASA and SpaceX behind",
-   "body": [
-    "European ministers have voted to develop an independent regional space program to send astronauts into orbit without relying on NASA or SpaceX. The move follows years of debate over Europe's technological autonomy and its heavy reliance on American space infrastructure.",
-    "Critics argue the independent initiative carries a massive price tag and duplicates existing global capabilities, pointing to multi-million-dollar hardware components sitting unused in European facilities. Proponents claim strategic independence in space is essential for Europe's geopolitical future."
-   ],
-   "qs": [
-    [
-     "Which two American entities have Europe traditionally relied upon for human spaceflight?",
-     "NASA and SpaceX."
-    ]
-   ],
-   "src": [
-    [
-     "BBC: Europe votes for programme to send astronauts to space without Nasa or SpaceX",
-     "https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_medium=RSS&at_campaign=rss"
-    ],
-    [
-     "BBC: Europe votes to develop independent astronaut programme ",
-     "https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_medium=RSS&at_campaign=rss"
-    ],
-    [
-     "BBC: What a £100m rocket part gathering dust in Stevenage reveals about Europe's space dilemma",
-     "https://www.bbc.co.uk/news/articles/cwyvd0j1ml0lo?at_medium=RSS&at_campaign=rss"
-    ]
-   ]
-  },
-  {
-   "h": 11,
-   "t": "Recall",
-   "title": "Recall: Tobacco and independent space flight",
-   "body": [],
-   "qs": [
-    [
-     "What did colonial Virginia establish to prevent farmers from paying taxes with rotten tobacco leaves?",
-     "State-run inspection warehouses to inspect and burn substandard leaves."
-    ],
-    [
-     "Why are European ministers pursuing an independent regional space program?",
-     "To achieve technological autonomy and send astronauts to space without relying on NASA or SpaceX."
-    ]
-   ],
-   "src": []
-  },
-  {
    "h": 12,
    "t": "Story",
-   "title": "The maps that carved a continent in five weeks",
+   "title": "The strip of land blocked by a waterfall",
    "body": [
-    "Borders are usually negotiated over years of careful diplomacy, but some of the bloodiest divisions in history were drawn by men who had never even visited the regions they split. In 1947, British lawyer Cyril Radcliffe was given just five weeks to draw the partition line dividing India and Pakistan. He was chosen precisely because his total unfamiliarity with the subcontinent was thought to guarantee complete impartiality.",
-    "Armed with outdated census data and faulty maps, Radcliffe worked in a Delhi bungalow while keeping away from local politicians to avoid bias. The rushed line triggered one of the largest mass migrations in human history, displacing roughly fifteen million people and causing widespread violence along the newly formed boundaries."
+    "Look at a map of southern Africa, and you will spot a bizarre finger of land protruding from northeastern Namibia. Known as the Caprivi Strip, this narrow corridor stretches 450 kilometers straight to the Zambezi River.",
+    "In 1890, German Chancellor Leo von Caprivi negotiated a treaty with Britain. Germany traded its claims over the island of Zanzibar in exchange for the tiny island of Heligoland in the North Sea and this sliver of land. Berlin believed the corridor would provide river access all the way to the Indian Ocean.",
+    "There was only one catastrophic oversight: nobody had checked the river's navigability. Forty miles downstream lay Victoria Falls, a 108-meter drop that rendered river transport completely impossible."
    ],
    "qs": [
     [
-     "Why was British lawyer Cyril Radcliffe chosen to draw the partition border dividing India and Pakistan?",
-     "Because he had never visited India, which authorities believed would make him impartial."
+     "Why did Germany's acquisition of the Caprivi Strip fail to secure a trade route to the Indian Ocean?",
+     "Because the Zambezi River downstream was completely blocked to navigation by Victoria Falls."
     ]
    ],
    "src": []
@@ -82,37 +77,38 @@
   {
    "h": 13,
    "t": "News",
-   "title": "Tesla self-driving tech gains sweeping EU approval",
+   "title": "Israeli artillery strike kills UN peacekeepers",
    "body": [
-    "Tesla's full self-driving system has received regulatory approval for use across the entire European Union. The company hailed the decision as a positive step toward eventual release in the United Kingdom, though transport campaigners have immediately raised safety concerns regarding autonomous software on crowded roads.",
-    "Background: Autonomous driving technologies have faced intense regulatory scrutiny globally following incidents involving driver assistance systems. Disputed claims remain over whether current AI vision models meet the rigorous safety thresholds required for entirely driverless public deployment."
+    "Four United Nations peacekeepers have been killed by Israeli artillery fire in southern Syria, the agency reported. The peacekeepers, who were soldiers from Nepal, died when a shell struck an established UN observation post.",
+    "The Israeli military acknowledged the fatal strike, stating that its artillery fire had \"inadvertently\" struck the United Nations position in the Golan Heights.",
+    "UN officials called for an immediate investigation into the incident. The strike occurred along a tense frontier where international observer forces have monitored a designated separation line between Israeli and Syrian forces for decades."
    ],
    "qs": [
     [
-     "What major regulatory milestone did Tesla's self-driving system achieve in Europe?",
-     "It was approved for use across the entire European Union."
+     "What reason did the Israeli military give for the strike that killed four Nepalese UN peacekeepers?",
+     "The military stated that artillery fire had inadvertently struck the UN position in the Golan Heights."
     ]
    ],
    "src": [
     [
-     "BBC: Tesla's self-driving system approved for whole of EU",
-     "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss"
+     "BBC: Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+     "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss"
     ]
    ]
   },
   {
    "h": 14,
    "t": "Recall",
-   "title": "Recall: Partition lines and autonomous vehicles",
+   "title": "Midday recall",
    "body": [],
    "qs": [
     [
-     "What consequence followed Cyril Radcliffe's rushed partition line between India and Pakistan?",
-     "Mass migration of roughly fifteen million people and widespread communal violence."
+     "What geographic barrier ruined German plans to use the Caprivi Strip as a river route to the Indian Ocean?",
+     "Victoria Falls, which blocked navigation downstream on the Zambezi River."
     ],
     [
-     "What major safety concern have campaigners raised regarding Tesla's newly approved self-driving system?",
-     "Whether current AI vision models meet safety thresholds for driverless public deployment."
+     "How many people were reported killed in the Gansu earthquake in China?",
+     "At least 61 people."
     ]
    ],
    "src": []
@@ -120,15 +116,16 @@
   {
    "h": 15,
    "t": "Story",
-   "title": "The poison pennies of ancient Rome",
+   "title": "The buffer zone between two sworn enemies",
    "body": [
-    "Long before central banks could quietly adjust digital interest rates, Roman emperors discovered a much more physical way to manipulate the economy: shaving the coinage. As tax revenues fell and military expenses soared, emperors began secretly mixing cheap copper and bronze into their silver denarius coins to stretch the imperial treasury.",
-    "This slow debasement triggered creeping inflation. Merchants quickly caught on, raising prices to compensate for the missing silver content. Citizens responded by hoarding pure silver coins under their floorboards, demonstrating a classic historical example of Gresham's Law in action centuries before it was formally named."
+    "When artillery shells struck a United Nations position in the Golan Heights, they pierced one of the world's most enduring truce zones. The frontier was carved out in May 1974 following the Yom Kippur War.",
+    "American Secretary of State Henry Kissinger shuttled tirelessly between Damascus and Tel Aviv to broker the Agreement on Disengagement. The treaty established an Area of Separation—a narrow demilitarized buffer zone where neither Israeli nor Syrian military forces could enter.",
+    "To enforce the peace, the United Nations Disengagement Observer Force (UNDOF) was created. For fifty years, unarmed observers patrolled the line, creating an uneasy stability along an otherwise volatile border."
    ],
    "qs": [
     [
-     "How did Roman emperors secretly stretch their treasury funds during financial crises?",
-     "They debased the currency by mixing cheap copper into silver coins to produce more money with less silver."
+     "What primary function was the UN mission UNDOF established to perform in 1974?",
+     "To monitor and patrol the demilitarized Area of Separation between Israeli and Syrian forces in the Golan Heights."
     ]
    ],
    "src": []
@@ -136,37 +133,38 @@
   {
    "h": 16,
    "t": "News",
-   "title": "BP exits the North Sea after sixty years",
+   "title": "Google agrees to record settlement over school AI",
    "body": [
-    "Energy giant BP has agreed to a $3.6 billion deal to exit the North Sea entirely, ending six decades of oil and gas extraction in the region. The landmark sale is expected to spark intense political debate across Britain regarding future energy security and the pace of the green transition.",
-    "Background: The North Sea has been a cornerstone of UK domestic energy production since the late 1960s. Disputed claims center on whether such corporate exits accelerate renewable investments or simply offshore domestic carbon emissions to other global producers."
+    "Google will pay a record $1 billion settlement following accusations that the tech giant improperly pushed artificial intelligence tools onto children and public schools.",
+    "As part of the agreement, the company announced that schools will now be permitted to use its search engine even if they ban AI features. This marks a major reversal from a controversial rule Google introduced in November, which tied search access to AI adoption.",
+    "The settlement resolves mounting scrutiny from educators and regulators concerned about student privacy and the unvetted deployment of generative tools in classrooms."
    ],
    "qs": [
     [
-     "How much was BP's deal to exit the North Sea after sixty years?",
-     "$3.6 billion."
+     "What key policy did Google reverse as part of its $1 billion AI settlement?",
+     "It allowed schools to use its search engine even if they choose to ban AI tools."
     ]
    ],
    "src": [
     [
-     "BBC: BP agrees $3.6bn deal to exit North Sea after 60 years",
-     "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss"
+     "BBC: Google to pay record $1bn over 'pushing' AI tools on children and schools",
+     "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss"
     ]
    ]
   },
   {
    "h": 17,
    "t": "Recall",
-   "title": "Recall: Roman currency and North Sea energy",
+   "title": "Afternoon check",
    "body": [],
    "qs": [
     [
-     "What economic reaction did Roman citizens have when emperors debased silver coins with copper?",
-     "They hoarded pure silver coins and merchants raised prices to offset the lower metal value."
+     "Who mediated the 1974 Disengagement Agreement that created the Golan Heights buffer zone?",
+     "US Secretary of State Henry Kissinger."
     ],
     [
-     "How many years of oil and gas extraction did BP conclude with its North Sea exit?",
-     "Sixty years."
+     "What was the US inflation rate reported in November?",
+     "3.7%."
     ]
    ],
    "src": []
@@ -174,15 +172,16 @@
   {
    "h": 18,
    "t": "Story",
-   "title": "The doctor who washed his hands into history",
+   "title": "The window into human digestion",
    "body": [
-    "In the mid-nineteenth century, maternity wards in Vienna were death traps. Women arrived hopeful and left in coffins, dying in droves from mysterious childbed fever. Doctor Ignaz Semmelweis noticed a horrifying pattern: women giving birth in wards staffed by medical students who came straight from performing autopsies died at vastly higher rates than those attended by midwives.",
-    "Semmelweis deduced that doctors were carrying invisible 'cadaverous particles' on their hands directly from corpses to vulnerable patients. He ordered everyone to scrub their hands and instruments in a chlorinated lime solution. Maternal mortality rates plummeted instantly, yet the medical establishment mocked him for suggesting gentlemen's hands could be unclean."
+    "In 1822, an accidental shotgun blast at a fur trading post in Michigan blew a hole into nineteen-year-old Alexis St. Martin's upper abdomen. Army surgeon William Beaumont managed to save the young man's life, but the wound healed strangely. The stomach wall fused directly to the skin, leaving a permanent opening.",
+    "Rather than closing it, Beaumont recognized an unprecedented scientific opportunity. For over a decade, the doctor suspended bits of beef, bread, and cabbage on silk strings through the hole directly into St. Martin's stomach, pulling them out at hourly intervals.",
+    "Medical doctrine had long claimed digestion was a mechanical grinding action. Beaumont proved it was a chemical process driven by hydrochloric acid."
    ],
    "qs": [
     [
-     "What hygiene procedure did Ignaz Semmelweis introduce to dramatically reduce maternity ward death rates in Vienna?",
-     "Washing hands and surgical instruments in a chlorinated lime solution."
+     "What traditional medical belief about digestion did William Beaumont disprove using Alexis St. Martin's stomach fistula?",
+     "The belief that digestion was purely a mechanical grinding process rather than a chemical breakdown powered by stomach acid."
     ]
    ],
    "src": []
@@ -190,16 +189,16 @@
   {
    "h": 19,
    "t": "Recall",
-   "title": "Recall: Medical pioneers and colonial Virginia",
+   "title": "Pre-dusk recall",
    "body": [],
    "qs": [
     [
-     "Why did the medical establishment initially reject Ignaz Semmelweis's handwashing protocol?",
-     "They were offended by the suggestion that gentlemen doctors' hands could carry deadly contamination."
+     "How did William Beaumont observe digestion inside Alexis St. Martin's stomach?",
+     "By tying pieces of food to silk strings and lowering them through a permanent open hole in his stomach wall."
     ],
     [
-     "What commodity did colonial Virginia use as legal tender when hard coin was scarce?",
-     "Tobacco leaves."
+     "What penalty did Google agree to pay over pushing AI products into classrooms?",
+     "A record $1 billion settlement."
     ]
    ],
    "src": []
@@ -207,15 +206,16 @@
   {
    "h": 20,
    "t": "Connect",
-   "title": "Connecting monetary debasement and corporate exits",
+   "title": "The limits of drawing lines from afar",
    "body": [
-    "Both the Roman Empire's debasement of silver coins and modern corporate exits from legacy energy fields like BP's North Sea sale illustrate how institutions react to declining resource yields. When traditional models of revenue or extraction become unsustainable, leadership figures often choose short-term relief or outright divestment over painful systemic reform.",
-    "Question: What underlying pressure typically drives both an ancient government to water down its currency and a modern corporation to sell off its legacy assets?"
+    "Diplomats and empires have long attempted to manage global conflict by drawing boundaries on paper, but abstract treaties often run into physical reality.",
+    "In 1890, German diplomats carved out the Caprivi Strip in southwest Africa to secure an imperial trade corridor to the sea, only to find the river was rendered unusable by Victoria Falls. Nearly a century later, in 1974, negotiators drew a meticulous demilitarized strip across the Golan Heights, relying on UN observers to maintain a fragile boundary between Syria and Israel.",
+    "While boundary treaties can impose diplomatic order, real-world geography and errant artillery remind us that lines drawn on maps can never fully isolate nations from physical facts on the ground."
    ],
    "qs": [
     [
-     "What underlying pressure typically drives both currency debasement and asset divestment?",
-     "Escalating costs or falling revenues that make maintaining the status financially unsustainable."
+     "How do the histories of the Caprivi Strip and the Golan Heights buffer zone illustrate the limitations of drawing borders on a map?",
+     "Paper agreements can create boundaries to solve strategic or political goals, but they cannot eliminate physical obstacles like impassable waterfalls or stop military fire on the ground."
     ]
    ],
    "src": []
@@ -223,24 +223,20 @@
   {
    "h": 21,
    "t": "Night recap",
-   "title": "Night recap: Tobacco, space, and energy",
-   "body": [
-    "Today's learning journey explored how Virginia used tobacco as early currency, Europe's push for an independent space program without NASA or SpaceX, and Cyril Radcliffe's rushed five-week partition of India and Pakistan.",
-    "We also covered Tesla's EU-wide self-driving approval, ancient Rome's currency debasement, BP's $3.6 billion exit from the North Sea, and Ignaz Semmelweis's pioneering introduction of chlorinated handwashing.",
-    "Keep these historical patterns and current events in mind as new economic and geopolitical shifts unfold tomorrow."
-   ],
+   "title": "Night recap",
+   "body": [],
    "qs": [
     [
-     "What inspection safeguard did colonial Virginia introduce for its tobacco currency?",
-     "State-run warehouses to burn substandard leaves."
+     "How did Brazil overcome hyperinflation in 1994 using an imaginary unit of currency?",
+     "By quoting all prices in the stable virtual \"Unit of Real Value\" (URV) before converting it into the real currency."
     ],
     [
-     "Which energy giant agreed to a $3.6 billion deal to exit the North Sea?",
-     "BP."
+     "What major economic agreement did India and the European Union conclude?",
+     "A landmark bilateral free trade agreement dubbed the \"mother of all deals\" to counter global tariff disputes."
     ],
     [
-     "What was the primary result of Ignaz Semmelweis introducing chlorinated handwashing in Vienna?",
-     "Maternal mortality rates plummeted instantly."
+     "Where were four Nepalese UN peacekeepers killed in an inadvertent Israeli artillery strike?",
+     "In an observation post within the Golan Heights buffer zone in southern Syria."
     ]
    ],
    "src": []
