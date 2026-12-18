@@ -1,14 +1,185 @@
 {
- "date": "2026-12-17",
+ "date": "2026-12-18",
  "cards": [
   {
    "h": 9,
    "t": "Story",
+   "title": "The ancient trick of tally sticks",
+   "body": [
+    "Long before paper money, medieval England ran its massive treasury using notched wooden sticks called tally sticks. Treasury clerks carved notches representing tax debts onto hazelwood rods, then split them right down the middle.",
+    "Because wood grain is completely unique, the merchant kept one half and the King's treasury kept the other. When tax time arrived, the two halves had to fit together perfectly. If they did not, everyone instantly knew someone was trying to forge a fake receipt."
+   ],
+   "qs": [
+    [
+     "Why were medieval English tally sticks split lengthwise down the center?",
+     "To prevent forgery, because the unique wood grain and notches ensured only the authentic matching halves would fit together."
+    ]
+   ],
+   "src": []
+  },
+  {
+   "h": 10,
+   "t": "News",
+   "title": "US commerce secretary rejects blame in chip hearing",
+   "body": [
+    "US Commerce Secretary Howard Lutnick faced intense questioning from senators over billions of dollars worth of advanced Nvidia artificial intelligence chips that were diverted to China.",
+    "Background: Lawmakers criticized the administration's export controls and oversight. Lutnick strongly rejected the blame during the fiery hearing, claiming that senators were citing \"fake news\" while a Republican senator told him he was hurting his country."
+   ],
+   "qs": [
+    [
+     "What did US Commerce Secretary Howard Lutnick call the claims made against him during the Senate hearing?",
+     "Fake news."
+    ]
+   ],
+   "src": [
+    [
+     "BBC: US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
+     "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss"
+    ],
+    [
+     "BBC: Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+     "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss"
+    ]
+   ]
+  },
+  {
+   "h": 11,
+   "t": "Recall",
+   "title": "Recall: Ancient trade and modern chips",
+   "body": [
+    "Let's test your memory on recent economic tools and controversies."
+   ],
+   "qs": [
+    [
+     "What physical security feature prevented forgery when medieval English tally sticks were used?",
+     "The unique wood grain along the lengthwise split that only allowed matching halves to fit together."
+    ],
+    [
+     "What did US Commerce Secretary Howard Lutnick reject blame for during a fiery Capitol Hill hearing?",
+     "The diversion of advanced Nvidia AI chips to China."
+    ]
+   ],
+   "src": []
+  },
+  {
+   "h": 12,
+   "t": "Story",
+   "title": "The maps that carved a continent",
+   "body": [
+    "When British authorities needed to draw the chaotic partition border dividing India and Pakistan in 1947, they picked a lawyer who had never even visited the country. Cyril Radcliffe was chosen specifically because his total unfamiliarity with the region was meant to guarantee absolute impartiality.",
+    "Given just five weeks to carve up provinces, railways, and rivers, Radcliffe used outdated census reports and maps. He destroyed his notes immediately afterward, retreating to Britain and never returning to the subcontinent as millions fled across the newly minted borders."
+   ],
+   "qs": [
+    [
+     "Why was British lawyer Cyril Radcliffe chosen to draw the partition border dividing India and Pakistan?",
+     "Because he had never visited India, which authorities believed would make him impartial."
+    ]
+   ],
+   "src": []
+  },
+  {
+   "h": 13,
+   "t": "News",
+   "title": "TikTok hit with record €1.9bn fine over addictive features",
+   "body": [
+    "Social media giant TikTok has been slapped with a massive €1.9 billion fine and ordered by regulators to immediately halt its most addictive features.",
+    "Background: Regulators have increasingly targeted social platforms over user safety and compulsive design elements. TikTok officials have publicly stated that they strongly disagree with the regulatory decision and intend to appeal the penalty."
+   ],
+   "qs": [
+    [
+     "How much was TikTok fined by regulators over its addictive features?",
+     "€1.9 billion."
+    ]
+   ],
+   "src": [
+    [
+     "BBC: TikTok fined €1.9bn and told to stop 'addictive features'",
+     "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss"
+    ]
+   ]
+  },
+  {
+   "h": 14,
+   "t": "Recall",
+   "title": "Recall: Borders and digital giants",
+   "body": [
+    "Time to check your recall on historical geography and tech penalties."
+   ],
+   "qs": [
+    [
+     "Why was British lawyer Cyril Radcliffe chosen to draw the partition border for India and Pakistan?",
+     "Because he had never visited India, making authorities believe he would remain impartial."
+    ],
+    [
+     "How much was TikTok fined in the recent regulatory penalty targeting its addictive features?",
+     "€1.9 billion."
+    ]
+   ],
+   "src": []
+  },
+  {
+   "h": 15,
+   "t": "Story",
+   "title": "The doctor who washed his hands into history",
+   "body": [
+    "In the 1840s, doctors in Vienna were genuinely baffled by why women kept dying of childbed fever shortly after giving birth in hospitals. Ignaz Semmelweis noticed a grim pattern: maternity wards staffed by doctors coming straight from autopsies had vastly higher death rates than wards run by midwives.",
+    "Semmelweis forced medical staff to wash their hands and instruments in a chlorinated lime solution. Death rates plummeted almost overnight from over 10% to under 1%. Yet, establishment doctors mocked his ideas because they refused to accept that gentlemen physicians could be carrying invisible killers on their hands."
+   ],
+   "qs": [
+    [
+     "What hygiene procedure did Ignaz Semmelweis introduce to dramatically reduce maternity ward death rates in Vienna?",
+     "Washing hands and surgical instruments in a chlorinated lime solution."
+    ]
+   ],
+   "src": []
+  },
+  {
+   "h": 16,
+   "t": "News",
+   "title": "Crypto thefts soar past $9bn in historic heists",
+   "body": [
+    "Researchers have revealed that cryptocurrency thefts have surged past $9 billion to a staggering new high, driven heavily by large-scale digital breaches.",
+    "Background: Digital asset security has struggled to keep pace with rapid financial innovation. A massive portion of this year's total losses was directly linked to an unprecedented $6.3 billion heist targeting the Binance crypto exchange."
+   ],
+   "qs": [
+    [
+     "What milestone did crypto thefts reach according to recent researchers?",
+     "They soared past $9 billion to a new high."
+    ]
+   ],
+   "src": [
+    [
+     "BBC: Crypto thefts soar past $9bn to new high, researchers say",
+     "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss"
+    ]
+   ]
+  },
+  {
+   "h": 17,
+   "t": "Recall",
+   "title": "Recall: Medical pioneers and crypto security",
+   "body": [
+    "Let's see how well you remember medical history and recent cyber heists."
+   ],
+   "qs": [
+    [
+     "What specific solution did Ignaz Semmelweis use to wash hands and surgical instruments in Vienna?",
+     "A chlorinated lime solution."
+    ],
+    [
+     "Which cryptocurrency exchange was linked to an unprecedented $6.3 billion heist?",
+     "Binance."
+    ]
+   ],
+   "src": []
+  },
+  {
+   "h": 18,
+   "t": "Story",
    "title": "The imaginary currency that healed a country",
    "body": [
-    "Imagine curing runaway inflation with phantom money that nobody could actually spend. In 1993, Brazil was caught in hyperinflation exceeding 2,000 percent a year. Shopkeepers updated price tags twice a day, and citizens scrambled to convert paychecks into food before value evaporated overnight.",
-    "Four economists devised an audacious trick called the Unit of Real Value (URV). It had no banknotes and existed only as an official index pegged to the US dollar. Stores displayed every price in stable URVs, but shoppers paid in the old, crumbling cruzeiros at that day's conversion rate.",
-    "Once people stopped expecting daily price jumps, the government swapped the URV into tangible cash—the Brazilian real. Inflation plunged almost immediately."
+    "In the early 1990s, Brazil suffered from runaway hyperinflation where prices changed multiple times a day and shopping meant sprinting to beat price hikes. Citizens completely lost faith in their money, trading as fast as they could before cash became worthless.",
+    "To break this psychological doom loop, economists pulled off a brilliant trick. They created an entirely imaginary currency called the \"Unit of Real Value.\" Stores began listing prices in this stable virtual unit while customers still paid in old daily cash. Once everyone trusted the stable virtual prices, the government simply swapped out the old bills for a new real currency, instantly halting the inflation madness."
    ],
    "qs": [
     [
@@ -19,186 +190,24 @@
    "src": []
   },
   {
-   "h": 10,
-   "t": "News",
-   "title": "India and EU strike sweeping trade pact",
-   "body": [
-    "India and the European Union have concluded a sweeping bilateral free trade agreement, hailed by officials as the \"mother of all deals.\" The agreement opens domestic commercial markets across both economies and deepens trade cooperation.",
-    "The pact arrives as the international trading system faces turbulence from aggressive US tariff policies. Negotiators worked to eliminate long-standing regulatory barriers and slash duties on key manufactured goods and agricultural products.",
-    "Officials say the landmark partnership creates a counterweight against global trade friction, establishing secure supply chains between Europe and the world's most populous nation."
-   ],
-   "qs": [
-    [
-     "Why have commentators called the new India-EU agreement the \"mother of all deals\"?",
-     "Because it creates a landmark bilateral free trade framework opening vast domestic markets amid escalating global tariff disputes."
-    ]
-   ],
-   "src": [
-    [
-     "BBC: India and EU sign 'mother of all deals' as Trump reshapes global trade",
-     "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss"
-    ]
-   ]
-  },
-  {
-   "h": 11,
-   "t": "Recall",
-   "title": "Morning review",
-   "body": [],
-   "qs": [
-    [
-     "How did Brazil's 1994 economic plan use the \"Unit of Real Value\" to stop hyperinflation?",
-     "It listed prices in a stable virtual unit pegged to the dollar, retraining public psychological expectations before introducing the real currency."
-    ],
-    [
-     "What economic problem emerged when colonial Virginia used tobacco as legal tender?",
-     "Farmers paid taxes with low-quality, moldy leaves while hoarding the best crops."
-    ]
-   ],
-   "src": []
-  },
-  {
-   "h": 12,
-   "t": "Story",
-   "title": "The strip of land blocked by a waterfall",
-   "body": [
-    "Look at a map of southern Africa, and you will spot a bizarre finger of land protruding from northeastern Namibia. Known as the Caprivi Strip, this narrow corridor stretches 450 kilometers straight to the Zambezi River.",
-    "In 1890, German Chancellor Leo von Caprivi negotiated a treaty with Britain. Germany traded its claims over the island of Zanzibar in exchange for the tiny island of Heligoland in the North Sea and this sliver of land. Berlin believed the corridor would provide river access all the way to the Indian Ocean.",
-    "There was only one catastrophic oversight: nobody had checked the river's navigability. Forty miles downstream lay Victoria Falls, a 108-meter drop that rendered river transport completely impossible."
-   ],
-   "qs": [
-    [
-     "Why did Germany's acquisition of the Caprivi Strip fail to secure a trade route to the Indian Ocean?",
-     "Because the Zambezi River downstream was completely blocked to navigation by Victoria Falls."
-    ]
-   ],
-   "src": []
-  },
-  {
-   "h": 13,
-   "t": "News",
-   "title": "Israeli artillery strike kills UN peacekeepers",
-   "body": [
-    "Four United Nations peacekeepers have been killed by Israeli artillery fire in southern Syria, the agency reported. The peacekeepers, who were soldiers from Nepal, died when a shell struck an established UN observation post.",
-    "The Israeli military acknowledged the fatal strike, stating that its artillery fire had \"inadvertently\" struck the United Nations position in the Golan Heights.",
-    "UN officials called for an immediate investigation into the incident. The strike occurred along a tense frontier where international observer forces have monitored a designated separation line between Israeli and Syrian forces for decades."
-   ],
-   "qs": [
-    [
-     "What reason did the Israeli military give for the strike that killed four Nepalese UN peacekeepers?",
-     "The military stated that artillery fire had inadvertently struck the UN position in the Golan Heights."
-    ]
-   ],
-   "src": [
-    [
-     "BBC: Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
-     "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss"
-    ]
-   ]
-  },
-  {
-   "h": 14,
-   "t": "Recall",
-   "title": "Midday recall",
-   "body": [],
-   "qs": [
-    [
-     "What geographic barrier ruined German plans to use the Caprivi Strip as a river route to the Indian Ocean?",
-     "Victoria Falls, which blocked navigation downstream on the Zambezi River."
-    ],
-    [
-     "How many people were reported killed in the Gansu earthquake in China?",
-     "At least 61 people."
-    ]
-   ],
-   "src": []
-  },
-  {
-   "h": 15,
-   "t": "Story",
-   "title": "The buffer zone between two sworn enemies",
-   "body": [
-    "When artillery shells struck a United Nations position in the Golan Heights, they pierced one of the world's most enduring truce zones. The frontier was carved out in May 1974 following the Yom Kippur War.",
-    "American Secretary of State Henry Kissinger shuttled tirelessly between Damascus and Tel Aviv to broker the Agreement on Disengagement. The treaty established an Area of Separation—a narrow demilitarized buffer zone where neither Israeli nor Syrian military forces could enter.",
-    "To enforce the peace, the United Nations Disengagement Observer Force (UNDOF) was created. For fifty years, unarmed observers patrolled the line, creating an uneasy stability along an otherwise volatile border."
-   ],
-   "qs": [
-    [
-     "What primary function was the UN mission UNDOF established to perform in 1974?",
-     "To monitor and patrol the demilitarized Area of Separation between Israeli and Syrian forces in the Golan Heights."
-    ]
-   ],
-   "src": []
-  },
-  {
-   "h": 16,
-   "t": "News",
-   "title": "Google agrees to record settlement over school AI",
-   "body": [
-    "Google will pay a record $1 billion settlement following accusations that the tech giant improperly pushed artificial intelligence tools onto children and public schools.",
-    "As part of the agreement, the company announced that schools will now be permitted to use its search engine even if they ban AI features. This marks a major reversal from a controversial rule Google introduced in November, which tied search access to AI adoption.",
-    "The settlement resolves mounting scrutiny from educators and regulators concerned about student privacy and the unvetted deployment of generative tools in classrooms."
-   ],
-   "qs": [
-    [
-     "What key policy did Google reverse as part of its $1 billion AI settlement?",
-     "It allowed schools to use its search engine even if they choose to ban AI tools."
-    ]
-   ],
-   "src": [
-    [
-     "BBC: Google to pay record $1bn over 'pushing' AI tools on children and schools",
-     "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss"
-    ]
-   ]
-  },
-  {
-   "h": 17,
-   "t": "Recall",
-   "title": "Afternoon check",
-   "body": [],
-   "qs": [
-    [
-     "Who mediated the 1974 Disengagement Agreement that created the Golan Heights buffer zone?",
-     "US Secretary of State Henry Kissinger."
-    ],
-    [
-     "What was the US inflation rate reported in November?",
-     "3.7%."
-    ]
-   ],
-   "src": []
-  },
-  {
-   "h": 18,
-   "t": "Story",
-   "title": "The window into human digestion",
-   "body": [
-    "In 1822, an accidental shotgun blast at a fur trading post in Michigan blew a hole into nineteen-year-old Alexis St. Martin's upper abdomen. Army surgeon William Beaumont managed to save the young man's life, but the wound healed strangely. The stomach wall fused directly to the skin, leaving a permanent opening.",
-    "Rather than closing it, Beaumont recognized an unprecedented scientific opportunity. For over a decade, the doctor suspended bits of beef, bread, and cabbage on silk strings through the hole directly into St. Martin's stomach, pulling them out at hourly intervals.",
-    "Medical doctrine had long claimed digestion was a mechanical grinding action. Beaumont proved it was a chemical process driven by hydrochloric acid."
-   ],
-   "qs": [
-    [
-     "What traditional medical belief about digestion did William Beaumont disprove using Alexis St. Martin's stomach fistula?",
-     "The belief that digestion was purely a mechanical grinding process rather than a chemical breakdown powered by stomach acid."
-    ]
-   ],
-   "src": []
-  },
-  {
    "h": 19,
    "t": "Recall",
-   "title": "Pre-dusk recall",
-   "body": [],
+   "title": "Recall: Past lessons in money and science",
+   "body": [
+    "Checking items from one, three, and seven days ago."
+   ],
    "qs": [
     [
-     "How did William Beaumont observe digestion inside Alexis St. Martin's stomach?",
-     "By tying pieces of food to silk strings and lowering them through a permanent open hole in his stomach wall."
+     "What physical backing failed to materialize when Mississippi Company investors tried to cash in their shares?",
+     "Actual gold and silver coin, as the Louisiana territory was largely swamp rather than a treasure trove."
     ],
     [
-     "What penalty did Google agree to pay over pushing AI products into classrooms?",
-     "A record $1 billion settlement."
+     "What did Brazil use as an imaginary intermediary unit to break runaway hyperinflation?",
+     "The 'Unit of Real Value'."
+    ],
+    [
+     "How much was BP's deal to exit the North Sea after sixty years?",
+     "$3.6 billion."
     ]
    ],
    "src": []
@@ -206,16 +215,14 @@
   {
    "h": 20,
    "t": "Connect",
-   "title": "The limits of drawing lines from afar",
+   "title": "Connect: Virtual pricing and digital exchanges",
    "body": [
-    "Diplomats and empires have long attempted to manage global conflict by drawing boundaries on paper, but abstract treaties often run into physical reality.",
-    "In 1890, German diplomats carved out the Caprivi Strip in southwest Africa to secure an imperial trade corridor to the sea, only to find the river was rendered unusable by Victoria Falls. Nearly a century later, in 1974, negotiators drew a meticulous demilitarized strip across the Golan Heights, relying on UN observers to maintain a fragile boundary between Syria and Israel.",
-    "While boundary treaties can impose diplomatic order, real-world geography and errant artillery remind us that lines drawn on maps can never fully isolate nations from physical facts on the ground."
+    "Connecting ideas from today's lessons helps lock them into long-term memory."
    ],
    "qs": [
     [
-     "How do the histories of the Caprivi Strip and the Golan Heights buffer zone illustrate the limitations of drawing borders on a map?",
-     "Paper agreements can create boundaries to solve strategic or political goals, but they cannot eliminate physical obstacles like impassable waterfalls or stop military fire on the ground."
+     "How are Brazil's 1990s virtual 'Unit of Real Value' and modern cryptocurrency assets both reliant on collective psychology for their value?",
+     "Both derive their functional power or pricing stability from shared public trust and consensus rather than being backed by physical precious metal in a vault."
     ]
    ],
    "src": []
@@ -223,20 +230,22 @@
   {
    "h": 21,
    "t": "Night recap",
-   "title": "Night recap",
-   "body": [],
+   "title": "Night recap: Today's core takeaways",
+   "body": [
+    "Let's review the key highlights from today's learning cards before you wrap up."
+   ],
    "qs": [
     [
-     "How did Brazil overcome hyperinflation in 1994 using an imaginary unit of currency?",
-     "By quoting all prices in the stable virtual \"Unit of Real Value\" (URV) before converting it into the real currency."
+     "Why were medieval English tally sticks split lengthwise down the center?",
+     "To prevent forgery through matching wood grain and notches."
     ],
     [
-     "What major economic agreement did India and the European Union conclude?",
-     "A landmark bilateral free trade agreement dubbed the \"mother of all deals\" to counter global tariff disputes."
+     "What hygiene procedure did Ignaz Semmelweis introduce to cut maternity ward deaths?",
+     "Washing hands in a chlorinated lime solution."
     ],
     [
-     "Where were four Nepalese UN peacekeepers killed in an inadvertent Israeli artillery strike?",
-     "In an observation post within the Golan Heights buffer zone in southern Syria."
+     "How much was TikTok fined in the recent regulatory penalty over addictive features?",
+     "€1.9 billion."
     ]
    ],
    "src": []

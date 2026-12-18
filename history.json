@@ -586,5 +586,54 @@
   "q": "What hygiene procedure did Ignaz Semmelweis introduce to dramatically reduce maternity ward death rates in Vienna?",
   "a": "Washing hands and surgical instruments in a chlorinated lime solution.",
   "type": "Story"
+ },
+ {
+  "date": "2026-12-17",
+  "title": "The imaginary currency that healed a country",
+  "q": "How did Brazil use the imaginary \"Unit of Real Value\" to break runaway hyperinflation?",
+  "a": "By listing prices in stable virtual units while charging in old currency, breaking public expectations of daily price increases before issuing the real.",
+  "type": "Story"
+ },
+ {
+  "date": "2026-12-17",
+  "title": "India and EU strike sweeping trade pact",
+  "q": "Why have commentators called the new India-EU agreement the \"mother of all deals\"?",
+  "a": "Because it creates a landmark bilateral free trade framework opening vast domestic markets amid escalating global tariff disputes.",
+  "type": "News"
+ },
+ {
+  "date": "2026-12-17",
+  "title": "The strip of land blocked by a waterfall",
+  "q": "Why did Germany's acquisition of the Caprivi Strip fail to secure a trade route to the Indian Ocean?",
+  "a": "Because the Zambezi River downstream was completely blocked to navigation by Victoria Falls.",
+  "type": "Story"
+ },
+ {
+  "date": "2026-12-17",
+  "title": "Israeli artillery strike kills UN peacekeepers",
+  "q": "What reason did the Israeli military give for the strike that killed four Nepalese UN peacekeepers?",
+  "a": "The military stated that artillery fire had inadvertently struck the UN position in the Golan Heights.",
+  "type": "News"
+ },
+ {
+  "date": "2026-12-17",
+  "title": "The buffer zone between two sworn enemies",
+  "q": "What primary function was the UN mission UNDOF established to perform in 1974?",
+  "a": "To monitor and patrol the demilitarized Area of Separation between Israeli and Syrian forces in the Golan Heights.",
+  "type": "Story"
+ },
+ {
+  "date": "2026-12-17",
+  "title": "Google agrees to record settlement over school AI",
+  "q": "What key policy did Google reverse as part of its $1 billion AI settlement?",
+  "a": "It allowed schools to use its search engine even if they choose to ban AI tools.",
+  "type": "News"
+ },
+ {
+  "date": "2026-12-17",
+  "title": "The window into human digestion",
+  "q": "What traditional medical belief about digestion did William Beaumont disprove using Alexis St. Martin's stomach fistula?",
+  "a": "The belief that digestion was purely a mechanical grinding process rather than a chemical breakdown powered by stomach acid.",
+  "type": "Story"
  }
 ]
