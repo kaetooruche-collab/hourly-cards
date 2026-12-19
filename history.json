@@ -635,5 +635,54 @@
   "q": "What traditional medical belief about digestion did William Beaumont disprove using Alexis St. Martin's stomach fistula?",
   "a": "The belief that digestion was purely a mechanical grinding process rather than a chemical breakdown powered by stomach acid.",
   "type": "Story"
+ },
+ {
+  "date": "2026-12-18",
+  "title": "The ancient trick of tally sticks",
+  "q": "Why were medieval English tally sticks split lengthwise down the center?",
+  "a": "To prevent forgery, because the unique wood grain and notches ensured only the authentic matching halves would fit together.",
+  "type": "Story"
+ },
+ {
+  "date": "2026-12-18",
+  "title": "US commerce secretary rejects blame in chip hearing",
+  "q": "What did US Commerce Secretary Howard Lutnick call the claims made against him during the Senate hearing?",
+  "a": "Fake news.",
+  "type": "News"
+ },
+ {
+  "date": "2026-12-18",
+  "title": "The maps that carved a continent",
+  "q": "Why was British lawyer Cyril Radcliffe chosen to draw the partition border dividing India and Pakistan?",
+  "a": "Because he had never visited India, which authorities believed would make him impartial.",
+  "type": "Story"
+ },
+ {
+  "date": "2026-12-18",
+  "title": "TikTok hit with record €1.9bn fine over addictive features",
+  "q": "How much was TikTok fined by regulators over its addictive features?",
+  "a": "€1.9 billion.",
+  "type": "News"
+ },
+ {
+  "date": "2026-12-18",
+  "title": "The doctor who washed his hands into history",
+  "q": "What hygiene procedure did Ignaz Semmelweis introduce to dramatically reduce maternity ward death rates in Vienna?",
+  "a": "Washing hands and surgical instruments in a chlorinated lime solution.",
+  "type": "Story"
+ },
+ {
+  "date": "2026-12-18",
+  "title": "Crypto thefts soar past $9bn in historic heists",
+  "q": "What milestone did crypto thefts reach according to recent researchers?",
+  "a": "They soared past $9 billion to a new high.",
+  "type": "News"
+ },
+ {
+  "date": "2026-12-18",
+  "title": "The imaginary currency that healed a country",
+  "q": "How did Brazil use the imaginary \"Unit of Real Value\" to break runaway hyperinflation?",
+  "a": "By listing prices in stable virtual units while charging in old currency, breaking public expectations of daily price increases before issuing the real.",
+  "type": "Story"
  }
 ]

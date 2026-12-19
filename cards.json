@@ -1,18 +1,18 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-19",
  "cards": [
   {
    "h": 9,
    "t": "Story",
-   "title": "The ancient trick of tally sticks",
+   "title": "The giant copper coins that broke Swedish pockets",
    "body": [
-    "Long before paper money, medieval England ran its massive treasury using notched wooden sticks called tally sticks. Treasury clerks carved notches representing tax debts onto hazelwood rods, then split them right down the middle.",
-    "Because wood grain is completely unique, the merchant kept one half and the King's treasury kept the other. When tax time arrived, the two halves had to fit together perfectly. If they did not, everyone instantly knew someone was trying to forge a fake receipt."
+    "Imagine paying your tavern bill with a 40-pound metal slab. In 1644, Sweden found itself drained of silver after fighting in the Thirty Years' War. It possessed abundant copper, so the crown decided to mint currency directly out of solid copper plates, known as plate money.",
+    "Some of these rectangular copper sheets weighed up to 20 kilograms (44 pounds). Everyday shoppers had to haul their funds across town using wheelbarrows or winter sleds. This crushing inconvenience pushed Sweden in 1661 to become the first country in Europe to issue lightweight paper banknotes."
    ],
    "qs": [
     [
-     "Why were medieval English tally sticks split lengthwise down the center?",
-     "To prevent forgery, because the unique wood grain and notches ensured only the authentic matching halves would fit together."
+     "Why did 17th-century Sweden become the first European country to issue paper banknotes?",
+     "Because its official copper coins were so impractically heavy—weighing up to 20 kilograms—that people required sleds and wheelbarrows to carry everyday funds."
     ]
    ],
    "src": []
@@ -20,43 +20,41 @@
   {
    "h": 10,
    "t": "News",
-   "title": "US commerce secretary rejects blame in chip hearing",
+   "title": "Luigi Mangione sentenced to over 35 years",
    "body": [
-    "US Commerce Secretary Howard Lutnick faced intense questioning from senators over billions of dollars worth of advanced Nvidia artificial intelligence chips that were diverted to China.",
-    "Background: Lawmakers criticized the administration's export controls and oversight. Lutnick strongly rejected the blame during the fiery hearing, claiming that senators were citing \"fake news\" while a Republican senator told him he was hurting his country."
+    "Luigi Mangione has been sentenced to more than 35 years in prison for the targeted killing of healthcare boss Brian Thompson in New York. Before the judge delivered the sentence, Thompson's family gave tearful testimony in court, and Mangione delivered a detailed apology.",
+    "Background: Thompson, the chief executive of UnitedHealthcare, was ambushed and fatally shot outside a Manhattan hotel in December 2024. Mangione admitted to the crime, concluding a trial that attracted intense public scrutiny."
    ],
    "qs": [
     [
-     "What did US Commerce Secretary Howard Lutnick call the claims made against him during the Senate hearing?",
-     "Fake news."
+     "What sentence was Luigi Mangione given for the killing of healthcare CEO Brian Thompson?",
+     "More than 35 years in prison."
     ]
    ],
    "src": [
     [
-     "BBC: US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
-     "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss"
+     "BBC: Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+     "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss"
     ],
     [
-     "BBC: Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
-     "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss"
+     "BBC: Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
+     "https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss"
     ]
    ]
   },
   {
    "h": 11,
    "t": "Recall",
-   "title": "Recall: Ancient trade and modern chips",
-   "body": [
-    "Let's test your memory on recent economic tools and controversies."
-   ],
+   "title": "Recall: Heavy currency and regulatory fines",
+   "body": [],
    "qs": [
     [
-     "What physical security feature prevented forgery when medieval English tally sticks were used?",
-     "The unique wood grain along the lengthwise split that only allowed matching halves to fit together."
+     "Why did 17th-century Sweden introduce Europe's first paper banknotes?",
+     "Its official copper coins were so heavy—some weighing up to 20 kilograms—that carrying them required wheelbarrows or sleds."
     ],
     [
-     "What did US Commerce Secretary Howard Lutnick reject blame for during a fiery Capitol Hill hearing?",
-     "The diversion of advanced Nvidia AI chips to China."
+     "How much was TikTok fined by European regulators over its addictive features?",
+     "€1.9 billion."
     ]
    ],
    "src": []
@@ -64,15 +62,15 @@
   {
    "h": 12,
    "t": "Story",
-   "title": "The maps that carved a continent",
+   "title": "The island that switches countries twice a year",
    "body": [
-    "When British authorities needed to draw the chaotic partition border dividing India and Pakistan in 1947, they picked a lawyer who had never even visited the country. Cyril Radcliffe was chosen specifically because his total unfamiliarity with the region was meant to guarantee absolute impartiality.",
-    "Given just five weeks to carve up provinces, railways, and rivers, Radcliffe used outdated census reports and maps. He destroyed his notes immediately afterward, retreating to Britain and never returning to the subcontinent as millions fled across the newly minted borders."
+    "In the middle of the Bidassoa River between France and Spain sits an uninhabited strip of land that switches its nationality every six months. Pheasant Island measures barely 200 meters long, but neither nation was willing to surrender it when drawing their border.",
+    "In the 1659 Treaty of the Pyrenees, the two monarchies established a shared condominium—a political territory jointly ruled by multiple sovereign powers. Spain governs the island from February to July, and France takes over from August to January, making it the oldest active condominium on Earth."
    ],
    "qs": [
     [
-     "Why was British lawyer Cyril Radcliffe chosen to draw the partition border dividing India and Pakistan?",
-     "Because he had never visited India, which authorities believed would make him impartial."
+     "How do France and Spain share sovereignty over Pheasant Island?",
+     "They alternate control every six months under a joint condominium agreement dating back to 1659."
     ]
    ],
    "src": []
@@ -80,39 +78,37 @@
   {
    "h": 13,
    "t": "News",
-   "title": "TikTok hit with record €1.9bn fine over addictive features",
+   "title": "Japan boosts defense spending amid regional crisis",
    "body": [
-    "Social media giant TikTok has been slapped with a massive €1.9 billion fine and ordered by regulators to immediately halt its most addictive features.",
-    "Background: Regulators have increasingly targeted social platforms over user safety and compulsive design elements. TikTok officials have publicly stated that they strongly disagree with the regulatory decision and intend to appeal the penalty."
+    "Japan has approved a major defense spending increase, explaining the shift through what leaders described as a \"strong sense of crisis\" regarding national security. The government's strategic plan identified China as Japan's \"greatest strategic challenge.\"",
+    "The spending decision provoked immediate pushback from Beijing, which accused Tokyo of exaggerating external threats and endangering peace across the region. Background: Japan has traditionally kept military expenditures near one percent of its gross domestic product under its postwar pacifist framework, but shifting geopolitics has led to historic budget expansions."
    ],
    "qs": [
     [
-     "How much was TikTok fined by regulators over its addictive features?",
-     "€1.9 billion."
+     "Which country did Japan's updated defense plan designate as its \"greatest strategic challenge\"?",
+     "China."
     ]
    ],
    "src": [
     [
-     "BBC: TikTok fined €1.9bn and told to stop 'addictive features'",
-     "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss"
+     "BBC: Japan approves major defence spending boost in response to 'strong sense of crisis'",
+     "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss"
     ]
    ]
   },
   {
    "h": 14,
    "t": "Recall",
-   "title": "Recall: Borders and digital giants",
-   "body": [
-    "Time to check your recall on historical geography and tech penalties."
-   ],
+   "title": "Recall: Executive sentencing and colonial currency",
+   "body": [],
    "qs": [
     [
-     "Why was British lawyer Cyril Radcliffe chosen to draw the partition border for India and Pakistan?",
-     "Because he had never visited India, making authorities believe he would remain impartial."
+     "What sentence did Luigi Mangione receive after admitting to the killing of Brian Thompson?",
+     "More than 35 years in prison."
     ],
     [
-     "How much was TikTok fined in the recent regulatory penalty targeting its addictive features?",
-     "€1.9 billion."
+     "What economic problem emerged when colonial Virginia used tobacco as legal tender?",
+     "Farmers paid taxes with low-quality, moldy leaves while hoarding the best crops."
     ]
    ],
    "src": []
@@ -120,15 +116,15 @@
   {
    "h": 15,
    "t": "Story",
-   "title": "The doctor who washed his hands into history",
+   "title": "The constitution drafted in a single week",
    "body": [
-    "In the 1840s, doctors in Vienna were genuinely baffled by why women kept dying of childbed fever shortly after giving birth in hospitals. Ignaz Semmelweis noticed a grim pattern: maternity wards staffed by doctors coming straight from autopsies had vastly higher death rates than wards run by midwives.",
-    "Semmelweis forced medical staff to wash their hands and instruments in a chlorinated lime solution. Death rates plummeted almost overnight from over 10% to under 1%. Yet, establishment doctors mocked his ideas because they refused to accept that gentlemen physicians could be carrying invisible killers on their hands."
+    "In February 1946, a small group of American military officers in occupied Tokyo sat down and drafted Japan's postwar constitution in only seven days. Eager to prevent future militarism, they included Article 9, in which Japan explicitly renounced war as a sovereign right.",
+    "The clause explicitly pledged that land, sea, and air forces would never be maintained. Over subsequent decades, regional conflicts led legal scholars and politicians to interpret the text as allowing armed self-defense. This compromise gave rise to the Japan Self-Defense Forces, evolving into one of Asia's most capable militaries despite the pacifist charter."
    ],
    "qs": [
     [
-     "What hygiene procedure did Ignaz Semmelweis introduce to dramatically reduce maternity ward death rates in Vienna?",
-     "Washing hands and surgical instruments in a chlorinated lime solution."
+     "What did Article 9 of Japan's postwar constitution explicitly renounce?",
+     "The sovereign right to wage war and the maintenance of armed military forces."
     ]
    ],
    "src": []
@@ -136,39 +132,37 @@
   {
    "h": 16,
    "t": "News",
-   "title": "Crypto thefts soar past $9bn in historic heists",
+   "title": "Fiji extends state of disaster amid severe drought",
    "body": [
-    "Researchers have revealed that cryptocurrency thefts have surged past $9 billion to a staggering new high, driven heavily by large-scale digital breaches.",
-    "Background: Digital asset security has struggled to keep pace with rapid financial innovation. A massive portion of this year's total losses was directly linked to an unprecedented $6.3 billion heist targeting the Binance crypto exchange."
+    "Fiji has extended its national state of disaster as an intense drought exacerbated by the El Niño weather pattern grips the Pacific nation. El Niño is a recurring climate phenomenon involving unusual warming of central and eastern Pacific waters that disrupts global rainfall.",
+    "Fijian authorities warned that essential drinking supplies are facing critical strain across several island clusters. Monitoring agencies reported that more than 65 percent of monitored water sources have dropped to emergency levels, prompting widespread relief distribution to prevent severe shortages."
    ],
    "qs": [
     [
-     "What milestone did crypto thefts reach according to recent researchers?",
-     "They soared past $9 billion to a new high."
+     "What percentage of monitored water sources in Fiji dropped to critical levels during the El Niño drought?",
+     "More than 65 percent."
     ]
    ],
    "src": [
     [
-     "BBC: Crypto thefts soar past $9bn to new high, researchers say",
-     "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss"
+     "BBC: Fiji extends state of disaster as El Niño fuels severe drought",
+     "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss"
     ]
    ]
   },
   {
    "h": 17,
    "t": "Recall",
-   "title": "Recall: Medical pioneers and crypto security",
-   "body": [
-    "Let's see how well you remember medical history and recent cyber heists."
-   ],
+   "title": "Recall: Shared islands and Belgian politics",
+   "body": [],
    "qs": [
     [
-     "What specific solution did Ignaz Semmelweis use to wash hands and surgical instruments in Vienna?",
-     "A chlorinated lime solution."
+     "Under what arrangement do France and Spain govern Pheasant Island?",
+     "As a condominium that alternates control between the two countries every six months."
     ],
     [
-     "Which cryptocurrency exchange was linked to an unprecedented $6.3 billion heist?",
-     "Binance."
+     "Who resigned as Belgium's prime minister after budget negotiations collapsed?",
+     "Bart De Wever."
     ]
    ],
    "src": []
@@ -176,15 +170,15 @@
   {
    "h": 18,
    "t": "Story",
-   "title": "The imaginary currency that healed a country",
+   "title": "The doctor who drank bacteria to cure ulcers",
    "body": [
-    "In the early 1990s, Brazil suffered from runaway hyperinflation where prices changed multiple times a day and shopping meant sprinting to beat price hikes. Citizens completely lost faith in their money, trading as fast as they could before cash became worthless.",
-    "To break this psychological doom loop, economists pulled off a brilliant trick. They created an entirely imaginary currency called the \"Unit of Real Value.\" Stores began listing prices in this stable virtual unit while customers still paid in old daily cash. Once everyone trusted the stable virtual prices, the government simply swapped out the old bills for a new real currency, instantly halting the inflation madness."
+    "To convince skeptical colleagues in 1984, Australian physician Barry Marshall did the unthinkable: he swallowed a murky broth teeming with infectious bacteria. At the time, conventional medicine insisted that painful stomach ulcers were caused by stress and spicy meals.",
+    "Marshall suspected that spiral-shaped *Helicobacter pylori* bacteria caused the inflammation. Days after drinking the culture, he developed acute gastritis, nausea, and vomiting. A biopsy confirmed the bacteria colonizing his stomach lining. After curing himself with a course of antibiotics, Marshall revolutionized gastroenterology and earned a Nobel Prize."
    ],
    "qs": [
     [
-     "How did Brazil use the imaginary \"Unit of Real Value\" to break runaway hyperinflation?",
-     "By listing prices in stable virtual units while charging in old currency, breaking public expectations of daily price increases before issuing the real."
+     "How did Dr. Barry Marshall demonstrate that Helicobacter pylori bacteria cause stomach ulcers?",
+     "He infected himself by drinking a culture of the bacteria, proved it caused acute stomach inflammation, and cured it with antibiotics."
     ]
    ],
    "src": []
@@ -192,22 +186,16 @@
   {
    "h": 19,
    "t": "Recall",
-   "title": "Recall: Past lessons in money and science",
-   "body": [
-    "Checking items from one, three, and seven days ago."
-   ],
+   "title": "Recall: Postwar charters and Tokyo defense",
+   "body": [],
    "qs": [
     [
-     "What physical backing failed to materialize when Mississippi Company investors tried to cash in their shares?",
-     "Actual gold and silver coin, as the Louisiana territory was largely swamp rather than a treasure trove."
+     "Why did Beijing criticize Japan's newly approved defense spending boost?",
+     "Beijing accused Tokyo of threatening regional peace after Japan labeled China its \"greatest strategic challenge.\""
     ],
     [
-     "What did Brazil use as an imaginary intermediary unit to break runaway hyperinflation?",
-     "The 'Unit of Real Value'."
-    ],
-    [
-     "How much was BP's deal to exit the North Sea after sixty years?",
-     "$3.6 billion."
+     "How long did American military officers take to draft Japan's postwar constitution in 1946?",
+     "About one week (seven days)."
     ]
    ],
    "src": []
@@ -215,14 +203,15 @@
   {
    "h": 20,
    "t": "Connect",
-   "title": "Connect: Virtual pricing and digital exchanges",
+   "title": "From pacifist ink to record defense budgets",
    "body": [
-    "Connecting ideas from today's lessons helps lock them into long-term memory."
+    "Japan's latest decision to accelerate defense spending highlights a tension running back eight decades to the drafting of its constitution. In 1946, Allied planners drafted Article 9 to dismantle the Japanese military machine, outlawing any future army or navy.",
+    "Today, citing a profound crisis and labeling China its foremost strategic challenge, Tokyo is pouring historic sums into high-tech weaponry. What was framed in 1946 as a strictly unarmed society has evolved through legal reinterpretation into an indispensable Pacific defense force."
    ],
    "qs": [
     [
-     "How are Brazil's 1990s virtual 'Unit of Real Value' and modern cryptocurrency assets both reliant on collective psychology for their value?",
-     "Both derive their functional power or pricing stability from shared public trust and consensus rather than being backed by physical precious metal in a vault."
+     "How does Japan's expanding defense spending contrast with the literal text of Article 9?",
+     "Article 9 explicitly prohibits Japan from maintaining armed forces, yet security challenges have led to the creation and funding of a world-class defense force."
     ]
    ],
    "src": []
@@ -230,22 +219,20 @@
   {
    "h": 21,
    "t": "Night recap",
-   "title": "Night recap: Today's core takeaways",
-   "body": [
-    "Let's review the key highlights from today's learning cards before you wrap up."
-   ],
+   "title": "Night recap: Key ideas from today",
+   "body": [],
    "qs": [
     [
-     "Why were medieval English tally sticks split lengthwise down the center?",
-     "To prevent forgery through matching wood grain and notches."
+     "What climate pattern contributed to Fiji's severe drought and critical water shortage?",
+     "El Niño."
     ],
     [
-     "What hygiene procedure did Ignaz Semmelweis introduce to cut maternity ward deaths?",
-     "Washing hands in a chlorinated lime solution."
+     "Which bacterium did Barry Marshall ingest to prove the biological cause of stomach ulcers?",
+     "Helicobacter pylori."
     ],
     [
-     "How much was TikTok fined in the recent regulatory penalty over addictive features?",
-     "€1.9 billion."
+     "What physical obstacle forced 17th-century Sweden to pioneer Europe's first paper banknotes?",
+     "Its copper coins were so large and heavy—some weighing up to 20 kilograms—that carrying them required sleds or wheelbarrows."
     ]
    ],
    "src": []
