@@ -1,18 +1,18 @@
 {
- "date": "2026-12-19",
+ "date": "2026-12-20",
  "cards": [
   {
    "h": 9,
    "t": "Story",
-   "title": "The giant copper coins that broke Swedish pockets",
+   "title": "Sweden's heavy metal currency",
    "body": [
-    "Imagine paying your tavern bill with a 40-pound metal slab. In 1644, Sweden found itself drained of silver after fighting in the Thirty Years' War. It possessed abundant copper, so the crown decided to mint currency directly out of solid copper plates, known as plate money.",
-    "Some of these rectangular copper sheets weighed up to 20 kilograms (44 pounds). Everyday shoppers had to haul their funds across town using wheelbarrows or winter sleds. This crushing inconvenience pushed Sweden in 1661 to become the first country in Europe to issue lightweight paper banknotes."
+    "In the seventeenth century, Sweden faced a strange economic crisis: its copper coins were so impractically massive that everyday shopping required literal wheelbarrows.",
+    "Weighing up to twenty kilograms, these copper plates were valued by their physical weight rather than a stamped face value. To solve this heavy burden, Sweden's Stockholm Banco issued Europe's first official paper banknotes in 1661, transforming the concept of money from heavy metal into trusted paper."
    ],
    "qs": [
     [
-     "Why did 17th-century Sweden become the first European country to issue paper banknotes?",
-     "Because its official copper coins were so impractically heavy—weighing up to 20 kilograms—that people required sleds and wheelbarrows to carry everyday funds."
+     "Why did seventeenth-century Sweden issue Europe's first paper banknotes?",
+     "Because its official copper coins were so impractically heavy—weighing up to twenty kilograms—that people needed wheelbarrows to carry everyday funds."
     ]
    ],
    "src": []
@@ -20,41 +20,43 @@
   {
    "h": 10,
    "t": "News",
-   "title": "Luigi Mangione sentenced to over 35 years",
+   "title": "Tel Aviv protests erupt",
    "body": [
-    "Luigi Mangione has been sentenced to more than 35 years in prison for the targeted killing of healthcare boss Brian Thompson in New York. Before the judge delivered the sentence, Thompson's family gave tearful testimony in court, and Mangione delivered a detailed apology.",
-    "Background: Thompson, the chief executive of UnitedHealthcare, was ambushed and fatally shot outside a Manhattan hotel in December 2024. Mangione admitted to the crime, concluding a trial that attracted intense public scrutiny."
+    "Thousands of demonstrators took to the streets of Tel Aviv following a call from former prime minister Benjamin Netanyahu, as political tensions surged against newly elected Prime Minister Gadi Eisenkot.",
+    "Background: The protests follow a recent shift in Israel's leadership. Netanyahu has claimed the new administration should be brought down, leading to the current wave of demonstrations."
    ],
    "qs": [
     [
-     "What sentence was Luigi Mangione given for the killing of healthcare CEO Brian Thompson?",
-     "More than 35 years in prison."
+     "Who called for the nationwide protests in Tel Aviv?",
+     "Ousted former prime minister Benjamin Netanyahu."
     ]
    ],
    "src": [
     [
-     "BBC: Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
-     "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss"
+     "BBC: Dozens injured as Israel anti-government protests turn violent",
+     "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss"
     ],
     [
-     "BBC: Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
-     "https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss"
+     "BBC: Watch: Why thousands of protesters have taken to streets of Tel Aviv",
+     "https://www.bbc.co.uk/news/videos/c6x292zylee7o?at_medium=RSS&at_campaign=rss"
     ]
    ]
   },
   {
    "h": 11,
    "t": "Recall",
-   "title": "Recall: Heavy currency and regulatory fines",
-   "body": [],
+   "title": "Recall: Sweden and Tel Aviv",
+   "body": [
+    "Let's check your memory on recent items from seventeenth-century commerce and today's political headlines."
+   ],
    "qs": [
     [
-     "Why did 17th-century Sweden introduce Europe's first paper banknotes?",
-     "Its official copper coins were so heavy—some weighing up to 20 kilograms—that carrying them required wheelbarrows or sleds."
+     "Why did 17th-century Sweden become the first European country to issue paper banknotes?",
+     "Because its official copper coins were so impractically heavy—weighing up to 20 kilograms—that people required sleds and wheelbarrows to carry everyday funds."
     ],
     [
-     "How much was TikTok fined by European regulators over its addictive features?",
-     "€1.9 billion."
+     "Who called for the nationwide protests in Tel Aviv to bring down the new government?",
+     "Ousted Prime Minister Benjamin Netanyahu."
     ]
    ],
    "src": []
@@ -62,10 +64,10 @@
   {
    "h": 12,
    "t": "Story",
-   "title": "The island that switches countries twice a year",
+   "title": "The island that switches countries",
    "body": [
-    "In the middle of the Bidassoa River between France and Spain sits an uninhabited strip of land that switches its nationality every six months. Pheasant Island measures barely 200 meters long, but neither nation was willing to surrender it when drawing their border.",
-    "In the 1659 Treaty of the Pyrenees, the two monarchies established a shared condominium—a political territory jointly ruled by multiple sovereign powers. Spain governs the island from February to July, and France takes over from August to January, making it the oldest active condominium on Earth."
+    "Imagine an uninhabited patch of land in the Bidasoa River that quietly swaps nationalities twice every year.",
+    "Pheasant Island spends six months under French administration and the next six months under Spanish rule. This unique joint condominium dates all the way back to the 1659 Treaty of the Pyrenees, turning a tiny river silt bank into a enduring symbol of European diplomacy and shared geography."
    ],
    "qs": [
     [
@@ -78,37 +80,39 @@
   {
    "h": 13,
    "t": "News",
-   "title": "Japan boosts defense spending amid regional crisis",
+   "title": "Serbia seeks help over fatal factory blast",
    "body": [
-    "Japan has approved a major defense spending increase, explaining the shift through what leaders described as a \"strong sense of crisis\" regarding national security. The government's strategic plan identified China as Japan's \"greatest strategic challenge.\"",
-    "The spending decision provoked immediate pushback from Beijing, which accused Tokyo of exaggerating external threats and endangering peace across the region. Background: Japan has traditionally kept military expenditures near one percent of its gross domestic product under its postwar pacifist framework, but shifting geopolitics has led to historic budget expansions."
+    "Serbia has announced it is seeking international assistance to investigate a devastating explosion at a munitions facility that left 16 people dead.",
+    "Background: While Serbian authorities state they are not ruling out any potential cause, it is alleged that US officials have privately blamed Russian spies for the incident. Officials have not yet confirmed these claims amid ongoing forensic investigations."
    ],
    "qs": [
     [
-     "Which country did Japan's updated defense plan designate as its \"greatest strategic challenge\"?",
-     "China."
+     "How many people were reported killed in the Serbian factory explosion?",
+     "16 people."
     ]
    ],
    "src": [
     [
-     "BBC: Japan approves major defence spending boost in response to 'strong sense of crisis'",
-     "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss"
+     "BBC: Serbia seeks international help to investigate factory explosion ",
+     "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss"
     ]
    ]
   },
   {
    "h": 14,
    "t": "Recall",
-   "title": "Recall: Executive sentencing and colonial currency",
-   "body": [],
+   "title": "Recall: Pheasant Island and historical checks",
+   "body": [
+    "Time to test your retention from our geographic stories and recent historical milestones."
+   ],
    "qs": [
     [
-     "What sentence did Luigi Mangione receive after admitting to the killing of Brian Thompson?",
-     "More than 35 years in prison."
+     "How do France and Spain share sovereignty over Pheasant Island?",
+     "They alternate control every six months under a joint condominium agreement dating back to 1659."
     ],
     [
-     "What economic problem emerged when colonial Virginia used tobacco as legal tender?",
-     "Farmers paid taxes with low-quality, moldy leaves while hoarding the best crops."
+     "What method did Roman emperors use to secretly stretch their treasury funds during financial crises?",
+     "They debased the currency by mixing cheap copper into silver coins to produce more money with less silver."
     ]
    ],
    "src": []
@@ -116,15 +120,15 @@
   {
    "h": 15,
    "t": "Story",
-   "title": "The constitution drafted in a single week",
+   "title": "The poison pennies of Rome",
    "body": [
-    "In February 1946, a small group of American military officers in occupied Tokyo sat down and drafted Japan's postwar constitution in only seven days. Eager to prevent future militarism, they included Article 9, in which Japan explicitly renounced war as a sovereign right.",
-    "The clause explicitly pledged that land, sea, and air forces would never be maintained. Over subsequent decades, regional conflicts led legal scholars and politicians to interpret the text as allowing armed self-defense. This compromise gave rise to the Japan Self-Defense Forces, evolving into one of Asia's most capable militaries despite the pacifist charter."
+    "Ancient Roman emperors discovered a quiet way to fund their wars: they simply diluted their money with cheaper metals.",
+    "By mixing base metals like copper into their silver denarius coins, emperors could mint more coins without acquiring more silver. This ancient currency debasement triggered creeping inflation, slowly eroding public trust in the empire's monetary system long before external invaders breached the borders."
    ],
    "qs": [
     [
-     "What did Article 9 of Japan's postwar constitution explicitly renounce?",
-     "The sovereign right to wage war and the maintenance of armed military forces."
+     "How did Roman emperors secretly stretch their treasury funds during financial crises?",
+     "They debased the currency by mixing cheap copper into silver coins to produce more money with less silver."
     ]
    ],
    "src": []
@@ -132,37 +136,39 @@
   {
    "h": 16,
    "t": "News",
-   "title": "Fiji extends state of disaster amid severe drought",
+   "title": "US plans massive arms sale to allies",
    "body": [
-    "Fiji has extended its national state of disaster as an intense drought exacerbated by the El Niño weather pattern grips the Pacific nation. El Niño is a recurring climate phenomenon involving unusual warming of central and eastern Pacific waters that disrupts global rainfall.",
-    "Fijian authorities warned that essential drinking supplies are facing critical strain across several island clusters. Monitoring agencies reported that more than 65 percent of monitored water sources have dropped to emergency levels, prompting widespread relief distribution to prevent severe shortages."
+    "The US Department of State has announced plans to sell $7.8 billion worth of advanced weapons to four key international allies, sparking immediate political pushback.",
+    "Background: A top Democrat lawmakers expressed outrage over the proposed multi-billion dollar package. Supporters claim the sales bolster regional security, while critics argue it escalates ongoing conflicts."
    ],
    "qs": [
     [
-     "What percentage of monitored water sources in Fiji dropped to critical levels during the El Niño drought?",
-     "More than 65 percent."
+     "How much is the US Department of State planning to sell in weapons to four allies?",
+     "$7.8 billion (£6.1 billion)."
     ]
    ],
    "src": [
     [
-     "BBC: Fiji extends state of disaster as El Niño fuels severe drought",
-     "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss"
+     "BBC: Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+     "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss"
     ]
    ]
   },
   {
    "h": 17,
    "t": "Recall",
-   "title": "Recall: Shared islands and Belgian politics",
-   "body": [],
+   "title": "Recall: Roman currency and ancient trials",
+   "body": [
+    "Let's look back at financial debasement and early medical history to keep your memory sharp."
+   ],
    "qs": [
     [
-     "Under what arrangement do France and Spain govern Pheasant Island?",
-     "As a condominium that alternates control between the two countries every six months."
+     "What method did Roman emperors use to secretly stretch their treasury funds?",
+     "They debased the currency by mixing cheap copper into silver coins to produce more money with less silver."
     ],
     [
-     "Who resigned as Belgium's prime minister after budget negotiations collapsed?",
-     "Bart De Wever."
+     "What medical breakthrough did James Lind achieve aboard HMS Salisbury in 1747?",
+     "He conducted the first controlled clinical trial, proving that citrus fruits cure scurvy."
     ]
    ],
    "src": []
@@ -170,10 +176,10 @@
   {
    "h": 18,
    "t": "Story",
-   "title": "The doctor who drank bacteria to cure ulcers",
+   "title": "The doctor who drank a petri dish",
    "body": [
-    "To convince skeptical colleagues in 1984, Australian physician Barry Marshall did the unthinkable: he swallowed a murky broth teeming with infectious bacteria. At the time, conventional medicine insisted that painful stomach ulcers were caused by stress and spicy meals.",
-    "Marshall suspected that spiral-shaped *Helicobacter pylori* bacteria caused the inflammation. Days after drinking the culture, he developed acute gastritis, nausea, and vomiting. A biopsy confirmed the bacteria colonizing his stomach lining. After curing himself with a course of antibiotics, Marshall revolutionized gastroenterology and earned a Nobel Prize."
+    "For decades, doctors were certain that stomach ulcers were caused by stress and spicy food, completely ignoring bacterial causes.",
+    "In 1984, Australian physician Barry Marshall decided to prove his radical theory by directly swallowing a culture of Helicobacter pylori bacteria. He rapidly developed acute gastritis, successfully proving the bacterial link and earning a Nobel Prize after showing that simple antibiotics could cure a once-chronic condition."
    ],
    "qs": [
     [
@@ -186,16 +192,18 @@
   {
    "h": 19,
    "t": "Recall",
-   "title": "Recall: Postwar charters and Tokyo defense",
-   "body": [],
+   "title": "Recall: Medical pioneers and recent crypto heists",
+   "body": [
+    "Reviewing medical breakthroughs and recent security events from our archives."
+   ],
    "qs": [
     [
-     "Why did Beijing criticize Japan's newly approved defense spending boost?",
-     "Beijing accused Tokyo of threatening regional peace after Japan labeled China its \"greatest strategic challenge.\""
+     "How did Dr. Barry Marshall demonstrate that Helicobacter pylori bacteria cause stomach ulcers?",
+     "He infected himself by drinking a culture of the bacteria, proved it caused acute stomach inflammation, and cured it with antibiotics."
     ],
     [
-     "How long did American military officers take to draft Japan's postwar constitution in 1946?",
-     "About one week (seven days)."
+     "What milestone did crypto thefts reach according to recent researchers?",
+     "They soared past $9 billion to a new high."
     ]
    ],
    "src": []
@@ -203,15 +211,15 @@
   {
    "h": 20,
    "t": "Connect",
-   "title": "From pacifist ink to record defense budgets",
+   "title": "Connecting monetary history to modern inflation",
    "body": [
-    "Japan's latest decision to accelerate defense spending highlights a tension running back eight decades to the drafting of its constitution. In 1946, Allied planners drafted Article 9 to dismantle the Japanese military machine, outlawing any future army or navy.",
-    "Today, citing a profound crisis and labeling China its foremost strategic challenge, Tokyo is pouring historic sums into high-tech weaponry. What was framed in 1946 as a strictly unarmed society has evolved through legal reinterpretation into an indispensable Pacific defense force."
+    "From Sweden's heavy twentieth-kilogram copper coins forcing paper banknotes to ancient Roman currency debasement, governments throughout history have wrestled with the temptation to manipulate money supply.",
+    "When money loses its physical backing or intrinsic scarcity, what historical pattern almost always follows regarding public trust and prices?"
    ],
    "qs": [
     [
-     "How does Japan's expanding defense spending contrast with the literal text of Article 9?",
-     "Article 9 explicitly prohibits Japan from maintaining armed forces, yet security challenges have led to the creation and funding of a world-class defense force."
+     "How does debasing or artificially expanding currency historically affect public trust and prices?",
+     "It typically sparks inflation and erodes trust as people realize the currency holds less real value."
     ]
    ],
    "src": []
@@ -219,20 +227,22 @@
   {
    "h": 21,
    "t": "Night recap",
-   "title": "Night recap: Key ideas from today",
-   "body": [],
+   "title": "Night recap: December 20, 2026",
+   "body": [
+    "Let's wrap up today's deep dive by reviewing key insights on seventeenth-century finance, European geography, and current international developments."
+   ],
    "qs": [
     [
-     "What climate pattern contributed to Fiji's severe drought and critical water shortage?",
-     "El Niño."
+     "Why did seventeenth-century Sweden issue Europe's first paper banknotes?",
+     "Because its official copper coins were so impractically heavy—weighing up to 20 kilograms—that people needed wheelbarrows to carry everyday funds."
     ],
     [
-     "Which bacterium did Barry Marshall ingest to prove the biological cause of stomach ulcers?",
-     "Helicobacter pylori."
+     "How do France and Spain share sovereignty over Pheasant Island?",
+     "They alternate control every six months under a joint condominium agreement dating back to 1659."
     ],
     [
-     "What physical obstacle forced 17th-century Sweden to pioneer Europe's first paper banknotes?",
-     "Its copper coins were so large and heavy—some weighing up to 20 kilograms—that carrying them required sleds or wheelbarrows."
+     "What method did Roman emperors use to secretly stretch their treasury funds?",
+     "They debased the currency by mixing cheap copper into silver coins to produce more money with less silver."
     ]
    ],
    "src": []
