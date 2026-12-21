@@ -1,13 +1,13 @@
 {
- "date": "2026-12-20",
+ "date": "2026-12-21",
  "cards": [
   {
    "h": 9,
    "t": "Story",
-   "title": "Sweden's heavy metal currency",
+   "title": "The giant copper coins that broke Swedish pockets",
    "body": [
-    "In the seventeenth century, Sweden faced a strange economic crisis: its copper coins were so impractically massive that everyday shopping required literal wheelbarrows.",
-    "Weighing up to twenty kilograms, these copper plates were valued by their physical weight rather than a stamped face value. To solve this heavy burden, Sweden's Stockholm Banco issued Europe's first official paper banknotes in 1661, transforming the concept of money from heavy metal into trusted paper."
+    "In seventeenth-century Sweden, coins were so heavy that carrying pocket change required a wheelbarrow. Because the country lacked silver, the government minted massive rectangular copper plates. One particular plate weighed nearly twenty kilograms and was worth a small fortune.",
+    "The sheer absurdity of hauling metal slabs forced Sweden to innovate. In 1661, Stockholm Banco issued Europe's first official paper banknotes, trading heavy copper plates for light paper receipts. What made people trust paper money when it had no intrinsic value?"
    ],
    "qs": [
     [
@@ -20,43 +20,39 @@
   {
    "h": 10,
    "t": "News",
-   "title": "Tel Aviv protests erupt",
+   "title": "European investigators join Serbian blast probe",
    "body": [
-    "Thousands of demonstrators took to the streets of Tel Aviv following a call from former prime minister Benjamin Netanyahu, as political tensions surged against newly elected Prime Minister Gadi Eisenkot.",
-    "Background: The protests follow a recent shift in Israel's leadership. Netanyahu has claimed the new administration should be brought down, leading to the current wave of demonstrations."
+    "European investigators are stepping in to help Serbian authorities determine the root cause of a catastrophic factory explosion that recently rocked the nation. A specialized team from Eurojust, the European Union's agency for criminal justice cooperation, will assist local prosecutors.",
+    "Investigators will compare forensic findings against suspected sabotage and drone attacks reported elsewhere in Europe. While authorities are examining potential external interference, officials stress that the formal investigation remains ongoing and no final conclusions have been reached."
    ],
    "qs": [
     [
-     "Who called for the nationwide protests in Tel Aviv?",
-     "Ousted former prime minister Benjamin Netanyahu."
+     "Which European agency is helping Serbian prosecutors investigate the deadly factory explosion?",
+     "Eurojust."
     ]
    ],
    "src": [
     [
-     "BBC: Dozens injured as Israel anti-government protests turn violent",
-     "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss"
-    ],
-    [
-     "BBC: Watch: Why thousands of protesters have taken to streets of Tel Aviv",
-     "https://www.bbc.co.uk/news/videos/c6x292zylee7o?at_medium=RSS&at_campaign=rss"
+     "BBC: European investigators to help Serbia establish cause of deadly explosion",
+     "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss"
     ]
    ]
   },
   {
    "h": 11,
    "t": "Recall",
-   "title": "Recall: Sweden and Tel Aviv",
+   "title": "Recall: Sweden's heavy currency and European investigators",
    "body": [
-    "Let's check your memory on recent items from seventeenth-century commerce and today's political headlines."
+    "Let's check your memory on recent ideas. Think back to the heavy currency that forced innovation in the seventeenth century, and today's news regarding international investigators."
    ],
    "qs": [
     [
-     "Why did 17th-century Sweden become the first European country to issue paper banknotes?",
-     "Because its official copper coins were so impractically heavy—weighing up to 20 kilograms—that people required sleds and wheelbarrows to carry everyday funds."
+     "Why did seventeenth-century Sweden issue Europe's first paper banknotes?",
+     "Because its official copper coins were so impractically heavy—weighing up to twenty kilograms—that people needed wheelbarrows to carry everyday funds."
     ],
     [
-     "Who called for the nationwide protests in Tel Aviv to bring down the new government?",
-     "Ousted Prime Minister Benjamin Netanyahu."
+     "Which European agency is helping Serbian prosecutors investigate the deadly factory explosion?",
+     "Eurojust."
     ]
    ],
    "src": []
@@ -64,10 +60,10 @@
   {
    "h": 12,
    "t": "Story",
-   "title": "The island that switches countries",
+   "title": "The island that switches countries twice a year",
    "body": [
-    "Imagine an uninhabited patch of land in the Bidasoa River that quietly swaps nationalities twice every year.",
-    "Pheasant Island spends six months under French administration and the next six months under Spanish rule. This unique joint condominium dates all the way back to the 1659 Treaty of the Pyrenees, turning a tiny river silt bank into a enduring symbol of European diplomacy and shared geography."
+    "Imagine an island that changes its nationality every six months without a single shot being fired. Pheasant Island, a tiny uninhabited patch in the Bidassoa River between France and Spain, has traded flags biannually since 1659.",
+    "Governed as a joint condominium, France controls the island from February to July, and Spain takes over from August to January. How did two historical rivals manage to share sovereignty over a river speck for over three centuries?"
    ],
    "qs": [
     [
@@ -80,30 +76,30 @@
   {
    "h": 13,
    "t": "News",
-   "title": "Serbia seeks help over fatal factory blast",
+   "title": "Fresh strikes halt rail traffic on Crimean Bridge, Ukraine says",
    "body": [
-    "Serbia has announced it is seeking international assistance to investigate a devastating explosion at a munitions facility that left 16 people dead.",
-    "Background: While Serbian authorities state they are not ruling out any potential cause, it is alleged that US officials have privately blamed Russian spies for the incident. Officials have not yet confirmed these claims amid ongoing forensic investigations."
+    "Fresh military strikes have hit the strategically vital Crimean Bridge, forcing officials to suspend rail traffic across the span. Ukrainian authorities claimed responsibility for the operation, stating that the bridge suffered new structural hits.",
+    "Transport services remain halted while engineering teams inspect the roadway and rail lines for damage. Moscow has disputed the extent of the structural compromise, claiming that air defenses intercepted incoming projectiles, though independent verification is pending."
    ],
    "qs": [
     [
-     "How many people were reported killed in the Serbian factory explosion?",
-     "16 people."
+     "What transport service was suspended across the Crimean Bridge following fresh strikes?",
+     "Rail traffic."
     ]
    ],
    "src": [
     [
-     "BBC: Serbia seeks international help to investigate factory explosion ",
-     "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss"
+     "BBC: Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+     "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss"
     ]
    ]
   },
   {
    "h": 14,
    "t": "Recall",
-   "title": "Recall: Pheasant Island and historical checks",
+   "title": "Recall: Shared islands and bridge strikes",
    "body": [
-    "Time to test your retention from our geographic stories and recent historical milestones."
+    "Time for a quick check. Test your recall on the unique river island governed by two nations, and the recent infrastructure disruptions in Eastern Europe."
    ],
    "qs": [
     [
@@ -111,8 +107,8 @@
      "They alternate control every six months under a joint condominium agreement dating back to 1659."
     ],
     [
-     "What method did Roman emperors use to secretly stretch their treasury funds during financial crises?",
-     "They debased the currency by mixing cheap copper into silver coins to produce more money with less silver."
+     "What transport service was suspended across the Crimean Bridge following fresh strikes?",
+     "Rail traffic."
     ]
    ],
    "src": []
@@ -120,15 +116,15 @@
   {
    "h": 15,
    "t": "Story",
-   "title": "The poison pennies of Rome",
+   "title": "The constitution drafted in a single week",
    "body": [
-    "Ancient Roman emperors discovered a quiet way to fund their wars: they simply diluted their money with cheaper metals.",
-    "By mixing base metals like copper into their silver denarius coins, emperors could mint more coins without acquiring more silver. This ancient currency debasement triggered creeping inflation, slowly eroding public trust in the empire's monetary system long before external invaders breached the borders."
+    "Following defeat in 1945, a defeated nation had its fundamental law written in just seven days by a small team of American occupiers who knew almost nothing about local customs. Operating in a locked room in Tokyo, the General Headquarters drafted a document that fundamentally transformed the nation.",
+    "The resulting text included the famous Article 9, which renounced war forever. How did a hastily assembled foreign draft evolve into one of the most enduring pacifist charters in modern history?"
    ],
    "qs": [
     [
-     "How did Roman emperors secretly stretch their treasury funds during financial crises?",
-     "They debased the currency by mixing cheap copper into silver coins to produce more money with less silver."
+     "What did Article 9 of Japan's postwar constitution explicitly renounce?",
+     "The sovereign right to wage war and the maintenance of armed military forces."
     ]
    ],
    "src": []
@@ -136,39 +132,39 @@
   {
    "h": 16,
    "t": "News",
-   "title": "US plans massive arms sale to allies",
+   "title": "Iran bans sale of GTA 6 over violence and nudity",
    "body": [
-    "The US Department of State has announced plans to sell $7.8 billion worth of advanced weapons to four key international allies, sparking immediate political pushback.",
-    "Background: A top Democrat lawmakers expressed outrage over the proposed multi-billion dollar package. Supporters claim the sales bolster regional security, while critics argue it escalates ongoing conflicts."
+    "Iran's official gaming regulator has banned the upcoming release of Grand Theft Auto VI across the country, citing excessive violence and explicit nudity. Regulators stated that the blockbuster title also features unconventional relationships deemed unsuitable for younger audiences.",
+    "The ban highlights the ongoing clash between global entertainment franchises and strict domestic content laws in various jurisdictions. While publishers have not yet issued a formal response, industry analysts note that such regional bans rarely impact overall global sales figures."
    ],
    "qs": [
     [
-     "How much is the US Department of State planning to sell in weapons to four allies?",
-     "$7.8 billion (£6.1 billion)."
+     "Which video game was banned by Iran's gaming regulator?",
+     "Grand Theft Auto VI (GTA 6)."
     ]
    ],
    "src": [
     [
-     "BBC: Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
-     "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss"
+     "BBC: Iran bans sale of GTA 6 over violence and nudity",
+     "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss"
     ]
    ]
   },
   {
    "h": 17,
    "t": "Recall",
-   "title": "Recall: Roman currency and ancient trials",
+   "title": "Recall: Postwar constitutions and regional bans",
    "body": [
-    "Let's look back at financial debasement and early medical history to keep your memory sharp."
+    "Let's review what you learned about Japan's pacifist charter and recent regulatory decisions in the gaming world."
    ],
    "qs": [
     [
-     "What method did Roman emperors use to secretly stretch their treasury funds?",
-     "They debased the currency by mixing cheap copper into silver coins to produce more money with less silver."
+     "What did Article 9 of Japan's postwar constitution explicitly renounce?",
+     "The sovereign right to wage war and the maintenance of armed military forces."
     ],
     [
-     "What medical breakthrough did James Lind achieve aboard HMS Salisbury in 1747?",
-     "He conducted the first controlled clinical trial, proving that citrus fruits cure scurvy."
+     "Which video game was banned by Iran's gaming regulator?",
+     "Grand Theft Auto VI (GTA 6)."
     ]
    ],
    "src": []
@@ -176,10 +172,10 @@
   {
    "h": 18,
    "t": "Story",
-   "title": "The doctor who drank a petri dish",
+   "title": "The doctor who drank bacteria to cure ulcers",
    "body": [
-    "For decades, doctors were certain that stomach ulcers were caused by stress and spicy food, completely ignoring bacterial causes.",
-    "In 1984, Australian physician Barry Marshall decided to prove his radical theory by directly swallowing a culture of Helicobacter pylori bacteria. He rapidly developed acute gastritis, successfully proving the bacterial link and earning a Nobel Prize after showing that simple antibiotics could cure a once-chronic condition."
+    "For decades, doctors blamed stomach ulcers entirely on stress and spicy food, insisting that no bacterium could survive in the acidic human stomach. Australian physician Barry Marshall suspected otherwise, pointing to a corkscrew-shaped microbe called Helicobacter pylori.",
+    "When medical skeptics refused to test his hypothesis, Marshall took a drastic step: he brewed a broth of the bacteria, drank it, developed severe gastritis, and then cured himself with antibiotics. What foundational dogma of gastroenterology did this bold self-experiment shatter?"
    ],
    "qs": [
     [
@@ -192,9 +188,9 @@
   {
    "h": 19,
    "t": "Recall",
-   "title": "Recall: Medical pioneers and recent crypto heists",
+   "title": "Recall: Medical breakthroughs and historical friction",
    "body": [
-    "Reviewing medical breakthroughs and recent security events from our archives."
+    "Let's check your retention from earlier cards and revisit a classic historical milestone from past learning."
    ],
    "qs": [
     [
@@ -202,8 +198,8 @@
      "He infected himself by drinking a culture of the bacteria, proved it caused acute stomach inflammation, and cured it with antibiotics."
     ],
     [
-     "What milestone did crypto thefts reach according to recent researchers?",
-     "They soared past $9 billion to a new high."
+     "Why did seventeenth-century Sweden issue Europe's first paper banknotes?",
+     "Because its official copper coins were so impractically heavy—weighing up to twenty kilograms—that people needed wheelbarrows to carry everyday funds."
     ]
    ],
    "src": []
@@ -211,15 +207,14 @@
   {
    "h": 20,
    "t": "Connect",
-   "title": "Connecting monetary history to modern inflation",
+   "title": "Connect: Heavy money and heavy content",
    "body": [
-    "From Sweden's heavy twentieth-kilogram copper coins forcing paper banknotes to ancient Roman currency debasement, governments throughout history have wrestled with the temptation to manipulate money supply.",
-    "When money loses its physical backing or intrinsic scarcity, what historical pattern almost always follows regarding public trust and prices?"
+    "Sweden's seventeenth-century government had to invent paper banknotes because physical copper coins were too heavy for everyday commerce. Centuries later, governments and regulators continue to draw hard lines over what types of physical and digital media are permissible to distribute."
    ],
    "qs": [
     [
-     "How does debasing or artificially expanding currency historically affect public trust and prices?",
-     "It typically sparks inflation and erodes trust as people realize the currency holds less real value."
+     "What physical limitation drove seventeenth-century Sweden to create paper banknotes, and which high-profile entertainment product was recently banned by Iranian regulators?",
+     "Impractically heavy copper coins weighing up to twenty kilograms; Grand Theft Auto VI."
     ]
    ],
    "src": []
@@ -227,22 +222,22 @@
   {
    "h": 21,
    "t": "Night recap",
-   "title": "Night recap: December 20, 2026",
+   "title": "Night recap: Currency, conflicts, and medical courage",
    "body": [
-    "Let's wrap up today's deep dive by reviewing key insights on seventeenth-century finance, European geography, and current international developments."
+    "Time for your final review of the day. Let's lock in the key facts from today's stories and news items before you wrap up."
    ],
    "qs": [
     [
      "Why did seventeenth-century Sweden issue Europe's first paper banknotes?",
-     "Because its official copper coins were so impractically heavy—weighing up to 20 kilograms—that people needed wheelbarrows to carry everyday funds."
+     "Because its official copper coins were so impractically heavy—weighing up to twenty kilograms—that people needed wheelbarrows to carry everyday funds."
     ],
     [
-     "How do France and Spain share sovereignty over Pheasant Island?",
-     "They alternate control every six months under a joint condominium agreement dating back to 1659."
+     "Which European agency is helping Serbian prosecutors investigate the deadly factory explosion?",
+     "Eurojust."
     ],
     [
-     "What method did Roman emperors use to secretly stretch their treasury funds?",
-     "They debased the currency by mixing cheap copper into silver coins to produce more money with less silver."
+     "How did Dr. Barry Marshall demonstrate that Helicobacter pylori bacteria cause stomach ulcers?",
+     "He infected himself by drinking a culture of the bacteria, proved it caused acute stomach inflammation, and cured it with antibiotics."
     ]
    ],
    "src": []

@@ -733,5 +733,54 @@
   "q": "How did Dr. Barry Marshall demonstrate that Helicobacter pylori bacteria cause stomach ulcers?",
   "a": "He infected himself by drinking a culture of the bacteria, proved it caused acute stomach inflammation, and cured it with antibiotics.",
   "type": "Story"
+ },
+ {
+  "date": "2026-12-20",
+  "title": "Sweden's heavy metal currency",
+  "q": "Why did seventeenth-century Sweden issue Europe's first paper banknotes?",
+  "a": "Because its official copper coins were so impractically heavy—weighing up to twenty kilograms—that people needed wheelbarrows to carry everyday funds.",
+  "type": "Story"
+ },
+ {
+  "date": "2026-12-20",
+  "title": "Tel Aviv protests erupt",
+  "q": "Who called for the nationwide protests in Tel Aviv?",
+  "a": "Ousted former prime minister Benjamin Netanyahu.",
+  "type": "News"
+ },
+ {
+  "date": "2026-12-20",
+  "title": "The island that switches countries",
+  "q": "How do France and Spain share sovereignty over Pheasant Island?",
+  "a": "They alternate control every six months under a joint condominium agreement dating back to 1659.",
+  "type": "Story"
+ },
+ {
+  "date": "2026-12-20",
+  "title": "Serbia seeks help over fatal factory blast",
+  "q": "How many people were reported killed in the Serbian factory explosion?",
+  "a": "16 people.",
+  "type": "News"
+ },
+ {
+  "date": "2026-12-20",
+  "title": "The poison pennies of Rome",
+  "q": "How did Roman emperors secretly stretch their treasury funds during financial crises?",
+  "a": "They debased the currency by mixing cheap copper into silver coins to produce more money with less silver.",
+  "type": "Story"
+ },
+ {
+  "date": "2026-12-20",
+  "title": "US plans massive arms sale to allies",
+  "q": "How much is the US Department of State planning to sell in weapons to four allies?",
+  "a": "$7.8 billion (£6.1 billion).",
+  "type": "News"
+ },
+ {
+  "date": "2026-12-20",
+  "title": "The doctor who drank a petri dish",
+  "q": "How did Dr. Barry Marshall demonstrate that Helicobacter pylori bacteria cause stomach ulcers?",
+  "a": "He infected himself by drinking a culture of the bacteria, proved it caused acute stomach inflammation, and cured it with antibiotics.",
+  "type": "Story"
  }
 ]
