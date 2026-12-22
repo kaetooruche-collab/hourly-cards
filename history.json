@@ -782,5 +782,54 @@
   "q": "How did Dr. Barry Marshall demonstrate that Helicobacter pylori bacteria cause stomach ulcers?",
   "a": "He infected himself by drinking a culture of the bacteria, proved it caused acute stomach inflammation, and cured it with antibiotics.",
   "type": "Story"
+ },
+ {
+  "date": "2026-12-21",
+  "title": "The giant copper coins that broke Swedish pockets",
+  "q": "Why did seventeenth-century Sweden issue Europe's first paper banknotes?",
+  "a": "Because its official copper coins were so impractically heavy—weighing up to twenty kilograms—that people needed wheelbarrows to carry everyday funds.",
+  "type": "Story"
+ },
+ {
+  "date": "2026-12-21",
+  "title": "European investigators join Serbian blast probe",
+  "q": "Which European agency is helping Serbian prosecutors investigate the deadly factory explosion?",
+  "a": "Eurojust.",
+  "type": "News"
+ },
+ {
+  "date": "2026-12-21",
+  "title": "The island that switches countries twice a year",
+  "q": "How do France and Spain share sovereignty over Pheasant Island?",
+  "a": "They alternate control every six months under a joint condominium agreement dating back to 1659.",
+  "type": "Story"
+ },
+ {
+  "date": "2026-12-21",
+  "title": "Fresh strikes halt rail traffic on Crimean Bridge, Ukraine says",
+  "q": "What transport service was suspended across the Crimean Bridge following fresh strikes?",
+  "a": "Rail traffic.",
+  "type": "News"
+ },
+ {
+  "date": "2026-12-21",
+  "title": "The constitution drafted in a single week",
+  "q": "What did Article 9 of Japan's postwar constitution explicitly renounce?",
+  "a": "The sovereign right to wage war and the maintenance of armed military forces.",
+  "type": "Story"
+ },
+ {
+  "date": "2026-12-21",
+  "title": "Iran bans sale of GTA 6 over violence and nudity",
+  "q": "Which video game was banned by Iran's gaming regulator?",
+  "a": "Grand Theft Auto VI (GTA 6).",
+  "type": "News"
+ },
+ {
+  "date": "2026-12-21",
+  "title": "The doctor who drank bacteria to cure ulcers",
+  "q": "How did Dr. Barry Marshall demonstrate that Helicobacter pylori bacteria cause stomach ulcers?",
+  "a": "He infected himself by drinking a culture of the bacteria, proved it caused acute stomach inflammation, and cured it with antibiotics.",
+  "type": "Story"
  }
 ]
