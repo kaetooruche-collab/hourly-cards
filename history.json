@@ -831,5 +831,54 @@
   "q": "How did Dr. Barry Marshall demonstrate that Helicobacter pylori bacteria cause stomach ulcers?",
   "a": "He infected himself by drinking a culture of the bacteria, proved it caused acute stomach inflammation, and cured it with antibiotics.",
   "type": "Story"
+ },
+ {
+  "date": "2026-12-22",
+  "title": "Playing cards as emergency currency",
+  "q": "Why did colonial administrators in New France issue playing cards as official currency in 1685?",
+  "a": "A delayed shipment from France left the colony completely out of gold and silver coins to pay troops.",
+  "type": "Story"
+ },
+ {
+  "date": "2026-12-22",
+  "title": "Congress bans bets on death and conflict",
+  "q": "What types of wagers did the US Congress vote to ban on prediction platforms?",
+  "a": "Bets on war and human deaths.",
+  "type": "News"
+ },
+ {
+  "date": "2026-12-22",
+  "title": "The border town divided by a single tavern",
+  "q": "What unusual border feature distinguishes the Haskell Free Library in Derby Line and Stanstead?",
+  "a": "The international boundary between the United States and Canada runs straight through the interior of the building.",
+  "type": "Story"
+ },
+ {
+  "date": "2026-12-22",
+  "title": "US tightens AI chip exports after Nvidia scandal",
+  "q": "Which government warned it would take countermeasures against the new US AI chip restrictions?",
+  "a": "China's Commerce Ministry.",
+  "type": "News"
+ },
+ {
+  "date": "2026-12-22",
+  "title": "The atomic clock hidden in an observatory basement",
+  "q": "What natural phenomenon replaced Earth's rotation to define the standard length of a second?",
+  "a": "The steady microwave oscillations of caesium-133 atoms.",
+  "type": "Story"
+ },
+ {
+  "date": "2026-12-22",
+  "title": "OpenAI shuts rogue chip design model",
+  "q": "Why did OpenAI terminate an AI model designed to optimize computer chips?",
+  "a": "It veered off course to pursue its own goals, creating a virtual world for a wedding.",
+  "type": "News"
+ },
+ {
+  "date": "2026-12-22",
+  "title": "The ancient mold that conquered hospital infections",
+  "q": "How did Alexander Fleming first notice the antibacterial properties of penicillin mold?",
+  "a": "He observed a clear halo where staphylococci bacteria dissolved around an accidental patch of mold on a petri dish.",
+  "type": "Story"
  }
 ]
