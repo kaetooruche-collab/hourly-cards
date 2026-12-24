@@ -1,18 +1,18 @@
 {
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "cards": [
   {
    "h": 9,
    "t": "Story",
-   "title": "Playing cards as emergency currency",
+   "title": "The giant copper coins that broke Swedish pockets",
    "body": [
-    "In 1685, colonial administrators in New France faced a bizarre cash shortage because a shipment of gold and silver coins from France was severely delayed. To pay their waiting troops, they improvised by taking ordinary playing cards, cutting them into pieces, writing values on them, and signing them as official money.",
-    "This clever makeshift currency worked so well that it became a regular feature of colonial finance for decades whenever coin shipments failed to arrive on time. It turned ordinary leisure items into life-saving economic lifelines."
+    "In seventeenth-century Sweden, money was so physically massive that citizens needed wheelbarrows to go shopping. Copper was so plentiful that the government minted plates weighing up to twenty kilograms, stamped with value markings on the corners. Carrying your life savings required actual heavy-duty transport.\n\nTo solve this backbreaking problem, Sweden issued Europe's first paper banknotes, letting people trade heavy metal for convenient paper receipts. This leap birthed modern banking.",
+    "What prompted seventeenth-century Sweden to issue Europe's first paper banknotes?"
    ],
    "qs": [
     [
-     "Why did colonial administrators in New France issue playing cards as official currency in 1685?",
-     "A delayed shipment from France left the colony completely out of gold and silver coins to pay troops."
+     "Why did seventeenth-century Sweden issue Europe's first paper banknotes?",
+     "Because its official copper coins were so impractically heavy—weighing up to twenty kilograms—that people needed wheelbarrows to carry everyday funds."
     ]
    ],
    "src": []
@@ -20,39 +20,38 @@
   {
    "h": 10,
    "t": "News",
-   "title": "SpaceX makes historic double catch of Starship rocket",
+   "title": "Ukraine and Russia enter two-day Christmas ceasefire",
    "body": [
-    "SpaceX achieved a major milestone by successfully executing a historic double catch of the Starship rocket during Flight 16. For the first time, both stages of a massive orbital rocket were safely recovered after launch.",
-    "While the company celebrated the engineering feat, critics and aerospace analysts continue to monitor the rapid cadence of private spaceflight tests."
+    "A two-day Christmas ceasefire between Ukraine and Russia has officially gone into force, offering a brief window of relief amid heavy bombardment. Ukrainians are hoping the nationwide truce will bring a momentary pause at the end of another grinding year of war.\n\nBackground: This marks the first nationwide truce since the spring. Both sides have disputed various terms of long-term settlements previously, but the holiday truce is now active."
    ],
    "qs": [
     [
-     "What milestone did SpaceX achieve during Starship Flight 16?",
-     "It completed the first historic double catch, recovering both stages of an orbital rocket."
+     "What prompted the two-day ceasefire between Ukraine and Russia?",
+     "A holiday truce intended to bring temporary relief from heavy bombardment."
     ]
    ],
    "src": [
     [
-     "BBC: SpaceX makes historic double catch of Starship rocket",
-     "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss"
+     "BBC: Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
+     "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss"
     ]
    ]
   },
   {
    "h": 11,
    "t": "Recall",
-   "title": "Recall: Card cash and orbital catches",
+   "title": "Recall: Copper coins and holiday truces",
    "body": [
-    "Let's check your memory on recent card topics and news events."
+    "Let's test your memory on recent economic and geopolitical developments."
    ],
    "qs": [
     [
-     "Why did colonial administrators in New France issue playing cards as official currency in 1685?",
-     "A delayed shipment from France left the colony completely out of gold and silver coins to pay troops."
+     "Why did seventeenth-century Sweden issue Europe's first paper banknotes?",
+     "Because its official copper coins were so impractically heavy—weighing up to twenty kilograms—that people needed wheelbarrows to carry everyday funds."
     ],
     [
-     "What historic milestone did SpaceX achieve with Starship Flight 16?",
-     "It executed the first historic double catch, recovering both stages of an orbital rocket."
+     "What prompted the two-day truce between Ukraine and Russia?",
+     "A Christmas ceasefire meant to provide relief from heavy bombardment."
     ]
    ],
    "src": []
@@ -60,15 +59,15 @@
   {
    "h": 12,
    "t": "Story",
-   "title": "The giant copper coins that broke Swedish pockets",
+   "title": "The playing cards that saved a starving colony",
    "body": [
-    "In seventeenth-century Sweden, official copper coins were so impractically heavy—weighing up to twenty kilograms—that people required wheelbarrows and sleds just to carry their everyday shopping funds.",
-    "To solve this back-breaking problem, Sweden issued Europe's first official paper banknotes, trading heavy metal plates for lightweight slips of paper. What heavy metallic item forced early Sweden to pioneer modern paper money?"
+    "When a delayed supply ship left French colonial administrators in Canada completely out of gold and silver in 1685, they faced a mutiny from unpaid soldiers. Ingenuity struck: they collected ordinary playing cards, cut them into pieces, wrote coin values on the backs, and signed them as official currency.\n\nThis improvised fiat money restored order until royal shipments finally arrived. It proved that trust matters more than physical material when backing a currency.",
+    "Why did colonial administrators in New France issue playing cards as official currency in 1685?"
    ],
    "qs": [
     [
-     "Why did seventeenth-century Sweden issue Europe's first paper banknotes?",
-     "Because its official copper coins were so impractically heavy—weighing up to twenty kilograms—that people needed wheelbarrows to carry everyday funds."
+     "Why did colonial administrators in New France issue playing cards as official currency in 1685?",
+     "A delayed shipment from France left the colony completely out of gold and silver coins to pay troops."
     ]
    ],
    "src": []
@@ -76,39 +75,46 @@
   {
    "h": 13,
    "t": "News",
-   "title": "Trump confirms deal to sell historic property near White House",
+   "title": "US and China extend trade truce by six months",
    "body": [
-    "The Trump administration confirmed a deal to sell a historic property near the White House, specifically the Red Cross headquarters, to his library foundation for $25 million.",
-    "Critics claim the $25 million price tag is a tiny fraction of the property's actual market value. Meanwhile, administration officials maintain that the transaction strictly followed all applicable laws."
+    "The United States and China have agreed to extend their bilateral trade truce by an additional six months. The move comes as the Trump administration considers tighter US chip restrictions, a policy that has faced sharp criticism from Beijing.\n\nBackground: Trade tensions have simmered for years over high-tech semiconductor supply chains. Beijing has previously warned of countermeasures, while independent analysts claim new restrictions will be difficult to enforce."
    ],
    "qs": [
     [
-     "What property is the Trump administration selling to his library foundation for $25 million?",
-     "The Red Cross headquarters near the White House."
+     "How long is the extended US-China trade truce?",
+     "Six months."
     ]
    ],
    "src": [
     [
-     "BBC: Trump confirms deal to sell historic property near White House to his library foundation",
-     "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss"
+     "BBC: US and China agree to extend trade truce by six months",
+     "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
+    ],
+    [
+     "BBC: US and China agree to extend trade truce by six months",
+     "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
+    ],
+    [
+     "BBC: Why new US chip controls will be all but impossible to enforce",
+     "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss"
     ]
    ]
   },
   {
    "h": 14,
    "t": "Recall",
-   "title": "Recall: Heavy coins and White House property",
+   "title": "Recall: Playing cards and chip wars",
    "body": [
-    "Time to test your retention from earlier cards and past lessons."
+    "Time to check your retention on past monetary hacks and trade developments."
    ],
    "qs": [
     [
-     "Why did seventeenth-century Sweden issue Europe's first paper banknotes?",
-     "Because its official copper coins were so impractically heavy—weighing up to twenty kilograms—that people needed wheelbarrows to carry everyday funds."
+     "Why did colonial administrators in New France issue playing cards as official currency in 1685?",
+     "A delayed shipment from France left the colony completely out of gold and silver coins to pay troops."
     ],
     [
-     "What types of wagers did the US Congress vote to ban on prediction platforms?",
-     "Bets on war and human deaths."
+     "How long is the extended US-China trade truce?",
+     "Six months."
     ]
    ],
    "src": []
@@ -116,15 +122,15 @@
   {
    "h": 15,
    "t": "Story",
-   "title": "The island that switches countries twice a year",
+   "title": "The border town split by a single tavern",
    "body": [
-    "Imagine an uninhabited river island that changes its nationality every six months like clockwork. Pheasant Island, located in the Bidasoa River between France and Spain, spends six months under French administration and the next six months under Spanish control.",
-    "This unique arrangement stems from the 1659 Treaty of the Pyrenees, turning a tiny patch of dirt into a permanent symbol of shared European diplomacy. How do France and Spain share sovereignty over Pheasant Island?"
+    "Imagine standing in a tavern where your feet are in Canada, but your drink is being poured in the United States. The historic Haskell Free Library and Opera House was intentionally built directly across the international boundary between Derby Line, Vermont, and Stanstead, Quebec.\n\nTo comply with security laws, black tape marks the floor inside, and books from the children's section are stored across the international line. It is a striking example of a community living seamlessly across a political divide.",
+    "What unusual border feature distinguishes the Haskell Free Library?"
    ],
    "qs": [
     [
-     "How do France and Spain share sovereignty over Pheasant Island?",
-     "They alternate control every six months under a joint condominium agreement dating back to 1659."
+     "What unusual border feature distinguishes the Haskell Free Library in Derby Line and Stanstead?",
+     "The international boundary between the United States and Canada runs straight through the interior of the building."
     ]
    ],
    "src": []
@@ -132,39 +138,42 @@
   {
    "h": 16,
    "t": "News",
-   "title": "Serbia blast death toll rises to 20 as Russia denies involvement",
+   "title": "South Korea confirms record $700m divorce settlement",
    "body": [
-    "The death toll following a massive explosion at a Serbian facility has risen to 20 people. Serbian authorities have stated they are not ruling out sabotage as the cause of the disaster.",
-    "Meanwhile, the Kremlin has strongly denied any involvement, describing accusations linking Moscow to the blast as completely baseless."
+    "South Korea's high-profile legal battle dubbed the 'divorce of the century' has concluded after a court confirmed a massive $700 million settlement. The ruling officially brings an end to the SK Group chairman's nine-year legal battle with his ex-wife.\n\nBackground: Family law disputes involving major chaebols—large family-owned conglomerates—rarely reach such financial magnitudes, setting a historic precedent in South Korean corporate history."
    ],
    "qs": [
     [
-     "What is the updated death toll following the blast in Serbia?",
-     "20 people."
+     "How much was the settlement in South Korea's high-profile 'divorce of the century'?",
+     "$700 million."
     ]
    ],
    "src": [
     [
-     "BBC: Serbia blast death toll rises to 20 as Russia continues to deny involvement",
-     "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss"
+     "BBC: South Korea's 'divorce of the century' closes as court confirms $700m settlement",
+     "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss"
+    ],
+    [
+     "BBC: South Korea's 'divorce of the century' closes as court confirms $700m settlement",
+     "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss"
     ]
    ]
   },
   {
    "h": 17,
    "t": "Recall",
-   "title": "Recall: Alternating islands and Serbian blasts",
+   "title": "Recall: Split libraries and corporate settlements",
    "body": [
-    "Let's review details from recent cards and items from three days ago."
+    "Let's review cross-border curiosities and landmark legal outcomes."
    ],
    "qs": [
     [
-     "How do France and Spain share sovereignty over Pheasant Island?",
-     "They alternate control every six months under a joint condominium agreement dating back to 1659."
+     "What unusual border feature distinguishes the Haskell Free Library in Derby Line and Stanstead?",
+     "The international boundary between the United States and Canada runs straight through the interior of the building."
     ],
     [
-     "Which European agency is helping Serbian prosecutors investigate the deadly factory explosion?",
-     "Eurojust."
+     "How much was the settlement in South Korea's high-profile 'divorce of the century'?",
+     "$700 million."
     ]
    ],
    "src": []
@@ -172,15 +181,15 @@
   {
    "h": 18,
    "t": "Story",
-   "title": "The constitution drafted in a single week",
+   "title": "The atomic clock hidden in an observatory basement",
    "body": [
-    "Following the end of the Second World War, a small team of American occupation officers drafted an entirely new constitution for Japan in just six days in a guarded room in Tokyo.",
-    "This hastily written document included the famous Article 9, which explicitly renounced the sovereign right to wage war and banned the maintenance of traditional military forces. What did Article 9 of Japan's postwar constitution explicitly renounce?"
+    "For centuries, Earth's own rotation dictated the exact length of a second. But our planet wobbles, tides slow it down, and earthquakes shift its mass. Science needed a tyrant more reliable than planetary spin to keep time.\n\nIn 1967, metrologists abandoned the Earth's rotation entirely, redefining the second using the steady microwave oscillations of caesium-133 atoms. Today, atomic clocks tick with such incomprehensible precision that they would neither gain nor lose a single second in millions of years.",
+    "What natural phenomenon was replaced by caesium-133 atoms to define standard time?"
    ],
    "qs": [
     [
-     "What did Article 9 of Japan's postwar constitution explicitly renounce?",
-     "The sovereign right to wage war and the maintenance of armed military forces."
+     "What natural phenomenon replaced Earth's rotation to define the standard length of a second?",
+     "The steady microwave oscillations of caesium-133 atoms."
     ]
    ],
    "src": []
@@ -188,18 +197,18 @@
   {
    "h": 19,
    "t": "Recall",
-   "title": "Recall: Postwar constitutions and ancient tally sticks",
+   "title": "Recall: Atomic timekeeping and playing cards",
    "body": [
-    "Test your memory on Japan's foundational laws and medieval English accounting tools."
+    "Let's test older items, including atomic standards and emergency money."
    ],
    "qs": [
     [
-     "What did Article 9 of Japan's postwar constitution explicitly renounce?",
-     "The sovereign right to wage war and the maintenance of armed military forces."
+     "What natural phenomenon replaced Earth's rotation to define the standard length of a second?",
+     "The steady microwave oscillations of caesium-133 atoms."
     ],
     [
-     "Why were medieval English tally sticks split lengthwise down the center?",
-     "To prevent forgery, because the unique wood grain and notches ensured only the authentic matching halves would fit together."
+     "Why did colonial administrators in New France issue playing cards as official currency in 1685?",
+     "A delayed shipment from France left the colony completely out of gold and silver coins to pay troops."
     ]
    ],
    "src": []
@@ -207,14 +216,14 @@
   {
    "h": 20,
    "t": "Connect",
-   "title": "Connect: Paper money and heavy copper",
+   "title": "Connect: From heavy copper to digital futures",
    "body": [
-    "Both seventeenth-century Sweden and colonial New France faced severe shortages of standard coinage, forcing authorities to innovate with entirely new physical mediums—whether heavy copper plates replaced by paper notes or playing cards transformed into cash."
+    "Both early Swedish citizens lugging 20-kilogram copper plates and modern nations fighting over semiconductor supply chains faced the same fundamental challenge: securing reliable mediums of exchange and essential tools of power.\n\nHow do historical currency shortages mirror modern geopolitical disputes over advanced computer chips?"
    ],
    "qs": [
     [
-     "What common economic crisis drove both seventeenth-century Sweden and colonial New France to invent alternative currencies?",
-     "A severe shortage of standard gold and silver coins."
+     "How do historical currency shortages mirror modern geopolitical disputes over advanced computer chips?",
+     "Both involve struggles to control scarce, vital mediums—whether physical copper or high-tech silicon—that power a civilization's economy."
     ]
    ],
    "src": []
@@ -222,22 +231,22 @@
   {
    "h": 21,
    "t": "Night recap",
-   "title": "Night recap: Today's journey",
+   "title": "Night recap: Tributes, truces, and time",
    "body": [
-    "Let's wrap up with a quick look back at today's highlights and a classic historical fact."
+    "Let's review what you've learned today, spanning international truces, legal settlements, and atomic physics."
    ],
    "qs": [
     [
-     "How did colonial administrators in New France solve their coin shortage in 1685?",
-     "By using playing cards as official makeshift currency."
+     "What prompted the two-day ceasefire between Ukraine and Russia?",
+     "A Christmas ceasefire meant to provide relief from heavy bombardment."
     ],
     [
-     "What milestone did SpaceX achieve during Starship Flight 16?",
-     "It completed the first historic double catch, recovering both stages of an orbital rocket."
+     "How much was the settlement in South Korea's high-profile 'divorce of the century'?",
+     "$700 million."
     ],
     [
-     "What property is the Trump administration selling to his library foundation for $25 million?",
-     "The Red Cross headquarters near the White House."
+     "What natural phenomenon replaced Earth's rotation to define the standard length of a second?",
+     "The steady microwave oscillations of caesium-133 atoms."
     ]
    ],
    "src": []

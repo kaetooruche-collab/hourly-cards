@@ -880,5 +880,54 @@
   "q": "How did Alexander Fleming first notice the antibacterial properties of penicillin mold?",
   "a": "He observed a clear halo where staphylococci bacteria dissolved around an accidental patch of mold on a petri dish.",
   "type": "Story"
+ },
+ {
+  "date": "2026-12-23",
+  "title": "Playing cards as emergency currency",
+  "q": "Why did colonial administrators in New France issue playing cards as official currency in 1685?",
+  "a": "A delayed shipment from France left the colony completely out of gold and silver coins to pay troops.",
+  "type": "Story"
+ },
+ {
+  "date": "2026-12-23",
+  "title": "SpaceX makes historic double catch of Starship rocket",
+  "q": "What milestone did SpaceX achieve during Starship Flight 16?",
+  "a": "It completed the first historic double catch, recovering both stages of an orbital rocket.",
+  "type": "News"
+ },
+ {
+  "date": "2026-12-23",
+  "title": "The giant copper coins that broke Swedish pockets",
+  "q": "Why did seventeenth-century Sweden issue Europe's first paper banknotes?",
+  "a": "Because its official copper coins were so impractically heavy—weighing up to twenty kilograms—that people needed wheelbarrows to carry everyday funds.",
+  "type": "Story"
+ },
+ {
+  "date": "2026-12-23",
+  "title": "Trump confirms deal to sell historic property near White House",
+  "q": "What property is the Trump administration selling to his library foundation for $25 million?",
+  "a": "The Red Cross headquarters near the White House.",
+  "type": "News"
+ },
+ {
+  "date": "2026-12-23",
+  "title": "The island that switches countries twice a year",
+  "q": "How do France and Spain share sovereignty over Pheasant Island?",
+  "a": "They alternate control every six months under a joint condominium agreement dating back to 1659.",
+  "type": "Story"
+ },
+ {
+  "date": "2026-12-23",
+  "title": "Serbia blast death toll rises to 20 as Russia denies involvement",
+  "q": "What is the updated death toll following the blast in Serbia?",
+  "a": "20 people.",
+  "type": "News"
+ },
+ {
+  "date": "2026-12-23",
+  "title": "The constitution drafted in a single week",
+  "q": "What did Article 9 of Japan's postwar constitution explicitly renounce?",
+  "a": "The sovereign right to wage war and the maintenance of armed military forces.",
+  "type": "Story"
  }
 ]
