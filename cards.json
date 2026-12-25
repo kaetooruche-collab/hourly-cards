@@ -1,18 +1,18 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "cards": [
   {
    "h": 9,
    "t": "Story",
-   "title": "The giant copper coins that broke Swedish pockets",
+   "title": "The playing cards that saved a starving colony",
    "body": [
-    "In seventeenth-century Sweden, money was so physically massive that citizens needed wheelbarrows to go shopping. Copper was so plentiful that the government minted plates weighing up to twenty kilograms, stamped with value markings on the corners. Carrying your life savings required actual heavy-duty transport.\n\nTo solve this backbreaking problem, Sweden issued Europe's first paper banknotes, letting people trade heavy metal for convenient paper receipts. This leap birthed modern banking.",
-    "What prompted seventeenth-century Sweden to issue Europe's first paper banknotes?"
+    "In 1685, French colonial administrators in Canada faced a desperate crisis: their ship carrying gold and silver coin shipments from France was delayed, leaving the garrison without funds to pay troops. Desperate times called for creative measures, so the governor ordered ordinary playing cards to be cut into pieces, marked with values, and signed as legal currency.",
+    "This makeshift money prevented outright mutiny and kept trade moving until the royal ships finally arrived. It proved that trust and utility matter more for money than the physical material it is printed on."
    ],
    "qs": [
     [
-     "Why did seventeenth-century Sweden issue Europe's first paper banknotes?",
-     "Because its official copper coins were so impractically heavy—weighing up to twenty kilograms—that people needed wheelbarrows to carry everyday funds."
+     "Why did colonial administrators in New France issue playing cards as official currency in 1685?",
+     "A delayed shipment from France left the colony completely out of gold and silver coins to pay troops."
     ]
    ],
    "src": []
@@ -20,80 +20,18 @@
   {
    "h": 10,
    "t": "News",
-   "title": "Ukraine and Russia enter two-day Christmas ceasefire",
+   "title": "SpaceX makes historic double catch of Starship rocket",
    "body": [
-    "A two-day Christmas ceasefire between Ukraine and Russia has officially gone into force, offering a brief window of relief amid heavy bombardment. Ukrainians are hoping the nationwide truce will bring a momentary pause at the end of another grinding year of war.\n\nBackground: This marks the first nationwide truce since the spring. Both sides have disputed various terms of long-term settlements previously, but the holiday truce is now active."
+    "SpaceX achieved a monumental milestone during Starship Flight 16 by successfully executing the world's first historic double catch. Recovery teams managed to capture both the massive Super Heavy booster and the upper-stage Starship spacecraft using precision mechanical arms upon their return.",
+    "This unprecedented feat dramatically accelerates the timeline for fully reusable orbital rocketry. Proponents claim this will slash the cost of spaceflight, though critics point out the immense technical risks and noise pollution surrounding the test sites."
    ],
    "qs": [
     [
-     "What prompted the two-day ceasefire between Ukraine and Russia?",
-     "A holiday truce intended to bring temporary relief from heavy bombardment."
+     "What milestone did SpaceX achieve during Starship Flight 16?",
+     "It completed the first historic double catch, recovering both stages of an orbital rocket."
     ]
    ],
    "src": [
-    [
-     "BBC: Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
-     "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss"
-    ]
-   ]
-  },
-  {
-   "h": 11,
-   "t": "Recall",
-   "title": "Recall: Copper coins and holiday truces",
-   "body": [
-    "Let's test your memory on recent economic and geopolitical developments."
-   ],
-   "qs": [
-    [
-     "Why did seventeenth-century Sweden issue Europe's first paper banknotes?",
-     "Because its official copper coins were so impractically heavy—weighing up to twenty kilograms—that people needed wheelbarrows to carry everyday funds."
-    ],
-    [
-     "What prompted the two-day truce between Ukraine and Russia?",
-     "A Christmas ceasefire meant to provide relief from heavy bombardment."
-    ]
-   ],
-   "src": []
-  },
-  {
-   "h": 12,
-   "t": "Story",
-   "title": "The playing cards that saved a starving colony",
-   "body": [
-    "When a delayed supply ship left French colonial administrators in Canada completely out of gold and silver in 1685, they faced a mutiny from unpaid soldiers. Ingenuity struck: they collected ordinary playing cards, cut them into pieces, wrote coin values on the backs, and signed them as official currency.\n\nThis improvised fiat money restored order until royal shipments finally arrived. It proved that trust matters more than physical material when backing a currency.",
-    "Why did colonial administrators in New France issue playing cards as official currency in 1685?"
-   ],
-   "qs": [
-    [
-     "Why did colonial administrators in New France issue playing cards as official currency in 1685?",
-     "A delayed shipment from France left the colony completely out of gold and silver coins to pay troops."
-    ]
-   ],
-   "src": []
-  },
-  {
-   "h": 13,
-   "t": "News",
-   "title": "US and China extend trade truce by six months",
-   "body": [
-    "The United States and China have agreed to extend their bilateral trade truce by an additional six months. The move comes as the Trump administration considers tighter US chip restrictions, a policy that has faced sharp criticism from Beijing.\n\nBackground: Trade tensions have simmered for years over high-tech semiconductor supply chains. Beijing has previously warned of countermeasures, while independent analysts claim new restrictions will be difficult to enforce."
-   ],
-   "qs": [
-    [
-     "How long is the extended US-China trade truce?",
-     "Six months."
-    ]
-   ],
-   "src": [
-    [
-     "BBC: US and China agree to extend trade truce by six months",
-     "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
-    ],
-    [
-     "BBC: US and China agree to extend trade truce by six months",
-     "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
-    ],
     [
      "BBC: Why new US chip controls will be all but impossible to enforce",
      "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss"
@@ -101,20 +39,76 @@
    ]
   },
   {
-   "h": 14,
+   "h": 11,
    "t": "Recall",
-   "title": "Recall: Playing cards and chip wars",
+   "title": "Recall: Tally sticks, space records, and flying cards",
    "body": [
-    "Time to check your retention on past monetary hacks and trade developments."
+    "Let's test your memory on recent economic and space milestones from our learning journey."
    ],
    "qs": [
     [
-     "Why did colonial administrators in New France issue playing cards as official currency in 1685?",
-     "A delayed shipment from France left the colony completely out of gold and silver coins to pay troops."
+     "Why were medieval English tally sticks split lengthwise down the center?",
+     "To prevent forgery, because the unique wood grain and notches ensured only the authentic matching halves would fit together."
     ],
     [
-     "How long is the extended US-China trade truce?",
-     "Six months."
+     "What milestone did SpaceX achieve during Starship Flight 16?",
+     "It completed the first historic double catch, recovering both stages of an orbital rocket."
+    ]
+   ],
+   "src": []
+  },
+  {
+   "h": 12,
+   "t": "Story",
+   "title": "The border town split by a single tavern",
+   "body": [
+    "Imagine browsing a book while standing in two countries at once. The Haskell Free Library and Opera House, built intentionally straddling the international boundary between Derby Line, Vermont, and Stanstead, Quebec, features a thick black tape running right across its hardwood floor to mark the US-Canada border.",
+    "Built in 1904 to serve communities on both sides, visitors can read books in Canada while sitting in an American armchair. Today, it remains one of the few places in the world where patrons cross an international frontier just by walking into the children's reading room."
+   ],
+   "qs": [
+    [
+     "What unusual border feature distinguishes the Haskell Free Library in Derby Line and Stanstead?",
+     "The international boundary between the United States and Canada runs straight through the interior of the building."
+    ]
+   ],
+   "src": []
+  },
+  {
+   "h": 13,
+   "t": "News",
+   "title": "Canada cash demand jumps amid cyber warning",
+   "body": [
+    "Demand for physical cash has surged across Canada after Ottawa advised residents to keep some paper banknotes on hand. The warning followed concerns that a potential cyber-attack or digital outage could disrupt online banking systems nationwide.",
+    "While officials stress that financial networks remain secure, the advisory exposed vulnerabilities in modern cashless economies. Critics argue that urging citizens to hoard cash risks sparking unnecessary panic, while supporters claim preparedness is essential."
+   ],
+   "qs": [
+    [
+     "Why did the demand for physical cash jump across Canada?",
+     "Ottawa advised residents to keep cash on hand in case a cyber-attack or digital outage disrupted online banking."
+    ]
+   ],
+   "src": [
+    [
+     "BBC: Demand for cash jumps in Canada after cyber-attack warning",
+     "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss"
+    ]
+   ]
+  },
+  {
+   "h": 14,
+   "t": "Recall",
+   "title": "Recall: Border libraries and digital currency shocks",
+   "body": [
+    "Let's review unusual borders and modern economic warnings."
+   ],
+   "qs": [
+    [
+     "What unusual border feature distinguishes the Haskell Free Library in Derby Line and Stanstead?",
+     "The international boundary between the United States and Canada runs straight through the interior of the building."
+    ],
+    [
+     "Why did the demand for physical cash jump across Canada?",
+     "Ottawa advised residents to keep cash on hand in case a cyber-attack or digital outage disrupted online banking."
     ]
    ],
    "src": []
@@ -122,15 +116,15 @@
   {
    "h": 15,
    "t": "Story",
-   "title": "The border town split by a single tavern",
+   "title": "The atomic clock hidden in an observatory basement",
    "body": [
-    "Imagine standing in a tavern where your feet are in Canada, but your drink is being poured in the United States. The historic Haskell Free Library and Opera House was intentionally built directly across the international boundary between Derby Line, Vermont, and Stanstead, Quebec.\n\nTo comply with security laws, black tape marks the floor inside, and books from the children's section are stored across the international line. It is a striking example of a community living seamlessly across a political divide.",
-    "What unusual border feature distinguishes the Haskell Free Library?"
+    "For centuries, humanity defined a second by the rotation of the Earth. But our planet wobbles and spins ever so slightly slower each year, making the traditional clock unreliable for precision science. In 1967, scientists replaced Earth's rotation with the steady microwave oscillations of caesium-133 atoms.",
+    "This atomic transition occurs at a fixed frequency of exactly 9,192,631,770 cycles per second, providing an unwavering heartbeat. Today, this quantum standard powers global GPS navigation, high-speed internet synchronization, and international financial networks."
    ],
    "qs": [
     [
-     "What unusual border feature distinguishes the Haskell Free Library in Derby Line and Stanstead?",
-     "The international boundary between the United States and Canada runs straight through the interior of the building."
+     "What natural phenomenon replaced Earth's rotation to define the standard length of a second?",
+     "The steady microwave oscillations of caesium-133 atoms."
     ]
    ],
    "src": []
@@ -138,42 +132,39 @@
   {
    "h": 16,
    "t": "News",
-   "title": "South Korea confirms record $700m divorce settlement",
+   "title": "Pope prays for peace as Christmas truce holds",
    "body": [
-    "South Korea's high-profile legal battle dubbed the 'divorce of the century' has concluded after a court confirmed a massive $700 million settlement. The ruling officially brings an end to the SK Group chairman's nine-year legal battle with his ex-wife.\n\nBackground: Family law disputes involving major chaebols—large family-owned conglomerates—rarely reach such financial magnitudes, setting a historic precedent in South Korean corporate history."
+    "Pope Francis used his Christmas message to pray for the \"peace of Christmas\" as a 48-hour ceasefire between Russian and Ukrainian forces appeared to be largely holding across the front lines.",
+    "While front-line troops in areas like Sumy remained on constant combat alert, the temporary truce offered a brief respite from heavy shelling. Observers note that while the holiday pause brought temporary quiet, long-term peace talks remain stalled."
    ],
    "qs": [
     [
-     "How much was the settlement in South Korea's high-profile 'divorce of the century'?",
-     "$700 million."
+     "What did Pope Francis pray for during his Christmas message?",
+     "The \"peace of Christmas\" amidst the holding ceasefire between Russia and Ukraine."
     ]
    ],
    "src": [
     [
-     "BBC: South Korea's 'divorce of the century' closes as court confirms $700m settlement",
-     "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss"
-    ],
-    [
-     "BBC: South Korea's 'divorce of the century' closes as court confirms $700m settlement",
-     "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss"
+     "BBC: Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+     "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss"
     ]
    ]
   },
   {
    "h": 17,
    "t": "Recall",
-   "title": "Recall: Split libraries and corporate settlements",
+   "title": "Recall: Atomic seconds and holiday truces",
    "body": [
-    "Let's review cross-border curiosities and landmark legal outcomes."
+    "Test your memory on atomic timekeeping and current diplomatic lulls."
    ],
    "qs": [
     [
-     "What unusual border feature distinguishes the Haskell Free Library in Derby Line and Stanstead?",
-     "The international boundary between the United States and Canada runs straight through the interior of the building."
+     "What natural phenomenon replaced Earth's rotation to define the standard length of a second?",
+     "The steady microwave oscillations of caesium-133 atoms."
     ],
     [
-     "How much was the settlement in South Korea's high-profile 'divorce of the century'?",
-     "$700 million."
+     "What did Pope Francis pray for during his Christmas message?",
+     "The \"peace of Christmas\" amidst the holding ceasefire between Russia and Ukraine."
     ]
    ],
    "src": []
@@ -181,15 +172,15 @@
   {
    "h": 18,
    "t": "Story",
-   "title": "The atomic clock hidden in an observatory basement",
+   "title": "The ancient mold that conquered hospital infections",
    "body": [
-    "For centuries, Earth's own rotation dictated the exact length of a second. But our planet wobbles, tides slow it down, and earthquakes shift its mass. Science needed a tyrant more reliable than planetary spin to keep time.\n\nIn 1967, metrologists abandoned the Earth's rotation entirely, redefining the second using the steady microwave oscillations of caesium-133 atoms. Today, atomic clocks tick with such incomprehensible precision that they would neither gain nor lose a single second in millions of years.",
-    "What natural phenomenon was replaced by caesium-133 atoms to define standard time?"
+    "In 1928, bacteriologist Alexander Fleming returned from a messy holiday to his London laboratory and noticed something peculiar on a discarded petri dish. A stray patch of penicillium mold had drifted through the window, and surrounding it was a clear halo where colonies of deadly staphylococci bacteria had completely dissolved.",
+    "Fleming had discovered penicillin, the world's first true antibiotic, though it took over a decade for other scientists to turn his observation into a mass-produced medicine. This accidental discovery has since saved an estimated two hundred million lives from once-fatal infections."
    ],
    "qs": [
     [
-     "What natural phenomenon replaced Earth's rotation to define the standard length of a second?",
-     "The steady microwave oscillations of caesium-133 atoms."
+     "How did Alexander Fleming first notice the antibacterial properties of penicillin mold?",
+     "He observed a clear halo where staphylococci bacteria dissolved around an accidental patch of mold on a petri dish."
     ]
    ],
    "src": []
@@ -197,18 +188,18 @@
   {
    "h": 19,
    "t": "Recall",
-   "title": "Recall: Atomic timekeeping and playing cards",
+   "title": "Recall: Penicillin, Swedish copper, and French cards",
    "body": [
-    "Let's test older items, including atomic standards and emergency money."
+    "Let's check your grasp of medical milestones and historical currencies from earlier lessons."
    ],
    "qs": [
     [
-     "What natural phenomenon replaced Earth's rotation to define the standard length of a second?",
-     "The steady microwave oscillations of caesium-133 atoms."
+     "How did Alexander Fleming first notice the antibacterial properties of penicillin mold?",
+     "He observed a clear halo where staphylococci bacteria dissolved around an accidental patch of mold on a petri dish."
     ],
     [
-     "Why did colonial administrators in New France issue playing cards as official currency in 1685?",
-     "A delayed shipment from France left the colony completely out of gold and silver coins to pay troops."
+     "Why did seventeenth-century Sweden issue Europe's first paper banknotes?",
+     "Because its official copper coins were so impractically heavy—weighing up to twenty kilograms—that people needed wheelbarrows to carry everyday funds."
     ]
    ],
    "src": []
@@ -216,14 +207,14 @@
   {
    "h": 20,
    "t": "Connect",
-   "title": "Connect: From heavy copper to digital futures",
+   "title": "From playing cards to atomic seconds",
    "body": [
-    "Both early Swedish citizens lugging 20-kilogram copper plates and modern nations fighting over semiconductor supply chains faced the same fundamental challenge: securing reliable mediums of exchange and essential tools of power.\n\nHow do historical currency shortages mirror modern geopolitical disputes over advanced computer chips?"
+    "Both the emergency playing-card currency of New France and the atomic oscillations of caesium-133 share a common human drive: the need for reliable, trusted standards to measure value and time. Whether replacing lost silver coins with marked paper or defining a second by quantum physics, civilization relies on shared agreements to function smoothly."
    ],
    "qs": [
     [
-     "How do historical currency shortages mirror modern geopolitical disputes over advanced computer chips?",
-     "Both involve struggles to control scarce, vital mediums—whether physical copper or high-tech silicon—that power a civilization's economy."
+     "What do emergency playing-card currency and caesium-133 atomic clocks have in common?",
+     "Both represent human efforts to establish reliable, trusted standards—whether for economic exchange or scientific timekeeping."
     ]
    ],
    "src": []
@@ -231,18 +222,21 @@
   {
    "h": 21,
    "t": "Night recap",
-   "title": "Night recap: Tributes, truces, and time",
+   "title": "Night recap: Cards, borders, and atomic time",
    "body": [
-    "Let's review what you've learned today, spanning international truces, legal settlements, and atomic physics."
+    "Let's review our final selection of key facts from today's learning cards before you rest.",
+    "Recall question 1: Why did colonial administrators in New France issue playing cards as official currency in 1685? Answer: A delayed shipment from France left the colony completely out of gold and silver coins to pay troops.",
+    "Recall question 2: What unusual border feature distinguishes the Haskell Free Library in Derby Line and Stanstead? Answer: The international boundary between the United States and Canada runs straight through the interior of the building.",
+    "Recall question 3: What natural phenomenon replaced Earth's rotation to define the standard length of a second? Answer: The steady microwave oscillations of caesium-133 atoms."
    ],
    "qs": [
     [
-     "What prompted the two-day ceasefire between Ukraine and Russia?",
-     "A Christmas ceasefire meant to provide relief from heavy bombardment."
+     "Why did colonial administrators in New France issue playing cards as official currency in 1685?",
+     "A delayed shipment from France left the colony completely out of gold and silver coins to pay troops."
     ],
     [
-     "How much was the settlement in South Korea's high-profile 'divorce of the century'?",
-     "$700 million."
+     "What unusual border feature distinguishes the Haskell Free Library in Derby Line and Stanstead?",
+     "The international boundary between the United States and Canada runs straight through the interior of the building."
     ],
     [
      "What natural phenomenon replaced Earth's rotation to define the standard length of a second?",

@@ -929,5 +929,54 @@
   "q": "What did Article 9 of Japan's postwar constitution explicitly renounce?",
   "a": "The sovereign right to wage war and the maintenance of armed military forces.",
   "type": "Story"
+ },
+ {
+  "date": "2026-12-24",
+  "title": "The giant copper coins that broke Swedish pockets",
+  "q": "Why did seventeenth-century Sweden issue Europe's first paper banknotes?",
+  "a": "Because its official copper coins were so impractically heavy—weighing up to twenty kilograms—that people needed wheelbarrows to carry everyday funds.",
+  "type": "Story"
+ },
+ {
+  "date": "2026-12-24",
+  "title": "Ukraine and Russia enter two-day Christmas ceasefire",
+  "q": "What prompted the two-day ceasefire between Ukraine and Russia?",
+  "a": "A holiday truce intended to bring temporary relief from heavy bombardment.",
+  "type": "News"
+ },
+ {
+  "date": "2026-12-24",
+  "title": "The playing cards that saved a starving colony",
+  "q": "Why did colonial administrators in New France issue playing cards as official currency in 1685?",
+  "a": "A delayed shipment from France left the colony completely out of gold and silver coins to pay troops.",
+  "type": "Story"
+ },
+ {
+  "date": "2026-12-24",
+  "title": "US and China extend trade truce by six months",
+  "q": "How long is the extended US-China trade truce?",
+  "a": "Six months.",
+  "type": "News"
+ },
+ {
+  "date": "2026-12-24",
+  "title": "The border town split by a single tavern",
+  "q": "What unusual border feature distinguishes the Haskell Free Library in Derby Line and Stanstead?",
+  "a": "The international boundary between the United States and Canada runs straight through the interior of the building.",
+  "type": "Story"
+ },
+ {
+  "date": "2026-12-24",
+  "title": "South Korea confirms record $700m divorce settlement",
+  "q": "How much was the settlement in South Korea's high-profile 'divorce of the century'?",
+  "a": "$700 million.",
+  "type": "News"
+ },
+ {
+  "date": "2026-12-24",
+  "title": "The atomic clock hidden in an observatory basement",
+  "q": "What natural phenomenon replaced Earth's rotation to define the standard length of a second?",
+  "a": "The steady microwave oscillations of caesium-133 atoms.",
+  "type": "Story"
  }
 ]
