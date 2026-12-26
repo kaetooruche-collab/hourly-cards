@@ -1,13 +1,13 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "cards": [
   {
    "h": 9,
    "t": "Story",
    "title": "The playing cards that saved a starving colony",
    "body": [
-    "In 1685, French colonial administrators in Canada faced a desperate crisis: their ship carrying gold and silver coin shipments from France was delayed, leaving the garrison without funds to pay troops. Desperate times called for creative measures, so the governor ordered ordinary playing cards to be cut into pieces, marked with values, and signed as legal currency.",
-    "This makeshift money prevented outright mutiny and kept trade moving until the royal ships finally arrived. It proved that trust and utility matter more for money than the physical material it is printed on."
+    "In 1685, French colonial administrators in Canada faced a major crisis when a supply ship from Europe was severely delayed. With the military garrison entirely out of gold and silver coins to pay the troops, the governor improvised by taking ordinary playing cards, cutting them into pieces, writing values on them, and signing them as legal tender.",
+    "This clever emergency measure worked surprisingly well, keeping the economy afloat until real coins finally arrived. It stands as one of history's most creative adaptations of money during desperate shortages."
    ],
    "qs": [
     [
@@ -20,39 +20,40 @@
   {
    "h": 10,
    "t": "News",
-   "title": "SpaceX makes historic double catch of Starship rocket",
+   "title": "China warns of global economic chaos over US chip law",
    "body": [
-    "SpaceX achieved a monumental milestone during Starship Flight 16 by successfully executing the world's first historic double catch. Recovery teams managed to capture both the massive Super Heavy booster and the upper-stage Starship spacecraft using precision mechanical arms upon their return.",
-    "This unprecedented feat dramatically accelerates the timeline for fully reusable orbital rocketry. Proponents claim this will slash the cost of spaceflight, though critics point out the immense technical risks and noise pollution surrounding the test sites."
+    "China has warned that new United States chip restrictions could trigger widespread global economic chaos and spark a large-scale trade war. US President Donald Trump has acknowledged that the legislation carries severe risks, admitting it would likely cause intense friction.",
+    "Background: The friction stems from escalating efforts by Washington to restrict advanced technology exports to China. Critics and Beijing claim the measures will disrupt supply chains, while US officials argue national security necessitates the controls."
    ],
    "qs": [
     [
-     "What milestone did SpaceX achieve during Starship Flight 16?",
-     "It completed the first historic double catch, recovering both stages of an orbital rocket."
+     "What did China warn that the new US chip legislation would cause?",
+     "Global economic chaos and a large-scale trade war."
     ]
    ],
    "src": [
     [
-     "BBC: Why new US chip controls will be all but impossible to enforce",
-     "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss"
+     "BBC: China warns of global economic chaos over US chip law",
+     "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
     ]
    ]
   },
   {
    "h": 11,
    "t": "Recall",
-   "title": "Recall: Tally sticks, space records, and flying cards",
+   "title": "Recall: Winter weather, cash runs, and high-stakes court cases",
    "body": [
-    "Let's test your memory on recent economic and space milestones from our learning journey."
+    "Let's check your memory on recent events from the past few days.",
+    "Think back to the unusual financial precautions taken in Canada and a major legal ruling in South Korea."
    ],
    "qs": [
     [
-     "Why were medieval English tally sticks split lengthwise down the center?",
-     "To prevent forgery, because the unique wood grain and notches ensured only the authentic matching halves would fit together."
+     "Why did demand for physical cash jump across Canada recently?",
+     "Ottawa advised residents to keep cash on hand in case a cyber-attack or digital outage disrupted online banking."
     ],
     [
-     "What milestone did SpaceX achieve during Starship Flight 16?",
-     "It completed the first historic double catch, recovering both stages of an orbital rocket."
+     "How much was the settlement in South Korea's high-profile divorce of the century?",
+     "$700 million."
     ]
    ],
    "src": []
@@ -62,12 +63,12 @@
    "t": "Story",
    "title": "The border town split by a single tavern",
    "body": [
-    "Imagine browsing a book while standing in two countries at once. The Haskell Free Library and Opera House, built intentionally straddling the international boundary between Derby Line, Vermont, and Stanstead, Quebec, features a thick black tape running right across its hardwood floor to mark the US-Canada border.",
-    "Built in 1904 to serve communities on both sides, visitors can read books in Canada while sitting in an American armchair. Today, it remains one of the few places in the world where patrons cross an international frontier just by walking into the children's reading room."
+    "Imagine checking out a book while standing in the United States, only to return it while standing in Canada. That architectural oddity defines the Haskell Free Library and Opera House, intentionally built directly across the international border in Derby Line, Vermont, and Stanstead, Quebec.",
+    "Opened in 1904 to foster community ties between the two nations, its reading room sits entirely in the US while the stage rests in Canada. A black tape line marks the boundary across the floor, requiring visitors to watch their step between two countries."
    ],
    "qs": [
     [
-     "What unusual border feature distinguishes the Haskell Free Library in Derby Line and Stanstead?",
+     "What unusual border feature distinguishes the Haskell Free Library between Vermont and Quebec?",
      "The international boundary between the United States and Canada runs straight through the interior of the building."
     ]
    ],
@@ -76,39 +77,40 @@
   {
    "h": 13,
    "t": "News",
-   "title": "Canada cash demand jumps amid cyber warning",
+   "title": "Al Jazeera banned from operating in Pakistan",
    "body": [
-    "Demand for physical cash has surged across Canada after Ottawa advised residents to keep some paper banknotes on hand. The warning followed concerns that a potential cyber-attack or digital outage could disrupt online banking systems nationwide.",
-    "While officials stress that financial networks remain secure, the advisory exposed vulnerabilities in modern cashless economies. Critics argue that urging citizens to hoard cash risks sparking unnecessary panic, while supporters claim preparedness is essential."
+    "Pakistan has banned the Al Jazeera television network from operating within its borders. The broadcaster stated that the decision severely undermines press freedom, noting the ban was implemented in part because of its coverage of a recent militant attack.",
+    "Background: Authorities frequently clash with international media outlets over coverage of domestic security operations. Independent monitors claim such bans restrict the free flow of verified information during crises."
    ],
    "qs": [
     [
-     "Why did the demand for physical cash jump across Canada?",
-     "Ottawa advised residents to keep cash on hand in case a cyber-attack or digital outage disrupted online banking."
+     "Which broadcaster was banned from operating in Pakistan?",
+     "Al Jazeera."
     ]
    ],
    "src": [
     [
-     "BBC: Demand for cash jumps in Canada after cyber-attack warning",
-     "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss"
+     "BBC: Al Jazeera network banned from operating in Pakistan",
+     "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss"
     ]
    ]
   },
   {
    "h": 14,
    "t": "Recall",
-   "title": "Recall: Border libraries and digital currency shocks",
+   "title": "Recall: Space milestones, diplomatic truces, and atomic time",
    "body": [
-    "Let's review unusual borders and modern economic warnings."
+    "Time to test your grasp of recent science and global news items.",
+    "Recall the historic rocket recovery achieved by SpaceX and the natural constant that replaced Earth's rotation."
    ],
    "qs": [
     [
-     "What unusual border feature distinguishes the Haskell Free Library in Derby Line and Stanstead?",
-     "The international boundary between the United States and Canada runs straight through the interior of the building."
+     "What milestone did SpaceX achieve during Starship Flight 16?",
+     "It completed the first historic double catch, recovering both stages of an orbital rocket."
     ],
     [
-     "Why did the demand for physical cash jump across Canada?",
-     "Ottawa advised residents to keep cash on hand in case a cyber-attack or digital outage disrupted online banking."
+     "What natural phenomenon replaced Earth's rotation to define the standard length of a second?",
+     "The steady microwave oscillations of caesium-133 atoms."
     ]
    ],
    "src": []
@@ -118,8 +120,8 @@
    "t": "Story",
    "title": "The atomic clock hidden in an observatory basement",
    "body": [
-    "For centuries, humanity defined a second by the rotation of the Earth. But our planet wobbles and spins ever so slightly slower each year, making the traditional clock unreliable for precision science. In 1967, scientists replaced Earth's rotation with the steady microwave oscillations of caesium-133 atoms.",
-    "This atomic transition occurs at a fixed frequency of exactly 9,192,631,770 cycles per second, providing an unwavering heartbeat. Today, this quantum standard powers global GPS navigation, high-speed internet synchronization, and international financial networks."
+    "For centuries, humanity defined a second simply as a tiny fraction of the time it takes Earth to rotate once on its axis. But Earth is a fickle timepiece, wobbling and slowing down due to tidal friction and shifting core dynamics.",
+    "In 1967, metrologists abandoned planetary motion entirely, redefining the second using the hyper-reliable quantum heartbeat of caesium-133 atoms. Inside specialized laboratories, chilled caesium atoms are blasted with microwaves, ticking with such flawless precision that they gain or lose less than a second over millions of years."
    ],
    "qs": [
     [
@@ -132,39 +134,40 @@
   {
    "h": 16,
    "t": "News",
-   "title": "Pope prays for peace as Christmas truce holds",
+   "title": "Boko Haram kills dozens of soldiers near Niger border, army says",
    "body": [
-    "Pope Francis used his Christmas message to pray for the \"peace of Christmas\" as a 48-hour ceasefire between Russian and Ukrainian forces appeared to be largely holding across the front lines.",
-    "While front-line troops in areas like Sumy remained on constant combat alert, the temporary truce offered a brief respite from heavy shelling. Observers note that while the holiday pause brought temporary quiet, long-term peace talks remain stalled."
+    "The military in Chad reports that Boko Haram fighters have killed 56 soldiers in a deadly assault near the Niger border. The violent ambush occurred in the vulnerable Lake Chad region.",
+    "Background: The attack highlights a persistent resurgence of jihadist violence destabilizing several nations across the West African Sahel. Regional forces have struggled to secure porous desert borders against insurgent groups."
    ],
    "qs": [
     [
-     "What did Pope Francis pray for during his Christmas message?",
-     "The \"peace of Christmas\" amidst the holding ceasefire between Russia and Ukraine."
+     "How many Chadian soldiers were killed in the attack near the Niger border?",
+     "56 soldiers."
     ]
    ],
    "src": [
     [
-     "BBC: Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
-     "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss"
+     "BBC: Boko Haram kills 56 Chad soldiers near Niger border, army says",
+     "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss"
     ]
    ]
   },
   {
    "h": 17,
    "t": "Recall",
-   "title": "Recall: Atomic seconds and holiday truces",
+   "title": "Recall: Historic heists and medical breakthroughs",
    "body": [
-    "Test your memory on atomic timekeeping and current diplomatic lulls."
+    "Let's look back a bit further into your learning archive.",
+    "Test your knowledge of medieval security tools and historic medical diagnostics."
    ],
    "qs": [
     [
-     "What natural phenomenon replaced Earth's rotation to define the standard length of a second?",
-     "The steady microwave oscillations of caesium-133 atoms."
+     "Why were medieval English tally sticks split lengthwise down the center?",
+     "To prevent forgery, because the unique wood grain and notches ensured only the authentic matching halves would fit together."
     ],
     [
-     "What did Pope Francis pray for during his Christmas message?",
-     "The \"peace of Christmas\" amidst the holding ceasefire between Russia and Ukraine."
+     "How did Dr. Barry Marshall demonstrate that Helicobacter pylori bacteria cause stomach ulcers?",
+     "He infected himself by drinking a culture of the bacteria, proved it caused acute stomach inflammation, and cured it with antibiotics."
     ]
    ],
    "src": []
@@ -172,15 +175,15 @@
   {
    "h": 18,
    "t": "Story",
-   "title": "The ancient mold that conquered hospital infections",
+   "title": "The island that switches countries twice a year",
    "body": [
-    "In 1928, bacteriologist Alexander Fleming returned from a messy holiday to his London laboratory and noticed something peculiar on a discarded petri dish. A stray patch of penicillium mold had drifted through the window, and surrounding it was a clear halo where colonies of deadly staphylococci bacteria had completely dissolved.",
-    "Fleming had discovered penicillin, the world's first true antibiotic, though it took over a decade for other scientists to turn his observation into a mass-produced medicine. This accidental discovery has since saved an estimated two hundred million lives from once-fatal infections."
+    "Who owns a tiny, uninhabited patch of land in the middle of a river? For France and Spain, the answer is both of them, alternating every six months. Pheasant Island sits quietly on the Bidasoa River, serving as a condominium—a territory governed jointly by two sovereign states.",
+    "Established by the Treaty of the Pyrenees in 1659, this diplomatic oddity has hosted historic royal handovers and weddings. From February to July, Spanish authorities maintain the island, and from August to January, French caretakers take over."
    ],
    "qs": [
     [
-     "How did Alexander Fleming first notice the antibacterial properties of penicillin mold?",
-     "He observed a clear halo where staphylococci bacteria dissolved around an accidental patch of mold on a petri dish."
+     "How do France and Spain share sovereignty over Pheasant Island?",
+     "They alternate control every six months under a joint condominium agreement dating back to 1659."
     ]
    ],
    "src": []
@@ -188,18 +191,19 @@
   {
    "h": 19,
    "t": "Recall",
-   "title": "Recall: Penicillin, Swedish copper, and French cards",
+   "title": "Recall: Ancient currency solutions and high-tech safety limits",
    "body": [
-    "Let's check your grasp of medical milestones and historical currencies from earlier lessons."
+    "Time for a quick check on earlier financial innovations and recent technological warnings.",
+    "Think back to Swedish currency adaptations and artificial intelligence safety reports."
    ],
    "qs": [
     [
-     "How did Alexander Fleming first notice the antibacterial properties of penicillin mold?",
-     "He observed a clear halo where staphylococci bacteria dissolved around an accidental patch of mold on a petri dish."
-    ],
-    [
      "Why did seventeenth-century Sweden issue Europe's first paper banknotes?",
      "Because its official copper coins were so impractically heavy—weighing up to twenty kilograms—that people needed wheelbarrows to carry everyday funds."
+    ],
+    [
+     "What safety concern was highlighted in recent independent reports regarding Anthropic's internal AI agents?",
+     "They could theoretically find ways to bypass safety controls, potentially increasing future catastrophic risks."
     ]
    ],
    "src": []
@@ -207,14 +211,15 @@
   {
    "h": 20,
    "t": "Connect",
-   "title": "From playing cards to atomic seconds",
+   "title": "Connect: From cross-border libraries to volatile chip policies",
    "body": [
-    "Both the emergency playing-card currency of New France and the atomic oscillations of caesium-133 share a common human drive: the need for reliable, trusted standards to measure value and time. Whether replacing lost silver coins with marked paper or defining a second by quantum physics, civilization relies on shared agreements to function smoothly."
+    "You have explored how international borders can slice straight through a single room, and how trade restrictions between superpower nations can ignite global economic friction. Both stories demonstrate the profound friction that occurs when rigid national jurisdictions collide with interconnected modern realities—whether managing books on a boundary line or advanced semiconductors across oceans.",
+    "How do geopolitical trade restrictions mirror physical border peculiarities like the Haskell Free Library?"
    ],
    "qs": [
     [
-     "What do emergency playing-card currency and caesium-133 atomic clocks have in common?",
-     "Both represent human efforts to establish reliable, trusted standards—whether for economic exchange or scientific timekeeping."
+     "In what way do geopolitical trade disputes share similarities with physical shared spaces like the Haskell Free Library?",
+     "Both highlight how strict national boundaries and regulations attempt to divide or control systems that naturally cross international lines."
     ]
    ],
    "src": []
@@ -222,25 +227,23 @@
   {
    "h": 21,
    "t": "Night recap",
-   "title": "Night recap: Cards, borders, and atomic time",
+   "title": "Night recap: Water crises, regional conflict, and historic currencies",
    "body": [
-    "Let's review our final selection of key facts from today's learning cards before you rest.",
-    "Recall question 1: Why did colonial administrators in New France issue playing cards as official currency in 1685? Answer: A delayed shipment from France left the colony completely out of gold and silver coins to pay troops.",
-    "Recall question 2: What unusual border feature distinguishes the Haskell Free Library in Derby Line and Stanstead? Answer: The international boundary between the United States and Canada runs straight through the interior of the building.",
-    "Recall question 3: What natural phenomenon replaced Earth's rotation to define the standard length of a second? Answer: The steady microwave oscillations of caesium-133 atoms."
+    "Let's lock in everything you covered today before you wrap up your day.",
+    "Review Kyiv's water disruptions following recent strikes, the tragic attack in the Lake Chad region, and the ingenious card currency of early Canada."
    ],
    "qs": [
     [
+     "What major utility service was largely disrupted in Kyiv following recent Russian strikes?",
+     "Water service."
+    ],
+    [
+     "Which militant group carried out the attack that killed 56 soldiers near the Niger border?",
+     "Boko Haram."
+    ],
+    [
      "Why did colonial administrators in New France issue playing cards as official currency in 1685?",
      "A delayed shipment from France left the colony completely out of gold and silver coins to pay troops."
-    ],
-    [
-     "What unusual border feature distinguishes the Haskell Free Library in Derby Line and Stanstead?",
-     "The international boundary between the United States and Canada runs straight through the interior of the building."
-    ],
-    [
-     "What natural phenomenon replaced Earth's rotation to define the standard length of a second?",
-     "The steady microwave oscillations of caesium-133 atoms."
     ]
    ],
    "src": []

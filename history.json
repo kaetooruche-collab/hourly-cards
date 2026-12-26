@@ -978,5 +978,54 @@
   "q": "What natural phenomenon replaced Earth's rotation to define the standard length of a second?",
   "a": "The steady microwave oscillations of caesium-133 atoms.",
   "type": "Story"
+ },
+ {
+  "date": "2026-12-25",
+  "title": "The playing cards that saved a starving colony",
+  "q": "Why did colonial administrators in New France issue playing cards as official currency in 1685?",
+  "a": "A delayed shipment from France left the colony completely out of gold and silver coins to pay troops.",
+  "type": "Story"
+ },
+ {
+  "date": "2026-12-25",
+  "title": "SpaceX makes historic double catch of Starship rocket",
+  "q": "What milestone did SpaceX achieve during Starship Flight 16?",
+  "a": "It completed the first historic double catch, recovering both stages of an orbital rocket.",
+  "type": "News"
+ },
+ {
+  "date": "2026-12-25",
+  "title": "The border town split by a single tavern",
+  "q": "What unusual border feature distinguishes the Haskell Free Library in Derby Line and Stanstead?",
+  "a": "The international boundary between the United States and Canada runs straight through the interior of the building.",
+  "type": "Story"
+ },
+ {
+  "date": "2026-12-25",
+  "title": "Canada cash demand jumps amid cyber warning",
+  "q": "Why did the demand for physical cash jump across Canada?",
+  "a": "Ottawa advised residents to keep cash on hand in case a cyber-attack or digital outage disrupted online banking.",
+  "type": "News"
+ },
+ {
+  "date": "2026-12-25",
+  "title": "The atomic clock hidden in an observatory basement",
+  "q": "What natural phenomenon replaced Earth's rotation to define the standard length of a second?",
+  "a": "The steady microwave oscillations of caesium-133 atoms.",
+  "type": "Story"
+ },
+ {
+  "date": "2026-12-25",
+  "title": "Pope prays for peace as Christmas truce holds",
+  "q": "What did Pope Francis pray for during his Christmas message?",
+  "a": "The \"peace of Christmas\" amidst the holding ceasefire between Russia and Ukraine.",
+  "type": "News"
+ },
+ {
+  "date": "2026-12-25",
+  "title": "The ancient mold that conquered hospital infections",
+  "q": "How did Alexander Fleming first notice the antibacterial properties of penicillin mold?",
+  "a": "He observed a clear halo where staphylococci bacteria dissolved around an accidental patch of mold on a petri dish.",
+  "type": "Story"
  }
 ]
