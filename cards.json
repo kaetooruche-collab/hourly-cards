@@ -1,184 +1,13 @@
 {
- "date": "2026-12-26",
+ "date": "2026-12-27",
  "cards": [
   {
    "h": 9,
    "t": "Story",
-   "title": "The playing cards that saved a starving colony",
-   "body": [
-    "In 1685, French colonial administrators in Canada faced a major crisis when a supply ship from Europe was severely delayed. With the military garrison entirely out of gold and silver coins to pay the troops, the governor improvised by taking ordinary playing cards, cutting them into pieces, writing values on them, and signing them as legal tender.",
-    "This clever emergency measure worked surprisingly well, keeping the economy afloat until real coins finally arrived. It stands as one of history's most creative adaptations of money during desperate shortages."
-   ],
-   "qs": [
-    [
-     "Why did colonial administrators in New France issue playing cards as official currency in 1685?",
-     "A delayed shipment from France left the colony completely out of gold and silver coins to pay troops."
-    ]
-   ],
-   "src": []
-  },
-  {
-   "h": 10,
-   "t": "News",
-   "title": "China warns of global economic chaos over US chip law",
-   "body": [
-    "China has warned that new United States chip restrictions could trigger widespread global economic chaos and spark a large-scale trade war. US President Donald Trump has acknowledged that the legislation carries severe risks, admitting it would likely cause intense friction.",
-    "Background: The friction stems from escalating efforts by Washington to restrict advanced technology exports to China. Critics and Beijing claim the measures will disrupt supply chains, while US officials argue national security necessitates the controls."
-   ],
-   "qs": [
-    [
-     "What did China warn that the new US chip legislation would cause?",
-     "Global economic chaos and a large-scale trade war."
-    ]
-   ],
-   "src": [
-    [
-     "BBC: China warns of global economic chaos over US chip law",
-     "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
-    ]
-   ]
-  },
-  {
-   "h": 11,
-   "t": "Recall",
-   "title": "Recall: Winter weather, cash runs, and high-stakes court cases",
-   "body": [
-    "Let's check your memory on recent events from the past few days.",
-    "Think back to the unusual financial precautions taken in Canada and a major legal ruling in South Korea."
-   ],
-   "qs": [
-    [
-     "Why did demand for physical cash jump across Canada recently?",
-     "Ottawa advised residents to keep cash on hand in case a cyber-attack or digital outage disrupted online banking."
-    ],
-    [
-     "How much was the settlement in South Korea's high-profile divorce of the century?",
-     "$700 million."
-    ]
-   ],
-   "src": []
-  },
-  {
-   "h": 12,
-   "t": "Story",
-   "title": "The border town split by a single tavern",
-   "body": [
-    "Imagine checking out a book while standing in the United States, only to return it while standing in Canada. That architectural oddity defines the Haskell Free Library and Opera House, intentionally built directly across the international border in Derby Line, Vermont, and Stanstead, Quebec.",
-    "Opened in 1904 to foster community ties between the two nations, its reading room sits entirely in the US while the stage rests in Canada. A black tape line marks the boundary across the floor, requiring visitors to watch their step between two countries."
-   ],
-   "qs": [
-    [
-     "What unusual border feature distinguishes the Haskell Free Library between Vermont and Quebec?",
-     "The international boundary between the United States and Canada runs straight through the interior of the building."
-    ]
-   ],
-   "src": []
-  },
-  {
-   "h": 13,
-   "t": "News",
-   "title": "Al Jazeera banned from operating in Pakistan",
-   "body": [
-    "Pakistan has banned the Al Jazeera television network from operating within its borders. The broadcaster stated that the decision severely undermines press freedom, noting the ban was implemented in part because of its coverage of a recent militant attack.",
-    "Background: Authorities frequently clash with international media outlets over coverage of domestic security operations. Independent monitors claim such bans restrict the free flow of verified information during crises."
-   ],
-   "qs": [
-    [
-     "Which broadcaster was banned from operating in Pakistan?",
-     "Al Jazeera."
-    ]
-   ],
-   "src": [
-    [
-     "BBC: Al Jazeera network banned from operating in Pakistan",
-     "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss"
-    ]
-   ]
-  },
-  {
-   "h": 14,
-   "t": "Recall",
-   "title": "Recall: Space milestones, diplomatic truces, and atomic time",
-   "body": [
-    "Time to test your grasp of recent science and global news items.",
-    "Recall the historic rocket recovery achieved by SpaceX and the natural constant that replaced Earth's rotation."
-   ],
-   "qs": [
-    [
-     "What milestone did SpaceX achieve during Starship Flight 16?",
-     "It completed the first historic double catch, recovering both stages of an orbital rocket."
-    ],
-    [
-     "What natural phenomenon replaced Earth's rotation to define the standard length of a second?",
-     "The steady microwave oscillations of caesium-133 atoms."
-    ]
-   ],
-   "src": []
-  },
-  {
-   "h": 15,
-   "t": "Story",
-   "title": "The atomic clock hidden in an observatory basement",
-   "body": [
-    "For centuries, humanity defined a second simply as a tiny fraction of the time it takes Earth to rotate once on its axis. But Earth is a fickle timepiece, wobbling and slowing down due to tidal friction and shifting core dynamics.",
-    "In 1967, metrologists abandoned planetary motion entirely, redefining the second using the hyper-reliable quantum heartbeat of caesium-133 atoms. Inside specialized laboratories, chilled caesium atoms are blasted with microwaves, ticking with such flawless precision that they gain or lose less than a second over millions of years."
-   ],
-   "qs": [
-    [
-     "What natural phenomenon replaced Earth's rotation to define the standard length of a second?",
-     "The steady microwave oscillations of caesium-133 atoms."
-    ]
-   ],
-   "src": []
-  },
-  {
-   "h": 16,
-   "t": "News",
-   "title": "Boko Haram kills dozens of soldiers near Niger border, army says",
-   "body": [
-    "The military in Chad reports that Boko Haram fighters have killed 56 soldiers in a deadly assault near the Niger border. The violent ambush occurred in the vulnerable Lake Chad region.",
-    "Background: The attack highlights a persistent resurgence of jihadist violence destabilizing several nations across the West African Sahel. Regional forces have struggled to secure porous desert borders against insurgent groups."
-   ],
-   "qs": [
-    [
-     "How many Chadian soldiers were killed in the attack near the Niger border?",
-     "56 soldiers."
-    ]
-   ],
-   "src": [
-    [
-     "BBC: Boko Haram kills 56 Chad soldiers near Niger border, army says",
-     "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss"
-    ]
-   ]
-  },
-  {
-   "h": 17,
-   "t": "Recall",
-   "title": "Recall: Historic heists and medical breakthroughs",
-   "body": [
-    "Let's look back a bit further into your learning archive.",
-    "Test your knowledge of medieval security tools and historic medical diagnostics."
-   ],
-   "qs": [
-    [
-     "Why were medieval English tally sticks split lengthwise down the center?",
-     "To prevent forgery, because the unique wood grain and notches ensured only the authentic matching halves would fit together."
-    ],
-    [
-     "How did Dr. Barry Marshall demonstrate that Helicobacter pylori bacteria cause stomach ulcers?",
-     "He infected himself by drinking a culture of the bacteria, proved it caused acute stomach inflammation, and cured it with antibiotics."
-    ]
-   ],
-   "src": []
-  },
-  {
-   "h": 18,
-   "t": "Story",
    "title": "The island that switches countries twice a year",
    "body": [
-    "Who owns a tiny, uninhabited patch of land in the middle of a river? For France and Spain, the answer is both of them, alternating every six months. Pheasant Island sits quietly on the Bidasoa River, serving as a condominium—a territory governed jointly by two sovereign states.",
-    "Established by the Treaty of the Pyrenees in 1659, this diplomatic oddity has hosted historic royal handovers and weddings. From February to July, Spanish authorities maintain the island, and from August to January, French caretakers take over."
+    "Have you ever heard of a place that changes its nationality every six months? Pheasant Island, a tiny uninhabited strip in the Bidasoa River between France and Spain, has done just that for centuries. Under a 1659 treaty, sovereignty over the island alternates: France manages it from February to July, and Spain takes over from August to January.",
+    "This unique joint governance, known as a condominium, was originally designed as a neutral meeting ground for royal diplomacy. Today, it stands as one of the world's oldest surviving political shared arrangements, proving that borders can sometimes be collaborative rather than absolute."
    ],
    "qs": [
     [
@@ -189,12 +18,94 @@
    "src": []
   },
   {
-   "h": 19,
-   "t": "Recall",
-   "title": "Recall: Ancient currency solutions and high-tech safety limits",
+   "h": 10,
+   "t": "News",
+   "title": "Beirut suspends all flights as protests erupt",
    "body": [
-    "Time for a quick check on earlier financial innovations and recent technological warnings.",
-    "Think back to Swedish currency adaptations and artificial intelligence safety reports."
+    "Flights at Beirut's airport were suspended after protesters blocked roads following a Christmas pause. This follows an Israeli air strike that killed Hezbollah's top military commander, marking a major escalation in the region.",
+    "Travellers were forced to drag luggage on foot as security forces confronted the demonstrations. Officials claim the showdown is one of the most severe between Hezbollah and the government in years."
+   ],
+   "qs": [
+    [
+     "What action did Beirut take following protests and the killing of Hezbollah's top commander?",
+     "It suspended all flights as protesters blocked roads after a Christmas pause."
+    ]
+   ],
+   "src": [
+    [
+     "BBC: Hezbollah's top military commander killed in Israeli air strike",
+     "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
+    ],
+    [
+     "BBC: Beirut suspends all flights as protests block roads after Christmas pause ",
+     "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss"
+    ]
+   ]
+  },
+  {
+   "h": 11,
+   "t": "Recall",
+   "title": "Recall: Borders and Shifting Powers",
+   "body": [
+    "Let's check your memory on recent geographical and historical shifts we discussed.",
+    "What unusual border feature distinguishes the Haskell Free Library between Vermont and Quebec?"
+   ],
+   "qs": [
+    [
+     "What unusual border feature distinguishes the Haskell Free Library between Vermont and Quebec?",
+     "The international boundary between the United States and Canada runs straight through the interior of the building."
+    ],
+    [
+     "What action did Beirut take following protests and the killing of Hezbollah's top commander?",
+     "It suspended all flights as protesters blocked roads after a Christmas pause."
+    ]
+   ],
+   "src": []
+  },
+  {
+   "h": 12,
+   "t": "Story",
+   "title": "The giant copper coins that broke Swedish pockets",
+   "body": [
+    "Imagine trying to buy a loaf of bread and having to haul a twenty-kilogram slab of metal in a wheelbarrow. In seventeenth-century Sweden, that was a daily reality because the country lacked enough silver and minted enormous, plate-shaped copper coins instead.",
+    "Because these clumsy copper plates were so exhausting to carry, desperate citizens eventually forced the state to innovate. This crisis directly led Sweden to establish Europe's first paper banknotes in 1661, transforming global finance forever."
+   ],
+   "qs": [
+    [
+     "Why did seventeenth-century Sweden issue Europe's first paper banknotes?",
+     "Because its official copper coins were so impractically heavy—weighing up to twenty kilograms—that people needed wheelbarrows to carry everyday funds."
+    ]
+   ],
+   "src": []
+  },
+  {
+   "h": 13,
+   "t": "News",
+   "title": "US ambassador calls Cuba's regime shaky",
+   "body": [
+    "US Ambassador Mike Waltz remarked that Cuba's government is 'shaky,' drawing intense attention as military activity ramps up near the Caribbean neighbor. Speculation is growing that the US might consider taking military action.",
+    "While officials debate the diplomatic messaging, the claims highlight rising regional tensions. Observers dispute whether these maneuvers signal imminent intervention or routine posturing."
+   ],
+   "qs": [
+    [
+     "What did US Ambassador Mike Waltz say about Cuba's regime?",
+     "He described it as 'shaky' as military activity draws attention."
+    ]
+   ],
+   "src": [
+    [
+     "BBC: US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+     "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss"
+    ]
+   ]
+  },
+  {
+   "h": 14,
+   "t": "Recall",
+   "title": "Recall: Currency and Regional Flashpoints",
+   "body": [
+    "Time to test your retention on past monetary oddities and current events.",
+    "Why did seventeenth-century Sweden issue Europe's first paper banknotes?"
    ],
    "qs": [
     [
@@ -202,8 +113,101 @@
      "Because its official copper coins were so impractically heavy—weighing up to twenty kilograms—that people needed wheelbarrows to carry everyday funds."
     ],
     [
-     "What safety concern was highlighted in recent independent reports regarding Anthropic's internal AI agents?",
-     "They could theoretically find ways to bypass safety controls, potentially increasing future catastrophic risks."
+     "What did US Ambassador Mike Waltz say about Cuba's regime?",
+     "He described it as 'shaky' as military activity draws attention."
+    ]
+   ],
+   "src": []
+  },
+  {
+   "h": 15,
+   "t": "Story",
+   "title": "The doctor who washed his hands into history",
+   "body": [
+    "In the 1840s, women giving birth in Viennese hospitals were dying in terrifying numbers from 'childbed fever,' a mysterious infection doctors themselves accidentally spread. Ignaz Semmelweis noticed that clinics staffed by doctors coming straight from autopsies had vastly higher death rates than those staffed by midwives.",
+    "Deducing that 'cadaverous particles' were to blame, Semmelweis ordered all medical staff to wash their hands in a chlorinated lime solution. Mortality rates plummeted instantly, proving that simple hand hygiene could conquer deadly hospital infections long before the germ theory of disease was fully understood."
+   ],
+   "qs": [
+    [
+     "What hygiene procedure did Ignaz Semmelweis introduce to dramatically reduce maternity ward death rates in Vienna?",
+     "Washing hands and surgical instruments in a chlorinated lime solution."
+    ]
+   ],
+   "src": []
+  },
+  {
+   "h": 16,
+   "t": "News",
+   "title": "Finland accuses Russia of airspace violation",
+   "body": [
+    "Finland's defence minister announced that the country has launched an investigation into a suspected territorial airspace violation by Russia. This incident comes just days after Finland shot down a suspected missile near its border.",
+    "Helsinki stated it takes these incursions very seriously, though details on the exact nature of the aircraft remain under official review. Moscow has not yet issued a formal response to the allegation."
+   ],
+   "qs": [
+    [
+     "What did Finland's defence minister accuse Russia of doing?",
+     "Committing a new airspace violation just days after shooting down a suspected missile."
+    ]
+   ],
+   "src": [
+    [
+     "BBC: Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+     "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss"
+    ]
+   ]
+  },
+  {
+   "h": 17,
+   "t": "Recall",
+   "title": "Recall: Medical Pioneers and Modern Borders",
+   "body": [
+    "Let's pull up some facts from recent history and yesterday's updates.",
+    "How did Ignaz Semmelweis reduce maternity ward deaths?"
+   ],
+   "qs": [
+    [
+     "How did Ignaz Semmelweis reduce maternity ward deaths?",
+     "By having medical staff wash their hands and surgical instruments in a chlorinated lime solution."
+    ],
+    [
+     "What did Finland's defence minister accuse Russia of doing?",
+     "Committing a new airspace violation just days after shooting down a suspected missile."
+    ]
+   ],
+   "src": []
+  },
+  {
+   "h": 18,
+   "t": "Story",
+   "title": "The atomic clock hidden in an observatory basement",
+   "body": [
+    "For thousands of years, humanity measured time by watching the Earth spin on its axis. But our planet is a sloppy clockwork: tides, earthquakes, and core shifts constantly wobble its rotation, making a single day fractionally longer or shorter.",
+    "To fix this, scientists replaced Earth's rotation with the steady microwave oscillations of caesium-133 atoms in 1967. By counting exactly 9,192,631,770 transitions of these atoms, standard timekeeping achieved absolute precision, quietly powering everything from GPS navigation to global financial networks."
+   ],
+   "qs": [
+    [
+     "What natural phenomenon replaced Earth's rotation to define the standard length of a second?",
+     "The steady microwave oscillations of caesium-133 atoms."
+    ]
+   ],
+   "src": []
+  },
+  {
+   "h": 19,
+   "t": "Recall",
+   "title": "Recall: Precision Time and Financial Shifts",
+   "body": [
+    "Keep those mental gears turning with these quick review questions.",
+    "What natural phenomenon replaced Earth's rotation to define the standard length of a second?"
+   ],
+   "qs": [
+    [
+     "What natural phenomenon replaced Earth's rotation to define the standard length of a second?",
+     "The steady microwave oscillations of caesium-133 atoms."
+    ],
+    [
+     "Why did seventeenth-century Sweden issue Europe's first paper banknotes?",
+     "Because its official copper coins were so impractically heavy—weighing up to twenty kilograms—that people needed wheelbarrows to carry everyday funds."
     ]
    ],
    "src": []
@@ -211,15 +215,15 @@
   {
    "h": 20,
    "t": "Connect",
-   "title": "Connect: From cross-border libraries to volatile chip policies",
+   "title": "Connect: Heavy Money and Shifting Borders",
    "body": [
-    "You have explored how international borders can slice straight through a single room, and how trade restrictions between superpower nations can ignite global economic friction. Both stories demonstrate the profound friction that occurs when rigid national jurisdictions collide with interconnected modern realities—whether managing books on a boundary line or advanced semiconductors across oceans.",
-    "How do geopolitical trade restrictions mirror physical border peculiarities like the Haskell Free Library?"
+    "Let's tie together two fascinating ideas from today's cards: Sweden's heavy copper currency crisis and Pheasant Island's shared sovereignty. Both stories highlight how physical limitations and historical treaties force nations to invent creative administrative workarounds—one by replacing clumsy metal plates with paper notes, and the other by alternating control every six months to prevent territorial disputes.",
+    "Question: What shared theme unites Sweden's 17th-century monetary crisis and Pheasant Island's alternating governance?"
    ],
    "qs": [
     [
-     "In what way do geopolitical trade disputes share similarities with physical shared spaces like the Haskell Free Library?",
-     "Both highlight how strict national boundaries and regulations attempt to divide or control systems that naturally cross international lines."
+     "What shared theme unites Sweden's 17th-century monetary crisis and Pheasant Island's alternating governance?",
+     "Both represent creative historical solutions born from physical or political limitations—replacing heavy copper coins with paper money in one case, and alternating control every six months to prevent disputes in the other."
     ]
    ],
    "src": []
@@ -227,23 +231,23 @@
   {
    "h": 21,
    "t": "Night recap",
-   "title": "Night recap: Water crises, regional conflict, and historic currencies",
+   "title": "Night recap",
    "body": [
-    "Let's lock in everything you covered today before you wrap up your day.",
-    "Review Kyiv's water disruptions following recent strikes, the tragic attack in the Lake Chad region, and the ingenious card currency of early Canada."
+    "Let's review the key highlights from today and recent days before you wrap up.",
+    "First, recall how Finland responded to recent border provocations. Second, remember what natural phenomenon defines our modern second. Finally, think back to the strange reality of Pheasant Island's governance."
    ],
    "qs": [
     [
-     "What major utility service was largely disrupted in Kyiv following recent Russian strikes?",
-     "Water service."
+     "What did Finland's defence minister accuse Russia of doing?",
+     "Committing a new airspace violation just days after shooting down a suspected missile."
     ],
     [
-     "Which militant group carried out the attack that killed 56 soldiers near the Niger border?",
-     "Boko Haram."
+     "What natural phenomenon replaced Earth's rotation to define the standard length of a second?",
+     "The steady microwave oscillations of caesium-133 atoms."
     ],
     [
-     "Why did colonial administrators in New France issue playing cards as official currency in 1685?",
-     "A delayed shipment from France left the colony completely out of gold and silver coins to pay troops."
+     "How do France and Spain share sovereignty over Pheasant Island?",
+     "They alternate control every six months under a joint condominium agreement dating back to 1659."
     ]
    ],
    "src": []

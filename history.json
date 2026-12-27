@@ -1027,5 +1027,54 @@
   "q": "How did Alexander Fleming first notice the antibacterial properties of penicillin mold?",
   "a": "He observed a clear halo where staphylococci bacteria dissolved around an accidental patch of mold on a petri dish.",
   "type": "Story"
+ },
+ {
+  "date": "2026-12-26",
+  "title": "The playing cards that saved a starving colony",
+  "q": "Why did colonial administrators in New France issue playing cards as official currency in 1685?",
+  "a": "A delayed shipment from France left the colony completely out of gold and silver coins to pay troops.",
+  "type": "Story"
+ },
+ {
+  "date": "2026-12-26",
+  "title": "China warns of global economic chaos over US chip law",
+  "q": "What did China warn that the new US chip legislation would cause?",
+  "a": "Global economic chaos and a large-scale trade war.",
+  "type": "News"
+ },
+ {
+  "date": "2026-12-26",
+  "title": "The border town split by a single tavern",
+  "q": "What unusual border feature distinguishes the Haskell Free Library between Vermont and Quebec?",
+  "a": "The international boundary between the United States and Canada runs straight through the interior of the building.",
+  "type": "Story"
+ },
+ {
+  "date": "2026-12-26",
+  "title": "Al Jazeera banned from operating in Pakistan",
+  "q": "Which broadcaster was banned from operating in Pakistan?",
+  "a": "Al Jazeera.",
+  "type": "News"
+ },
+ {
+  "date": "2026-12-26",
+  "title": "The atomic clock hidden in an observatory basement",
+  "q": "What natural phenomenon replaced Earth's rotation to define the standard length of a second?",
+  "a": "The steady microwave oscillations of caesium-133 atoms.",
+  "type": "Story"
+ },
+ {
+  "date": "2026-12-26",
+  "title": "Boko Haram kills dozens of soldiers near Niger border, army says",
+  "q": "How many Chadian soldiers were killed in the attack near the Niger border?",
+  "a": "56 soldiers.",
+  "type": "News"
+ },
+ {
+  "date": "2026-12-26",
+  "title": "The island that switches countries twice a year",
+  "q": "How do France and Spain share sovereignty over Pheasant Island?",
+  "a": "They alternate control every six months under a joint condominium agreement dating back to 1659.",
+  "type": "Story"
  }
 ]
