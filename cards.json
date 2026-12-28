@@ -1,18 +1,18 @@
 {
- "date": "2026-12-27",
+ "date": "2026-12-28",
  "cards": [
   {
    "h": 9,
    "t": "Story",
-   "title": "The island that switches countries twice a year",
+   "title": "The playing cards that saved a starving colony",
    "body": [
-    "Have you ever heard of a place that changes its nationality every six months? Pheasant Island, a tiny uninhabited strip in the Bidasoa River between France and Spain, has done just that for centuries. Under a 1659 treaty, sovereignty over the island alternates: France manages it from February to July, and Spain takes over from August to January.",
-    "This unique joint governance, known as a condominium, was originally designed as a neutral meeting ground for royal diplomacy. Today, it stands as one of the world's oldest surviving political shared arrangements, proving that borders can sometimes be collaborative rather than absolute."
+    "In 1685, French colonial administrators in New France (modern-day Canada) faced a mutiny risk when a supply ship from Europe was delayed, leaving them completely out of gold and silver coins to pay their soldiers.",
+    "Governor Jacques de Meulles solved the cash crunch by collecting ordinary playing cards, cutting them into squares, writing specific coin values on them, and signing them. The improvised paper money was readily accepted by merchants and troops alike, preventing a financial collapse."
    ],
    "qs": [
     [
-     "How do France and Spain share sovereignty over Pheasant Island?",
-     "They alternate control every six months under a joint condominium agreement dating back to 1659."
+     "Why did colonial administrators in New France issue playing cards as official currency in 1685?",
+     "A delayed shipment from France left the colony completely out of gold and silver coins to pay troops."
     ]
    ],
    "src": []
@@ -20,44 +20,39 @@
   {
    "h": 10,
    "t": "News",
-   "title": "Beirut suspends all flights as protests erupt",
+   "title": "Trump says he will not sign chip bill",
    "body": [
-    "Flights at Beirut's airport were suspended after protesters blocked roads following a Christmas pause. This follows an Israeli air strike that killed Hezbollah's top military commander, marking a major escalation in the region.",
-    "Travellers were forced to drag luggage on foot as security forces confronted the demonstrations. Officials claim the showdown is one of the most severe between Hezbollah and the government in years."
+    "President Donald Trump announced he will not sign a new congressional bill that imposes tight limits on American artificial intelligence chip exports. Trump claimed the legislation would severely damage US relations with China and could trigger a large-scale trade war, though he allowed the measure to proceed without his official signature.",
+    "Background: The legislation targets advanced semiconductor technology shipments. Critics argue the restrictions are necessary for national security, while opponents dispute the economic fallout."
    ],
    "qs": [
     [
-     "What action did Beirut take following protests and the killing of Hezbollah's top commander?",
-     "It suspended all flights as protesters blocked roads after a Christmas pause."
+     "Why did Donald Trump refuse to sign the congressional bill limiting AI chip exports?",
+     "He claimed it would damage US-China relations and trigger a large-scale trade war."
     ]
    ],
    "src": [
     [
-     "BBC: Hezbollah's top military commander killed in Israeli air strike",
-     "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
-    ],
-    [
-     "BBC: Beirut suspends all flights as protests block roads after Christmas pause ",
-     "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss"
+     "BBC: Trump says he will not sign bill that puts tight limits on AI chip exports ",
+     "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
     ]
    ]
   },
   {
    "h": 11,
    "t": "Recall",
-   "title": "Recall: Borders and Shifting Powers",
+   "title": "Quick Recall",
    "body": [
-    "Let's check your memory on recent geographical and historical shifts we discussed.",
-    "What unusual border feature distinguishes the Haskell Free Library between Vermont and Quebec?"
+    "Let's check your memory on recent topics."
    ],
    "qs": [
     [
-     "What unusual border feature distinguishes the Haskell Free Library between Vermont and Quebec?",
-     "The international boundary between the United States and Canada runs straight through the interior of the building."
+     "What unusual item did colonial administrators in New France use as emergency currency in 1685?",
+     "Playing cards."
     ],
     [
-     "What action did Beirut take following protests and the killing of Hezbollah's top commander?",
-     "It suspended all flights as protesters blocked roads after a Christmas pause."
+     "What milestone did SpaceX achieve during Starship Flight 16?",
+     "It completed the first historic double catch, recovering both stages of an orbital rocket."
     ]
    ],
    "src": []
@@ -67,8 +62,8 @@
    "t": "Story",
    "title": "The giant copper coins that broke Swedish pockets",
    "body": [
-    "Imagine trying to buy a loaf of bread and having to haul a twenty-kilogram slab of metal in a wheelbarrow. In seventeenth-century Sweden, that was a daily reality because the country lacked enough silver and minted enormous, plate-shaped copper coins instead.",
-    "Because these clumsy copper plates were so exhausting to carry, desperate citizens eventually forced the state to innovate. This crisis directly led Sweden to establish Europe's first paper banknotes in 1661, transforming global finance forever."
+    "In the seventeenth century, Sweden faced a bizarre banking crisis born of its own mineral wealth. Because the country produced vast amounts of copper but very little silver, authorities minted enormous copper plate coins that weighed up to twenty kilograms each.",
+    "Carrying enough money to buy a horse required a wooden sled or a wheelbarrow. To end this heavy inconvenience, Sweden's central bank introduced Europe's first paper banknotes in 1661."
    ],
    "qs": [
     [
@@ -81,40 +76,39 @@
   {
    "h": 13,
    "t": "News",
-   "title": "US ambassador calls Cuba's regime shaky",
+   "title": "Singapore charges Megaspeed in Nvidia chip scandal",
    "body": [
-    "US Ambassador Mike Waltz remarked that Cuba's government is 'shaky,' drawing intense attention as military activity ramps up near the Caribbean neighbor. Speculation is growing that the US might consider taking military action.",
-    "While officials debate the diplomatic messaging, the claims highlight rising regional tensions. Observers dispute whether these maneuvers signal imminent intervention or routine posturing."
+    "Singaporean authorities have charged the firm Megaspeed in connection with a major Nvidia chip smuggling scandal. The company is under intense regulatory scrutiny over alleged illegal technology shipments and an unusual personal connection involving an ex-executive and Nvidia CEO Jensen Huang.",
+    "Background: Global semiconductor supply chains face strict export controls. Disputed claims surround the exact scale of the illicit shipments and corporate oversight."
    ],
    "qs": [
     [
-     "What did US Ambassador Mike Waltz say about Cuba's regime?",
-     "He described it as 'shaky' as military activity draws attention."
+     "Which country charged the firm Megaspeed in connection with the Nvidia chip scandal?",
+     "Singapore."
     ]
    ],
    "src": [
     [
-     "BBC: US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
-     "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss"
+     "BBC: Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+     "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss"
     ]
    ]
   },
   {
    "h": 14,
    "t": "Recall",
-   "title": "Recall: Currency and Regional Flashpoints",
+   "title": "Recall from the Past",
    "body": [
-    "Time to test your retention on past monetary oddities and current events.",
-    "Why did seventeenth-century Sweden issue Europe's first paper banknotes?"
+    "Testing your grasp of earlier concepts and history."
    ],
    "qs": [
     [
-     "Why did seventeenth-century Sweden issue Europe's first paper banknotes?",
-     "Because its official copper coins were so impractically heavy—weighing up to twenty kilograms—that people needed wheelbarrows to carry everyday funds."
+     "What natural phenomenon replaced Earth's rotation to define the standard length of a second?",
+     "The steady microwave oscillations of caesium-133 atoms."
     ],
     [
-     "What did US Ambassador Mike Waltz say about Cuba's regime?",
-     "He described it as 'shaky' as military activity draws attention."
+     "What did Ottawa advise Canadians to keep on hand due to cyber-attack warnings?",
+     "Physical cash."
     ]
    ],
    "src": []
@@ -122,10 +116,66 @@
   {
    "h": 15,
    "t": "Story",
+   "title": "The island that switches countries twice a year",
+   "body": [
+    "In the middle of the Bidasoa River between France and Spain lies Pheasant Island, a tiny, uninhabited territory that peacefully changes nationalities twice a year. Under a condominium agreement signed in the 1659 Treaty of the Pyrenees, sovereignty rotates between the two European nations every six months.",
+    "From February to July it is administered by Spain, and from August to January by France. Historically, it served as a neutral meeting ground for royal diplomacy."
+   ],
+   "qs": [
+    [
+     "How do France and Spain share sovereignty over Pheasant Island?",
+     "They alternate control every six months under a joint condominium agreement dating back to 1659."
+    ]
+   ],
+   "src": []
+  },
+  {
+   "h": 16,
+   "t": "News",
+   "title": "Zelensky hails home-grown missile strike",
+   "body": [
+    "Ukrainian leader Volodymyr Zelensky has hailed a successful military strike inside Russia using exclusively Ukrainian-made ballistic and cruise missiles. Zelensky stated that the country successfully achieved its strategic goal of operationalizing its domestic missile manufacturing before the end of the year.",
+    "Background: Ukraine has increasingly relied on domestic defense production. Independent verification of the strike targets remains limited amid the ongoing conflict."
+   ],
+   "qs": [
+    [
+     "What type of weapons did Ukraine use in its recent strike against Russia, according to Zelensky?",
+     "Only Ukrainian-made ballistic and cruise missiles."
+    ]
+   ],
+   "src": [
+    [
+     "BBC: Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+     "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss"
+    ]
+   ]
+  },
+  {
+   "h": 17,
+   "t": "Recall",
+   "title": "Recent Memory Check",
+   "body": [
+    "Reviewing stories and news from recent days."
+   ],
+   "qs": [
+    [
+     "What did China warn that the new US chip legislation would cause?",
+     "Global economic chaos and a large-scale trade war."
+    ],
+    [
+     "How many Chadian soldiers were killed in the attack near the Niger border, according to the army?",
+     "56 soldiers."
+    ]
+   ],
+   "src": []
+  },
+  {
+   "h": 18,
+   "t": "Story",
    "title": "The doctor who washed his hands into history",
    "body": [
-    "In the 1840s, women giving birth in Viennese hospitals were dying in terrifying numbers from 'childbed fever,' a mysterious infection doctors themselves accidentally spread. Ignaz Semmelweis noticed that clinics staffed by doctors coming straight from autopsies had vastly higher death rates than those staffed by midwives.",
-    "Deducing that 'cadaverous particles' were to blame, Semmelweis ordered all medical staff to wash their hands in a chlorinated lime solution. Mortality rates plummeted instantly, proving that simple hand hygiene could conquer deadly hospital infections long before the germ theory of disease was fully understood."
+    "In the mid-nineteenth century at Vienna General Hospital, Hungarian physician Ignaz Semmelweis noticed a grim paradox: maternity ward mothers were dying of childbed fever at vastly higher rates when examined by doctors coming straight from autopsies than when attended by midwives.",
+    "Deducing that doctors were carrying invisible \"cadaverous particles\" on their hands, he ordered everyone to wash their hands in a chlorinated lime solution. Death rates plummeted from ten percent to nearly one percent, though medical establishments cruelly mocked him for decades before germ theory was accepted."
    ],
    "qs": [
     [
@@ -136,78 +186,20 @@
    "src": []
   },
   {
-   "h": 16,
-   "t": "News",
-   "title": "Finland accuses Russia of airspace violation",
-   "body": [
-    "Finland's defence minister announced that the country has launched an investigation into a suspected territorial airspace violation by Russia. This incident comes just days after Finland shot down a suspected missile near its border.",
-    "Helsinki stated it takes these incursions very seriously, though details on the exact nature of the aircraft remain under official review. Moscow has not yet issued a formal response to the allegation."
-   ],
-   "qs": [
-    [
-     "What did Finland's defence minister accuse Russia of doing?",
-     "Committing a new airspace violation just days after shooting down a suspected missile."
-    ]
-   ],
-   "src": [
-    [
-     "BBC: Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-     "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss"
-    ]
-   ]
-  },
-  {
-   "h": 17,
-   "t": "Recall",
-   "title": "Recall: Medical Pioneers and Modern Borders",
-   "body": [
-    "Let's pull up some facts from recent history and yesterday's updates.",
-    "How did Ignaz Semmelweis reduce maternity ward deaths?"
-   ],
-   "qs": [
-    [
-     "How did Ignaz Semmelweis reduce maternity ward deaths?",
-     "By having medical staff wash their hands and surgical instruments in a chlorinated lime solution."
-    ],
-    [
-     "What did Finland's defence minister accuse Russia of doing?",
-     "Committing a new airspace violation just days after shooting down a suspected missile."
-    ]
-   ],
-   "src": []
-  },
-  {
-   "h": 18,
-   "t": "Story",
-   "title": "The atomic clock hidden in an observatory basement",
-   "body": [
-    "For thousands of years, humanity measured time by watching the Earth spin on its axis. But our planet is a sloppy clockwork: tides, earthquakes, and core shifts constantly wobble its rotation, making a single day fractionally longer or shorter.",
-    "To fix this, scientists replaced Earth's rotation with the steady microwave oscillations of caesium-133 atoms in 1967. By counting exactly 9,192,631,770 transitions of these atoms, standard timekeeping achieved absolute precision, quietly powering everything from GPS navigation to global financial networks."
-   ],
-   "qs": [
-    [
-     "What natural phenomenon replaced Earth's rotation to define the standard length of a second?",
-     "The steady microwave oscillations of caesium-133 atoms."
-    ]
-   ],
-   "src": []
-  },
-  {
    "h": 19,
    "t": "Recall",
-   "title": "Recall: Precision Time and Financial Shifts",
+   "title": "Quick Check",
    "body": [
-    "Keep those mental gears turning with these quick review questions.",
-    "What natural phenomenon replaced Earth's rotation to define the standard length of a second?"
+    "Let's test a couple of core facts from recent cards."
    ],
    "qs": [
     [
-     "What natural phenomenon replaced Earth's rotation to define the standard length of a second?",
-     "The steady microwave oscillations of caesium-133 atoms."
+     "How often do France and Spain alternate control of Pheasant Island?",
+     "Every six months."
     ],
     [
-     "Why did seventeenth-century Sweden issue Europe's first paper banknotes?",
-     "Because its official copper coins were so impractically heavy—weighing up to twenty kilograms—that people needed wheelbarrows to carry everyday funds."
+     "What was the outcome for the Megaspeed firm in Singapore's recent Nvidia chip scandal?",
+     "It became the first company to be charged."
     ]
    ],
    "src": []
@@ -215,15 +207,15 @@
   {
    "h": 20,
    "t": "Connect",
-   "title": "Connect: Heavy Money and Shifting Borders",
+   "title": "Connecting Ideas",
    "body": [
-    "Let's tie together two fascinating ideas from today's cards: Sweden's heavy copper currency crisis and Pheasant Island's shared sovereignty. Both stories highlight how physical limitations and historical treaties force nations to invent creative administrative workarounds—one by replacing clumsy metal plates with paper notes, and the other by alternating control every six months to prevent territorial disputes.",
-    "Question: What shared theme unites Sweden's 17th-century monetary crisis and Pheasant Island's alternating governance?"
+    "Both seventeenth-century Sweden and colonial New France faced severe shortages of traditional precious metal coinage, forcing them to improvise radical monetary solutions. Sweden turned to massive copper plates and Europe's first paper banknotes, while New France famously repurposed playing cards.",
+    "How did the monetary solution of New France in 1685 differ fundamentally in material from Sweden's 1661 banknote introduction?"
    ],
    "qs": [
     [
-     "What shared theme unites Sweden's 17th-century monetary crisis and Pheasant Island's alternating governance?",
-     "Both represent creative historical solutions born from physical or political limitations—replacing heavy copper coins with paper money in one case, and alternating control every six months to prevent disputes in the other."
+     "How did New France's 1685 emergency currency differ materially from Sweden's 1661 banknotes?",
+     "New France used cut-up playing cards with handwritten denominations, whereas Sweden issued printed paper banknotes."
     ]
    ],
    "src": []
@@ -231,23 +223,22 @@
   {
    "h": 21,
    "t": "Night recap",
-   "title": "Night recap",
+   "title": "Night Recap",
    "body": [
-    "Let's review the key highlights from today and recent days before you wrap up.",
-    "First, recall how Finland responded to recent border provocations. Second, remember what natural phenomenon defines our modern second. Finally, think back to the strange reality of Pheasant Island's governance."
+    "Let's wrap up today's learning journey with a final review."
    ],
    "qs": [
     [
-     "What did Finland's defence minister accuse Russia of doing?",
-     "Committing a new airspace violation just days after shooting down a suspected missile."
+     "Why did Donald Trump refuse to sign the congressional bill limiting AI chip exports?",
+     "He claimed it would damage US-China relations and trigger a large-scale trade war."
     ],
     [
-     "What natural phenomenon replaced Earth's rotation to define the standard length of a second?",
-     "The steady microwave oscillations of caesium-133 atoms."
+     "What unexpected material did colonial administrators in New France use as official money in 1685?",
+     "Playing cards."
     ],
     [
-     "How do France and Spain share sovereignty over Pheasant Island?",
-     "They alternate control every six months under a joint condominium agreement dating back to 1659."
+     "What weapon type did Ukraine use in its recent successful strike on Russia, as announced by Zelensky?",
+     "Home-grown ballistic and cruise missiles."
     ]
    ],
    "src": []

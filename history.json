@@ -1076,5 +1076,54 @@
   "q": "How do France and Spain share sovereignty over Pheasant Island?",
   "a": "They alternate control every six months under a joint condominium agreement dating back to 1659.",
   "type": "Story"
+ },
+ {
+  "date": "2026-12-27",
+  "title": "The island that switches countries twice a year",
+  "q": "How do France and Spain share sovereignty over Pheasant Island?",
+  "a": "They alternate control every six months under a joint condominium agreement dating back to 1659.",
+  "type": "Story"
+ },
+ {
+  "date": "2026-12-27",
+  "title": "Beirut suspends all flights as protests erupt",
+  "q": "What action did Beirut take following protests and the killing of Hezbollah's top commander?",
+  "a": "It suspended all flights as protesters blocked roads after a Christmas pause.",
+  "type": "News"
+ },
+ {
+  "date": "2026-12-27",
+  "title": "The giant copper coins that broke Swedish pockets",
+  "q": "Why did seventeenth-century Sweden issue Europe's first paper banknotes?",
+  "a": "Because its official copper coins were so impractically heavy—weighing up to twenty kilograms—that people needed wheelbarrows to carry everyday funds.",
+  "type": "Story"
+ },
+ {
+  "date": "2026-12-27",
+  "title": "US ambassador calls Cuba's regime shaky",
+  "q": "What did US Ambassador Mike Waltz say about Cuba's regime?",
+  "a": "He described it as 'shaky' as military activity draws attention.",
+  "type": "News"
+ },
+ {
+  "date": "2026-12-27",
+  "title": "The doctor who washed his hands into history",
+  "q": "What hygiene procedure did Ignaz Semmelweis introduce to dramatically reduce maternity ward death rates in Vienna?",
+  "a": "Washing hands and surgical instruments in a chlorinated lime solution.",
+  "type": "Story"
+ },
+ {
+  "date": "2026-12-27",
+  "title": "Finland accuses Russia of airspace violation",
+  "q": "What did Finland's defence minister accuse Russia of doing?",
+  "a": "Committing a new airspace violation just days after shooting down a suspected missile.",
+  "type": "News"
+ },
+ {
+  "date": "2026-12-27",
+  "title": "The atomic clock hidden in an observatory basement",
+  "q": "What natural phenomenon replaced Earth's rotation to define the standard length of a second?",
+  "a": "The steady microwave oscillations of caesium-133 atoms.",
+  "type": "Story"
  }
 ]
