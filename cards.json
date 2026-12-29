@@ -1,18 +1,19 @@
 {
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "cards": [
   {
    "h": 9,
    "t": "Story",
-   "title": "The playing cards that saved a starving colony",
+   "title": "The giant stones rolled into wealth",
    "body": [
-    "In 1685, French colonial administrators in New France (modern-day Canada) faced a mutiny risk when a supply ship from Europe was delayed, leaving them completely out of gold and silver coins to pay their soldiers.",
-    "Governor Jacques de Meulles solved the cash crunch by collecting ordinary playing cards, cutting them into squares, writing specific coin values on them, and signing them. The improvised paper money was readily accepted by merchants and troops alike, preventing a financial collapse."
+    "On the Micronesian island of Yap, money was once carved out of solid limestone. Some of these circular stones, called Rai, were over three meters wide and weighed several tons.",
+    "Because moving them was dangerous and often impossible, the islanders relied on pure social consensus. When a stone changed hands, everyone in the village was simply informed of the new owner.",
+    "The most famous stone was lost at sea during a storm while being transported. When the divers survived and testified it had existed, the community agreed its value remained intact—even though it lay unseen on the ocean floor."
    ],
    "qs": [
     [
-     "Why did colonial administrators in New France issue playing cards as official currency in 1685?",
-     "A delayed shipment from France left the colony completely out of gold and silver coins to pay troops."
+     "Why did a Rai stone on Yap maintain its value even after sinking to the bottom of the ocean?",
+     "Because the community maintained a shared consensus about its existence and ownership, meaning physical possession was not required to spend it."
     ]
    ],
    "src": []
@@ -20,39 +21,40 @@
   {
    "h": 10,
    "t": "News",
-   "title": "Trump says he will not sign chip bill",
+   "title": "Putin admits missile crossed into Finnish airspace",
    "body": [
-    "President Donald Trump announced he will not sign a new congressional bill that imposes tight limits on American artificial intelligence chip exports. Trump claimed the legislation would severely damage US relations with China and could trigger a large-scale trade war, though he allowed the measure to proceed without his official signature.",
-    "Background: The legislation targets advanced semiconductor technology shipments. Critics argue the restrictions are necessary for national security, while opponents dispute the economic fallout."
+    "Russian President Vladimir Putin admitted that a Russian cruise missile entered Finnish airspace. He claimed the incursion was caused by a technical error during military operations.",
+    "The admission followed a direct phone conversation between Putin and Finnish President Alexander Stubb.",
+    "As background, the incident follows earlier accusations by Finland's defence minister that Russia committed an airspace violation, coming just days after Finnish forces shot down a suspected missile. Stubb emphasized the seriousness of border violations, while Moscow insisted the trajectory was unintentional."
    ],
    "qs": [
     [
-     "Why did Donald Trump refuse to sign the congressional bill limiting AI chip exports?",
-     "He claimed it would damage US-China relations and trigger a large-scale trade war."
+     "What reason did Vladimir Putin give for a Russian cruise missile entering Finnish airspace?",
+     "He claimed it was caused by a technical error."
     ]
    ],
    "src": [
     [
-     "BBC: Trump says he will not sign bill that puts tight limits on AI chip exports ",
-     "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
+     "BBC: Putin admits Russian cruise missile entered Finnish airspace",
+     "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss"
     ]
    ]
   },
   {
    "h": 11,
    "t": "Recall",
-   "title": "Quick Recall",
+   "title": "Morning recall",
    "body": [
-    "Let's check your memory on recent topics."
+    "Check your knowledge on today's money story and yesterday's Ukrainian strikes."
    ],
    "qs": [
     [
-     "What unusual item did colonial administrators in New France use as emergency currency in 1685?",
-     "Playing cards."
+     "What traditional material was used to carve the massive Rai currency stones on the island of Yap?",
+     "Limestone."
     ],
     [
-     "What milestone did SpaceX achieve during Starship Flight 16?",
-     "It completed the first historic double catch, recovering both stages of an orbital rocket."
+     "What type of weapons did Ukraine use in its recent strike against Russia, according to President Zelensky?",
+     "Only Ukrainian-made ballistic and cruise missiles."
     ]
    ],
    "src": []
@@ -60,15 +62,16 @@
   {
    "h": 12,
    "t": "Story",
-   "title": "The giant copper coins that broke Swedish pockets",
+   "title": "The desert kingdom no nation wants",
    "body": [
-    "In the seventeenth century, Sweden faced a bizarre banking crisis born of its own mineral wealth. Because the country produced vast amounts of copper but very little silver, authorities minted enormous copper plate coins that weighed up to twenty kilograms each.",
-    "Carrying enough money to buy a horse required a wooden sled or a wheelbarrow. To end this heavy inconvenience, Sweden's central bank introduced Europe's first paper banknotes in 1661."
+    "Between Egypt and Sudan lies Bir Tawil, an 800-square-mile wedge of desolate desert. It is one of the only habitable places on Earth that no recognized nation claims.",
+    "This strange situation exists because of conflicting historical borders. In 1899, Britain drew a straight boundary along the 22nd parallel, putting Bir Tawil in Sudan. In 1902, Britain drew a separate administrative boundary that placed Bir Tawil under Egypt, while giving Sudan the valuable, coastal Hala'ib Triangle.",
+    "Today, international law forces each country to pick one border. If either nation claims Bir Tawil, it must forfeit its claim to the far more lucrative Hala'ib region."
    ],
    "qs": [
     [
-     "Why did seventeenth-century Sweden issue Europe's first paper banknotes?",
-     "Because its official copper coins were so impractically heavy—weighing up to twenty kilograms—that people needed wheelbarrows to carry everyday funds."
+     "Why do both Egypt and Sudan refuse to claim the territory of Bir Tawil?",
+     "Claiming Bir Tawil under their preferred historical border would force them to forfeit the much larger and valuable coastal Hala'ib Triangle."
     ]
    ],
    "src": []
@@ -76,39 +79,40 @@
   {
    "h": 13,
    "t": "News",
-   "title": "Singapore charges Megaspeed in Nvidia chip scandal",
+   "title": "Democrats push war powers vote after Cuba strikes",
    "body": [
-    "Singaporean authorities have charged the firm Megaspeed in connection with a major Nvidia chip smuggling scandal. The company is under intense regulatory scrutiny over alleged illegal technology shipments and an unusual personal connection involving an ex-executive and Nvidia CEO Jensen Huang.",
-    "Background: Global semiconductor supply chains face strict export controls. Disputed claims surround the exact scale of the illicit shipments and corporate oversight."
+    "Top Democratic lawmakers announced plans to push a war powers measure following military strikes launched against Cuba by the Trump administration.",
+    "Democrats stated they are unsatisfied with the administration's legal and security justifications for carrying out the strikes. Lawmakers warned that if the White House does not provide sufficient answers, Congress could move to curb military funding.",
+    "As background, the strikes follow growing diplomatic friction. Days earlier, US UN Ambassador Mike Waltz drew attention by publicly calling Cuba's regime 'shaky' amid reported military activity in the region."
    ],
    "qs": [
     [
-     "Which country charged the firm Megaspeed in connection with the Nvidia chip scandal?",
-     "Singapore."
+     "What action did top Democrats threaten to take if unsatisfied with the justification for strikes on Cuba?",
+     "They threatened to curb military funding and push a war powers measure."
     ]
    ],
    "src": [
     [
-     "BBC: Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-     "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss"
+     "BBC: Democrats push war powers measure after Trump's strikes on Cuba",
+     "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss"
     ]
    ]
   },
   {
    "h": 14,
    "t": "Recall",
-   "title": "Recall from the Past",
+   "title": "Midday recall",
    "body": [
-    "Testing your grasp of earlier concepts and history."
+    "Test your memory on today's border geography and media bans from earlier this week."
    ],
    "qs": [
     [
-     "What natural phenomenon replaced Earth's rotation to define the standard length of a second?",
-     "The steady microwave oscillations of caesium-133 atoms."
+     "Which two nations refuse to claim the desert region of Bir Tawil?",
+     "Egypt and Sudan."
     ],
     [
-     "What did Ottawa advise Canadians to keep on hand due to cyber-attack warnings?",
-     "Physical cash."
+     "Which international news broadcaster was banned from operating in Pakistan?",
+     "Al Jazeera."
     ]
    ],
    "src": []
@@ -116,15 +120,16 @@
   {
    "h": 15,
    "t": "Story",
-   "title": "The island that switches countries twice a year",
+   "title": "The law born from secret bombings",
    "body": [
-    "In the middle of the Bidasoa River between France and Spain lies Pheasant Island, a tiny, uninhabited territory that peacefully changes nationalities twice a year. Under a condominium agreement signed in the 1659 Treaty of the Pyrenees, sovereignty rotates between the two European nations every six months.",
-    "From February to July it is administered by Spain, and from August to January by France. Historically, it served as a neutral meeting ground for royal diplomacy."
+    "During the Vietnam War, the White House conducted a massive, covert bombing campaign across neutral Cambodia without congressional knowledge or approval. When the truth became public, lawmakers were furious at how unchecked presidential war-making had become.",
+    "In 1973, Congress passed the War Powers Resolution to reassert its constitutional authority over military conflicts. President Richard Nixon vetoed the bill, calling it an unconstitutional restriction on the commander-in-chief.",
+    "Congress overrode Nixon's veto with a two-thirds majority. The statute mandated that presidents must notify Congress within 48 hours of deploying troops and withdraw forces within 60 days unless lawmakers grant explicit approval."
    ],
    "qs": [
     [
-     "How do France and Spain share sovereignty over Pheasant Island?",
-     "They alternate control every six months under a joint condominium agreement dating back to 1659."
+     "What secret military operation prompted the US Congress to pass the War Powers Resolution in 1973?",
+     "The covert US bombing campaign in neutral Cambodia during the Vietnam War."
     ]
    ],
    "src": []
@@ -132,39 +137,40 @@
   {
    "h": 16,
    "t": "News",
-   "title": "Zelensky hails home-grown missile strike",
+   "title": "Student-led movement claims victory in Serbian election",
    "body": [
-    "Ukrainian leader Volodymyr Zelensky has hailed a successful military strike inside Russia using exclusively Ukrainian-made ballistic and cruise missiles. Zelensky stated that the country successfully achieved its strategic goal of operationalizing its domestic missile manufacturing before the end of the year.",
-    "Background: Ukraine has increasingly relied on domestic defense production. Independent verification of the strike targets remains limited amid the ongoing conflict."
+    "A student-led political movement in Serbia declared victory in the country's presidential election after preliminary tallies indicated a historic landslide.",
+    "Radomir Saicic, running as the candidate for the Student List, secured 83.7% of the vote, according to initial figures released by the independent election monitoring group CRTA.",
+    "The vote follows a period of heightened domestic instability and protests in Serbia. In previous weeks, public outrage had surged following a fatal industrial explosion at an arms factory that killed 20 people and prompted international investigations into official negligence."
    ],
    "qs": [
     [
-     "What type of weapons did Ukraine use in its recent strike against Russia, according to Zelensky?",
-     "Only Ukrainian-made ballistic and cruise missiles."
+     "Who won the Serbian presidential election according to preliminary data from election monitor CRTA?",
+     "Student List candidate Radomir Saicic."
     ]
    ],
    "src": [
     [
-     "BBC: Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
-     "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss"
+     "BBC: Serbia's student-led movement declares victory in presidential election",
+     "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss"
     ]
    ]
   },
   {
    "h": 17,
    "t": "Recall",
-   "title": "Recent Memory Check",
+   "title": "Afternoon recall",
    "body": [
-    "Reviewing stories and news from recent days."
+    "Review the legislative checks on armed conflict and congressional decisions from last week."
    ],
    "qs": [
     [
-     "What did China warn that the new US chip legislation would cause?",
-     "Global economic chaos and a large-scale trade war."
+     "Within how many hours must a US president notify Congress after committing armed forces to hostilities under the War Powers Resolution?",
+     "Within 48 hours."
     ],
     [
-     "How many Chadian soldiers were killed in the attack near the Niger border, according to the army?",
-     "56 soldiers."
+     "What controversial wagers did the US Congress vote to ban on prediction platforms?",
+     "Bets on war and human deaths."
     ]
    ],
    "src": []
@@ -172,15 +178,16 @@
   {
    "h": 18,
    "t": "Story",
-   "title": "The doctor who washed his hands into history",
+   "title": "The doctor who gave away the polio vaccine",
    "body": [
-    "In the mid-nineteenth century at Vienna General Hospital, Hungarian physician Ignaz Semmelweis noticed a grim paradox: maternity ward mothers were dying of childbed fever at vastly higher rates when examined by doctors coming straight from autopsies than when attended by midwives.",
-    "Deducing that doctors were carrying invisible \"cadaverous particles\" on their hands, he ordered everyone to wash their hands in a chlorinated lime solution. Death rates plummeted from ten percent to nearly one percent, though medical establishments cruelly mocked him for decades before germ theory was accepted."
+    "In the early 1950s, polio terrified families across the world, paralyzing tens of thousands of children every year. When Dr. Jonas Salk developed the first safe and effective vaccine in 1955, it became an instant global sensation.",
+    "Patent lawyers and pharmaceutical executives urged Salk to file for exclusive patent rights. Wall Street analysts estimated the patent would have earned him around $7 billion in today's money.",
+    "Instead, Salk famously replied during a television interview: 'Could you patent the sun?' By refusing to patent the formula, Salk ensured laboratories worldwide could produce the life-saving medicine cheaply and without paying licensing royalties."
    ],
    "qs": [
     [
-     "What hygiene procedure did Ignaz Semmelweis introduce to dramatically reduce maternity ward death rates in Vienna?",
-     "Washing hands and surgical instruments in a chlorinated lime solution."
+     "Why did Dr. Jonas Salk refuse to patent his polio vaccine in 1955?",
+     "He believed the vaccine belonged to the public and wanted it manufactured cheaply worldwide without royalties."
     ]
    ],
    "src": []
@@ -188,18 +195,18 @@
   {
    "h": 19,
    "t": "Recall",
-   "title": "Quick Check",
+   "title": "Evening recall",
    "body": [
-    "Let's test a couple of core facts from recent cards."
+    "Review today's election developments and tech news from yesterday."
    ],
    "qs": [
     [
-     "How often do France and Spain alternate control of Pheasant Island?",
-     "Every six months."
+     "What percentage of the vote was student candidate Radomir Saicic reported to have won in preliminary election data?",
+     "83.7 percent."
     ],
     [
-     "What was the outcome for the Megaspeed firm in Singapore's recent Nvidia chip scandal?",
-     "It became the first company to be charged."
+     "Which technology firm was charged in Singapore in connection with the Nvidia AI chip smuggling scandal?",
+     "Megaspeed."
     ]
    ],
    "src": []
@@ -207,15 +214,16 @@
   {
    "h": 20,
    "t": "Connect",
-   "title": "Connecting Ideas",
+   "title": "Checks on executive military power",
    "body": [
-    "Both seventeenth-century Sweden and colonial New France faced severe shortages of traditional precious metal coinage, forcing them to improvise radical monetary solutions. Sweden turned to massive copper plates and Europe's first paper banknotes, while New France famously repurposed playing cards.",
-    "How did the monetary solution of New France in 1685 differ fundamentally in material from Sweden's 1661 banknote introduction?"
+    "Today's news highlights a direct confrontation between the executive branch and lawmakers, as congressional Democrats move to introduce a war powers measure following US airstrikes on Cuba.",
+    "This dispute is rooted in the 1973 War Powers Resolution, which lawmakers enacted after secret bombings in Cambodia revealed how easily presidents could enter foreign conflicts alone.",
+    "The balance between swift executive action and democratic oversight remains an ongoing tug-of-war. Whenever modern commanders-in-chief bypass the legislature to order missile strikes, Congress reaches for the 1973 framework to demand accountability and threaten funding curbs."
    ],
    "qs": [
     [
-     "How did New France's 1685 emergency currency differ materially from Sweden's 1661 banknotes?",
-     "New France used cut-up playing cards with handwritten denominations, whereas Sweden issued printed paper banknotes."
+     "How does the 1973 War Powers Resolution connect to Congress's response to recent airstrikes on Cuba?",
+     "It provides the legal tool that allows lawmakers to challenge presidential military action undertaken without congressional consultation."
     ]
    ],
    "src": []
@@ -223,22 +231,22 @@
   {
    "h": 21,
    "t": "Night recap",
-   "title": "Night Recap",
+   "title": "Night recap",
    "body": [
-    "Let's wrap up today's learning journey with a final review."
+    "Review the big ideas from today's stories and news reports before winding down."
    ],
    "qs": [
     [
-     "Why did Donald Trump refuse to sign the congressional bill limiting AI chip exports?",
-     "He claimed it would damage US-China relations and trigger a large-scale trade war."
+     "How did the islanders of Yap establish that physical possession of stone money was unnecessary for trade?",
+     "They treated currency as a collective mental record and agreement, even valuing a stone that was lost beneath the sea."
     ],
     [
-     "What unexpected material did colonial administrators in New France use as official money in 1685?",
-     "Playing cards."
+     "Why does neither Egypt nor Sudan assert sovereignty over Bir Tawil?",
+     "Because claiming it under colonial border agreements would invalidate their claim to the larger and more valuable Hala'ib Triangle."
     ],
     [
-     "What weapon type did Ukraine use in its recent successful strike on Russia, as announced by Zelensky?",
-     "Home-grown ballistic and cruise missiles."
+     "What explanation did Vladimir Putin give to Finland's president regarding the cruise missile incursion into Finnish airspace?",
+     "He claimed it entered Finnish airspace due to a technical error."
     ]
    ],
    "src": []

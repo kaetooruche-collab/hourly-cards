@@ -1125,5 +1125,54 @@
   "q": "What natural phenomenon replaced Earth's rotation to define the standard length of a second?",
   "a": "The steady microwave oscillations of caesium-133 atoms.",
   "type": "Story"
+ },
+ {
+  "date": "2026-12-28",
+  "title": "The playing cards that saved a starving colony",
+  "q": "Why did colonial administrators in New France issue playing cards as official currency in 1685?",
+  "a": "A delayed shipment from France left the colony completely out of gold and silver coins to pay troops.",
+  "type": "Story"
+ },
+ {
+  "date": "2026-12-28",
+  "title": "Trump says he will not sign chip bill",
+  "q": "Why did Donald Trump refuse to sign the congressional bill limiting AI chip exports?",
+  "a": "He claimed it would damage US-China relations and trigger a large-scale trade war.",
+  "type": "News"
+ },
+ {
+  "date": "2026-12-28",
+  "title": "The giant copper coins that broke Swedish pockets",
+  "q": "Why did seventeenth-century Sweden issue Europe's first paper banknotes?",
+  "a": "Because its official copper coins were so impractically heavy—weighing up to twenty kilograms—that people needed wheelbarrows to carry everyday funds.",
+  "type": "Story"
+ },
+ {
+  "date": "2026-12-28",
+  "title": "Singapore charges Megaspeed in Nvidia chip scandal",
+  "q": "Which country charged the firm Megaspeed in connection with the Nvidia chip scandal?",
+  "a": "Singapore.",
+  "type": "News"
+ },
+ {
+  "date": "2026-12-28",
+  "title": "The island that switches countries twice a year",
+  "q": "How do France and Spain share sovereignty over Pheasant Island?",
+  "a": "They alternate control every six months under a joint condominium agreement dating back to 1659.",
+  "type": "Story"
+ },
+ {
+  "date": "2026-12-28",
+  "title": "Zelensky hails home-grown missile strike",
+  "q": "What type of weapons did Ukraine use in its recent strike against Russia, according to Zelensky?",
+  "a": "Only Ukrainian-made ballistic and cruise missiles.",
+  "type": "News"
+ },
+ {
+  "date": "2026-12-28",
+  "title": "The doctor who washed his hands into history",
+  "q": "What hygiene procedure did Ignaz Semmelweis introduce to dramatically reduce maternity ward death rates in Vienna?",
+  "a": "Washing hands and surgical instruments in a chlorinated lime solution.",
+  "type": "Story"
  }
 ]
