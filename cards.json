@@ -1,14 +1,14 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "cards": [
   {
    "h": 9,
    "t": "Story",
    "title": "The giant stones rolled into wealth",
    "body": [
-    "On the Micronesian island of Yap, money was once carved out of solid limestone. Some of these circular stones, called Rai, were over three meters wide and weighed several tons.",
-    "Because moving them was dangerous and often impossible, the islanders relied on pure social consensus. When a stone changed hands, everyone in the village was simply informed of the new owner.",
-    "The most famous stone was lost at sea during a storm while being transported. When the divers survived and testified it had existed, the community agreed its value remained intact—even though it lay unseen on the ocean floor."
+    "Long before modern banking, the islanders of Yap in Micronesia used massive, wheel-shaped limestone rocks called Rai stones as currency. Because these stones were far too heavy to carry around, transactions were completed simply by updating the community's shared oral history regarding who owned which rock.",
+    "In one famous historical instance, a large Rai stone sank to the ocean floor while being transported on a boat. Yet, the community continued to trade and spend it because everyone agreed on its ownership. Physical possession meant nothing compared to collective trust.",
+    "What makes this ancient system surprisingly relevant to modern economics?"
    ],
    "qs": [
     [
@@ -21,40 +21,43 @@
   {
    "h": 10,
    "t": "News",
-   "title": "Putin admits missile crossed into Finnish airspace",
+   "title": "Democrats push back on US strikes in Cuba",
    "body": [
-    "Russian President Vladimir Putin admitted that a Russian cruise missile entered Finnish airspace. He claimed the incursion was caused by a technical error during military operations.",
-    "The admission followed a direct phone conversation between Putin and Finnish President Alexander Stubb.",
-    "As background, the incident follows earlier accusations by Finland's defence minister that Russia committed an airspace violation, coming just days after Finnish forces shot down a suspected missile. Stubb emphasized the seriousness of border violations, while Moscow insisted the trajectory was unintentional."
+    "Top US Democrats have threatened to curb military funding and push a war powers measure after expressing deep dissatisfaction with the administration's justifications for military strikes on a Havana shipyard. The action has left local residents anxious about future escalations.",
+    "Background: The strikes follow heightened tensions and previous US assessments branding the Cuban regime shaky. Meanwhile, UN Secretary-General António Guterres claimed the military actions were in violation of international law, a charge disputed by Washington officials who maintain they are in daily talks with Havana."
    ],
    "qs": [
     [
-     "What reason did Vladimir Putin give for a Russian cruise missile entering Finnish airspace?",
-     "He claimed it was caused by a technical error."
+     "What action did top Democrats threaten to take if unsatisfied with the justification for strikes on Cuba?",
+     "They threatened to curb military funding and push a war powers measure."
     ]
    ],
    "src": [
     [
-     "BBC: Putin admits Russian cruise missile entered Finnish airspace",
-     "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss"
+     "BBC: Trump says US talking to Cuba 'on daily basis' after strikes",
+     "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss"
+    ],
+    [
+     "BBC: Democrats push war powers measure after Trump's strikes on Cuba",
+     "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss"
     ]
    ]
   },
   {
    "h": 11,
    "t": "Recall",
-   "title": "Morning recall",
+   "title": "Recall: Rai stones and Cuba strikes",
    "body": [
-    "Check your knowledge on today's money story and yesterday's Ukrainian strikes."
+    "Let's check your memory on recent ideas."
    ],
    "qs": [
     [
-     "What traditional material was used to carve the massive Rai currency stones on the island of Yap?",
-     "Limestone."
+     "Why did a Rai stone on Yap maintain its ownership value even after sinking into the ocean?",
+     "Because the community maintained a shared oral consensus about its ownership without needing physical possession."
     ],
     [
-     "What type of weapons did Ukraine use in its recent strike against Russia, according to President Zelensky?",
-     "Only Ukrainian-made ballistic and cruise missiles."
+     "What action did top Democrats threaten after the US strikes on Cuba?",
+     "To curb military funding and push a war powers measure."
     ]
    ],
    "src": []
@@ -64,9 +67,9 @@
    "t": "Story",
    "title": "The desert kingdom no nation wants",
    "body": [
-    "Between Egypt and Sudan lies Bir Tawil, an 800-square-mile wedge of desolate desert. It is one of the only habitable places on Earth that no recognized nation claims.",
-    "This strange situation exists because of conflicting historical borders. In 1899, Britain drew a straight boundary along the 22nd parallel, putting Bir Tawil in Sudan. In 1902, Britain drew a separate administrative boundary that placed Bir Tawil under Egypt, while giving Sudan the valuable, coastal Hala'ib Triangle.",
-    "Today, international law forces each country to pick one border. If either nation claims Bir Tawil, it must forfeit its claim to the far more lucrative Hala'ib region."
+    "Stretching across 2,060 square kilometres of harsh North African desert lies Bir Tawil, a patch of land that no internationally recognized country claims. Both Egypt and Sudan draw their official borders in a way that leaves this arid territory entirely outside their respective domains.",
+    "The reason is a legal puzzle rooted in colonial map-making. Claiming Bir Tawil would force either nation to forfeit their legal claim to the much larger and resource-rich Hala'ib Triangle nearby. Consequently, it remains one of the few places on Earth where nobody rules.",
+    "Which neighboring territory prevents Egypt and Sudan from claiming Bir Tawil?"
    ],
    "qs": [
     [
@@ -79,40 +82,39 @@
   {
    "h": 13,
    "t": "News",
-   "title": "Democrats push war powers vote after Cuba strikes",
+   "title": "Google suffers Christmas cyber-attack",
    "body": [
-    "Top Democratic lawmakers announced plans to push a war powers measure following military strikes launched against Cuba by the Trump administration.",
-    "Democrats stated they are unsatisfied with the administration's legal and security justifications for carrying out the strikes. Lawmakers warned that if the White House does not provide sufficient answers, Congress could move to curb military funding.",
-    "As background, the strikes follow growing diplomatic friction. Days earlier, US UN Ambassador Mike Waltz drew attention by publicly calling Cuba's regime 'shaky' amid reported military activity in the region."
+    "Google announced that cutting-edge AI code was stolen during a sophisticated cyber-attack over the Christmas holidays. The breach highlights a growing wave of digital intrusions tied to the rapid evolution of advanced artificial intelligence systems.",
+    "Background: Cybersecurity experts have increasingly warned about vulnerabilities as malicious actors target high-value technical assets. Google has not yet detailed the full extent of the stolen code, and investigators are working to trace the origins of the holiday hack."
    ],
    "qs": [
     [
-     "What action did top Democrats threaten to take if unsatisfied with the justification for strikes on Cuba?",
-     "They threatened to curb military funding and push a war powers measure."
+     "What was stolen from Google during the Christmas cyber-attack?",
+     "Cutting-edge AI code."
     ]
    ],
    "src": [
     [
-     "BBC: Democrats push war powers measure after Trump's strikes on Cuba",
-     "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss"
+     "BBC: Google says cutting-edge AI code stolen in Christmas hack",
+     "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
     ]
    ]
   },
   {
    "h": 14,
    "t": "Recall",
-   "title": "Midday recall",
+   "title": "Recall: Bir Tawil and Google's breach",
    "body": [
-    "Test your memory on today's border geography and media bans from earlier this week."
+    "Time to review some recent geography and tech news."
    ],
    "qs": [
     [
-     "Which two nations refuse to claim the desert region of Bir Tawil?",
-     "Egypt and Sudan."
+     "Why do Egypt and Sudan both avoid claiming Bir Tawil?",
+     "Because doing so would mean forfeiting their claim to the much larger Hala'ib Triangle."
     ],
     [
-     "Which international news broadcaster was banned from operating in Pakistan?",
-     "Al Jazeera."
+     "What valuable digital asset did Google report stolen in a Christmas cyber-attack?",
+     "Cutting-edge AI code."
     ]
    ],
    "src": []
@@ -122,9 +124,9 @@
    "t": "Story",
    "title": "The law born from secret bombings",
    "body": [
-    "During the Vietnam War, the White House conducted a massive, covert bombing campaign across neutral Cambodia without congressional knowledge or approval. When the truth became public, lawmakers were furious at how unchecked presidential war-making had become.",
-    "In 1973, Congress passed the War Powers Resolution to reassert its constitutional authority over military conflicts. President Richard Nixon vetoed the bill, calling it an unconstitutional restriction on the commander-in-chief.",
-    "Congress overrode Nixon's veto with a two-thirds majority. The statute mandated that presidents must notify Congress within 48 hours of deploying troops and withdraw forces within 60 days unless lawmakers grant explicit approval."
+    "In 1973, the United States Congress passed the War Powers Resolution over a presidential veto to curb the executive branch's ability to wage unchecked military conflicts abroad. The legislation was a direct reaction to revelations about a secret, unauthorized US bombing campaign in neutral Cambodia during the Vietnam War.",
+    "The law requires a president to notify Congress within 48 hours of deploying military forces into armed conflict and mandates an automatic withdrawal within sixty days unless Congress explicitly authorizes the action or declares war.",
+    "What covert military operation during the Vietnam War prompted the creation of the War Powers Resolution?"
    ],
    "qs": [
     [
@@ -137,40 +139,39 @@
   {
    "h": 16,
    "t": "News",
-   "title": "Student-led movement claims victory in Serbian election",
+   "title": "South Korea ends foreign adoptions after 70 years",
    "body": [
-    "A student-led political movement in Serbia declared victory in the country's presidential election after preliminary tallies indicated a historic landslide.",
-    "Radomir Saicic, running as the candidate for the Student List, secured 83.7% of the vote, according to initial figures released by the independent election monitoring group CRTA.",
-    "The vote follows a period of heightened domestic instability and protests in Serbia. In previous weeks, public outrage had surged following a fatal industrial explosion at an arms factory that killed 20 people and prompted international investigations into official negligence."
+    "South Korea is set to conclude the year without a single foreign adoption for the first time in seventy years, marking a historic shift for a nation that sent roughly 170,000 children abroad since the 1950s.",
+    "Background: Following the Korean War, international adoptions became a major channel for placing children, but domestic policy shifts and economic development have gradually transformed the country's child welfare systems. Campaigners note this milestone closes a massive chapter in global social history."
    ],
    "qs": [
     [
-     "Who won the Serbian presidential election according to preliminary data from election monitor CRTA?",
-     "Student List candidate Radomir Saicic."
+     "About how many children were sent abroad for adoption from South Korea since the 1950s?",
+     "Some 170,000 children and babies."
     ]
    ],
    "src": [
     [
-     "BBC: Serbia's student-led movement declares victory in presidential election",
-     "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss"
+     "BBC: South Korea set to end year with no foreign adoptions, for first time in 70 years",
+     "https://www.bbc.co.uk/news/articles/cqkggzx1818ro?at_medium=RSS&at_campaign=rss"
     ]
    ]
   },
   {
    "h": 17,
    "t": "Recall",
-   "title": "Afternoon recall",
+   "title": "Recall: War powers and South Korean adoptions",
    "body": [
-    "Review the legislative checks on armed conflict and congressional decisions from last week."
+    "Let's test your grasp of recent history and current events."
    ],
    "qs": [
     [
-     "Within how many hours must a US president notify Congress after committing armed forces to hostilities under the War Powers Resolution?",
-     "Within 48 hours."
+     "Which covert military campaign during the Vietnam War sparked the 1973 War Powers Resolution?",
+     "The secret US bombing campaign in neutral Cambodia."
     ],
     [
-     "What controversial wagers did the US Congress vote to ban on prediction platforms?",
-     "Bets on war and human deaths."
+     "Approximately how many children did South Korea send abroad for adoption since the 1950s?",
+     "About 170,000 children and babies."
     ]
    ],
    "src": []
@@ -180,9 +181,9 @@
    "t": "Story",
    "title": "The doctor who gave away the polio vaccine",
    "body": [
-    "In the early 1950s, polio terrified families across the world, paralyzing tens of thousands of children every year. When Dr. Jonas Salk developed the first safe and effective vaccine in 1955, it became an instant global sensation.",
-    "Patent lawyers and pharmaceutical executives urged Salk to file for exclusive patent rights. Wall Street analysts estimated the patent would have earned him around $7 billion in today's money.",
-    "Instead, Salk famously replied during a television interview: 'Could you patent the sun?' By refusing to patent the formula, Salk ensured laboratories worldwide could produce the life-saving medicine cheaply and without paying licensing royalties."
+    "In 1955, Dr. Jonas Salk successfully developed the first safe and effective polio vaccine, which had paralyzed and killed thousands of children annually. When a television interviewer famously asked him who owned the patent to his revolutionary formula, Salk gave an unforgettable reply: \"Well, the people, I would say. There is no patent. Could you patent the sun?\"",
+    "By refusing to patent his vaccine, Salk ensured that pharmaceutical companies could manufacture it cheaply and distribute it globally without paying royalties, saving millions from crippling disease.",
+    "Why did Dr. Jonas Salk refuse to patent his polio vaccine in 1955?"
    ],
    "qs": [
     [
@@ -195,18 +196,18 @@
   {
    "h": 19,
    "t": "Recall",
-   "title": "Evening recall",
+   "title": "Recall: Polio vaccine patent and past milestones",
    "body": [
-    "Review today's election developments and tech news from yesterday."
+    "A quick check on historical medical breakthroughs and previous week highlights."
    ],
    "qs": [
     [
-     "What percentage of the vote was student candidate Radomir Saicic reported to have won in preliminary election data?",
-     "83.7 percent."
+     "Why did Dr. Jonas Salk refuse to patent his polio vaccine in 1955?",
+     "He believed the vaccine belonged to the public and wanted it manufactured cheaply worldwide without royalties."
     ],
     [
-     "Which technology firm was charged in Singapore in connection with the Nvidia AI chip smuggling scandal?",
-     "Megaspeed."
+     "What hygiene procedure did Ignaz Semmelweis introduce to dramatically reduce maternity ward death rates in Vienna?",
+     "Washing hands and surgical instruments in a chlorinated lime solution."
     ]
    ],
    "src": []
@@ -214,16 +215,14 @@
   {
    "h": 20,
    "t": "Connect",
-   "title": "Checks on executive military power",
+   "title": "Connect: Secrets and public welfare",
    "body": [
-    "Today's news highlights a direct confrontation between the executive branch and lawmakers, as congressional Democrats move to introduce a war powers measure following US airstrikes on Cuba.",
-    "This dispute is rooted in the 1973 War Powers Resolution, which lawmakers enacted after secret bombings in Cambodia revealed how easily presidents could enter foreign conflicts alone.",
-    "The balance between swift executive action and democratic oversight remains an ongoing tug-of-war. Whenever modern commanders-in-chief bypass the legislature to order missile strikes, Congress reaches for the 1973 framework to demand accountability and threaten funding curbs."
+    "How do Jonas Salk's public-minded vaccine distribution and the ongoing debates over modern state transparency connect?"
    ],
    "qs": [
     [
-     "How does the 1973 War Powers Resolution connect to Congress's response to recent airstrikes on Cuba?",
-     "It provides the legal tool that allows lawmakers to challenge presidential military action undertaken without congressional consultation."
+     "What common theme links Jonas Salk's refusal to patent the polio vaccine and the public scrutiny over state military actions?",
+     "Both involve tensions between institutional secrecy or private ownership and the fundamental well-being of the general public."
     ]
    ],
    "src": []
@@ -231,22 +230,22 @@
   {
    "h": 21,
    "t": "Night recap",
-   "title": "Night recap",
+   "title": "Night recap: Today's core takeaways",
    "body": [
-    "Review the big ideas from today's stories and news reports before winding down."
+    "Let's lock in everything you learned today before you sign off."
    ],
    "qs": [
     [
-     "How did the islanders of Yap establish that physical possession of stone money was unnecessary for trade?",
-     "They treated currency as a collective mental record and agreement, even valuing a stone that was lost beneath the sea."
+     "Why did the Rai stones of Yap retain their value even after sinking into the ocean?",
+     "Because the community maintained a shared oral consensus about ownership."
     ],
     [
-     "Why does neither Egypt nor Sudan assert sovereignty over Bir Tawil?",
-     "Because claiming it under colonial border agreements would invalidate their claim to the larger and more valuable Hala'ib Triangle."
+     "What tech asset did Google report stolen in a Christmas cyber-attack?",
+     "Cutting-edge AI code."
     ],
     [
-     "What explanation did Vladimir Putin give to Finland's president regarding the cruise missile incursion into Finnish airspace?",
-     "He claimed it entered Finnish airspace due to a technical error."
+     "What historic milestone did South Korea reach regarding foreign adoptions at the close of the year?",
+     "It is set to end the year with no foreign adoptions for the first time in 70 years."
     ]
    ],
    "src": []
