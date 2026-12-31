@@ -1,16 +1,210 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "cards": [
   {
    "h": 9,
    "t": "Story",
-   "title": "The giant stones rolled into wealth",
+   "title": "The notched sticks that burned down Parliament",
    "body": [
-    "Long before modern banking, the islanders of Yap in Micronesia used massive, wheel-shaped limestone rocks called Rai stones as currency. Because these stones were far too heavy to carry around, transactions were completed simply by updating the community's shared oral history regarding who owned which rock.",
-    "In one famous historical instance, a large Rai stone sank to the ocean floor while being transported on a boat. Yet, the community continued to trade and spend it because everyone agreed on its ownership. Physical possession meant nothing compared to collective trust.",
-    "What makes this ancient system surprisingly relevant to modern economics?"
+    "In medieval England, official money took the form of polished hazelwood branches called tally sticks. A treasury clerk notched financial debts across the wood before splitting the branch lengthwise down the middle. One half went to the debtor, while the creditor kept the longer piece, known as the \"stock\"—the origin of today's financial term \"stockholder.\"",
+    "These sticks circulated as reliable currency for centuries because counterfeiting the unique, organic wood grain was virtually impossible. When the British Treasury finally abolished the obsolete system in 1834, workers shoved cartloads of dry tally sticks into basement stoves beneath the House of Lords. The raging fire overheated the chimneys, accidentally incinerating both Houses of Parliament."
    ],
    "qs": [
+    [
+     "Why did medieval tally sticks serve as tamper-proof receipts and currency?",
+     "Because when split lengthwise, the unique grain and cut notches had to match up perfectly between both halves."
+    ]
+   ],
+   "src": []
+  },
+  {
+   "h": 10,
+   "t": "News",
+   "title": "US signs ban on Chinese cars",
+   "body": [
+    "Washington has enacted a sweeping ban on Chinese-manufactured cars from entering the American domestic market, representing one of the largest regulatory interventions in the auto industry in decades. President Donald Trump signed the legislation into law this morning.",
+    "Lawmakers supported the measure due to growing concerns over national security risks posed by computerized connected vehicles, as well as the protection of domestic factory jobs. Proponents argue the prohibition prevents dependence on foreign supply chains, though critics caution that retaliatory trade barriers could follow."
+   ],
+   "qs": [
+    [
+     "What two main concerns led Washington to ban Chinese cars from the US market?",
+     "National security concerns and the protection of domestic jobs."
+    ]
+   ],
+   "src": [
+    [
+     "BBC: Trump signs legislation to ban Chinese cars from US market",
+     "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
+    ],
+    [
+     "BBC: Trump signs legislation to ban Chinese cars from US market",
+     "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
+    ]
+   ]
+  },
+  {
+   "h": 11,
+   "t": "Recall",
+   "title": "Morning recall",
+   "body": [
+    "Let's test what you've learned from today and yesterday."
+   ],
+   "qs": [
+    [
+     "Why did medieval tally sticks serve as tamper-proof receipts and currency?",
+     "Because when split lengthwise, the unique grain and cut notches had to match up perfectly between both halves."
+    ],
+    [
+     "About how many children were sent abroad for adoption from South Korea since the 1950s?",
+     "Some 170,000 children and babies."
+    ]
+   ],
+   "src": []
+  },
+  {
+   "h": 12,
+   "t": "Story",
+   "title": "The town stitched together by twenty-four borders",
+   "body": [
+    "Walking down a single street in Baarle can take a pedestrian across an international border dozens of times. The municipality is split between Baarle-Nassau in the Netherlands and Baarle-Hertog in Belgium, creating an intricate puzzle of twenty-two Belgian exclaves—pieces of territory separated from the main country—surrounded entirely by Dutch soil.",
+    "The complex boundaries date back to medieval feudal land trades in 1198. Modern authorities marked the zigzagging border across pavements and living rooms using white metal studs. By civic custom, a building is governed by the country where its front door opens, prompting several homeowners to shift their front entrances to change tax jurisdictions."
+   ],
+   "qs": [
+    [
+     "How do authorities determine which country's laws apply to a house split by the border in Baarle?",
+     "The location of the building's front door determines whether Dutch or Belgian jurisdiction applies."
+    ]
+   ],
+   "src": []
+  },
+  {
+   "h": 13,
+   "t": "News",
+   "title": "California's Rose Parade postponed in historic first",
+   "body": [
+    "For the first time in its 137-year history, California's world-famous Rose Parade has been postponed due to extreme weather. The iconic New Year's Day procession through Pasadena, renowned for lavish floats covered in fresh flowers, was halted after a fierce storm battered the state with flash floods and high winds.",
+    "Forecasters warn that heavy rain and mountain snow will persist into the new year, disrupting regional travel and festivities. Organizers confirmed that proceeding outdoors posed serious safety risks for spectators and participants."
+   ],
+   "qs": [
+    [
+     "Why was California's Rose Parade postponed for the first time in its 137-year history?",
+     "A relentless winter storm brought heavy rain and flooding, making it unsafe for spectators and floral floats."
+    ]
+   ],
+   "src": [
+    [
+     "BBC: California's Rose Parade postponed for first time ever over relentless storm",
+     "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss"
+    ],
+    [
+     "BBC: California's Rose Parade postponed for first time ever over relentless storm",
+     "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss"
+    ]
+   ]
+  },
+  {
+   "h": 14,
+   "t": "Recall",
+   "title": "Midday recall",
+   "body": [
+    "A quick check on topics from earlier today and three days ago."
+   ],
+   "qs": [
+    [
+     "Why did Donald Trump refuse to sign the congressional bill limiting AI chip exports?",
+     "He claimed it would damage US-China relations and trigger a large-scale trade war."
+    ],
+    [
+     "What two main concerns led Washington to ban Chinese cars from the US market?",
+     "National security concerns and the protection of domestic jobs."
+    ]
+   ],
+   "src": []
+  },
+  {
+   "h": 15,
+   "t": "Story",
+   "title": "The secret backchannel that averted nuclear war",
+   "body": [
+    "In October 1962, the Cold War pushed humanity toward nuclear disaster after American reconnaissance planes detected Soviet ballistic missile launchpads in Cuba. Rather than launching immediate airstrikes as military advisors urged, President John F. Kennedy instituted a naval quarantine—an armed blockade encircling the island.",
+    "While both superpowers traded public threats, the crisis defused through a secret backchannel between Robert F. Kennedy and Soviet Ambassador Anatoly Dobrynin. Soviet Premier Nikita Khrushchev agreed to dismantle the Cuban missiles under UN inspection. In exchange, Kennedy publicly promised never to invade Cuba and secretly agreed to withdraw American Jupiter missiles based in Turkey."
+   ],
+   "qs": [
+    [
+     "What secret concession did the United States make to resolve the 1962 Cuban Missile Crisis?",
+     "The US secretly agreed to remove its Jupiter nuclear missiles from Turkey."
+    ]
+   ],
+   "src": []
+  },
+  {
+   "h": 16,
+   "t": "News",
+   "title": "Snapchat owner agrees to $500m child safety settlement",
+   "body": [
+    "Snap Inc., the corporate parent of social media platform Snapchat, has agreed to pay up to $500 million to settle legal claims over child safety in the United States. Regulators and advocates accused the company of deploying addictive designs that exposed young users to mental health harms and online exploitation.",
+    "Under the agreement, the company committed to implementing protective safeguards for teenagers across several US states. These features include enforceable daily screen-time limits and stricter parental controls, addressing nationwide scrutiny over youth social media use."
+   ],
+   "qs": [
+    [
+     "What new teen safety feature did Snapchat's parent company agree to introduce under its $500m settlement?",
+     "Daily screen-time limits for teenagers in select US states."
+    ]
+   ],
+   "src": [
+    [
+     "BBC: Snapchat owner agrees to pay up to $500m in US child safety settlement",
+     "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss"
+    ]
+   ]
+  },
+  {
+   "h": 17,
+   "t": "Recall",
+   "title": "Afternoon recall",
+   "body": [
+    "Testing your memory of today's geography and last week's diplomacy."
+   ],
+   "qs": [
+    [
+     "How long is the extended US-China trade truce?",
+     "Six months."
+    ],
+    [
+     "How do authorities determine which country's laws apply to a house split by the border in Baarle?",
+     "The location of the building's front door determines whether Dutch or Belgian jurisdiction applies."
+    ]
+   ],
+   "src": []
+  },
+  {
+   "h": 18,
+   "t": "Story",
+   "title": "The immortal cells that reshaped modern medicine",
+   "body": [
+    "In 1951, a doctor at Johns Hopkins Hospital collected a biopsy from Henrietta Lacks, a young mother dying of cervical cancer. At the time, human cells cultured in laboratory dishes consistently perished within days. However, Lacks's malignant cells did something unprecedented: they doubled every twenty-four hours and never stopped multiplying.",
+    "Known as \"HeLa\" cells, this first immortal human cell line revolutionized medical science. Researchers utilized them to develop the polio vaccine, analyze human genetics, and pioneer cancer therapies. Lacks died without knowing her tissue had survived, and her family remained uninformed for decades while her cells drove countless global breakthroughs."
+   ],
+   "qs": [
+    [
+     "What made Henrietta Lacks's cancer cells unique for biomedical research?",
+     "They were immortal, continuing to divide and reproduce indefinitely in laboratory culture."
+    ]
+   ],
+   "src": []
+  },
+  {
+   "h": 19,
+   "t": "Recall",
+   "title": "Check-in recall",
+   "body": [
+    "Reflect on today's Cold War diplomacy and island currencies."
+   ],
+   "qs": [
+    [
+     "What secret concession did the United States make to resolve the 1962 Cuban Missile Crisis?",
+     "The US secretly agreed to remove its Jupiter nuclear missiles from Turkey."
+    ],
     [
      "Why did a Rai stone on Yap maintain its value even after sinking to the bottom of the ocean?",
      "Because the community maintained a shared consensus about its existence and ownership, meaning physical possession was not required to spend it."
@@ -19,210 +213,17 @@
    "src": []
   },
   {
-   "h": 10,
-   "t": "News",
-   "title": "Democrats push back on US strikes in Cuba",
-   "body": [
-    "Top US Democrats have threatened to curb military funding and push a war powers measure after expressing deep dissatisfaction with the administration's justifications for military strikes on a Havana shipyard. The action has left local residents anxious about future escalations.",
-    "Background: The strikes follow heightened tensions and previous US assessments branding the Cuban regime shaky. Meanwhile, UN Secretary-General António Guterres claimed the military actions were in violation of international law, a charge disputed by Washington officials who maintain they are in daily talks with Havana."
-   ],
-   "qs": [
-    [
-     "What action did top Democrats threaten to take if unsatisfied with the justification for strikes on Cuba?",
-     "They threatened to curb military funding and push a war powers measure."
-    ]
-   ],
-   "src": [
-    [
-     "BBC: Trump says US talking to Cuba 'on daily basis' after strikes",
-     "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss"
-    ],
-    [
-     "BBC: Democrats push war powers measure after Trump's strikes on Cuba",
-     "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss"
-    ]
-   ]
-  },
-  {
-   "h": 11,
-   "t": "Recall",
-   "title": "Recall: Rai stones and Cuba strikes",
-   "body": [
-    "Let's check your memory on recent ideas."
-   ],
-   "qs": [
-    [
-     "Why did a Rai stone on Yap maintain its ownership value even after sinking into the ocean?",
-     "Because the community maintained a shared oral consensus about its ownership without needing physical possession."
-    ],
-    [
-     "What action did top Democrats threaten after the US strikes on Cuba?",
-     "To curb military funding and push a war powers measure."
-    ]
-   ],
-   "src": []
-  },
-  {
-   "h": 12,
-   "t": "Story",
-   "title": "The desert kingdom no nation wants",
-   "body": [
-    "Stretching across 2,060 square kilometres of harsh North African desert lies Bir Tawil, a patch of land that no internationally recognized country claims. Both Egypt and Sudan draw their official borders in a way that leaves this arid territory entirely outside their respective domains.",
-    "The reason is a legal puzzle rooted in colonial map-making. Claiming Bir Tawil would force either nation to forfeit their legal claim to the much larger and resource-rich Hala'ib Triangle nearby. Consequently, it remains one of the few places on Earth where nobody rules.",
-    "Which neighboring territory prevents Egypt and Sudan from claiming Bir Tawil?"
-   ],
-   "qs": [
-    [
-     "Why do both Egypt and Sudan refuse to claim the territory of Bir Tawil?",
-     "Claiming Bir Tawil under their preferred historical border would force them to forfeit the much larger and valuable coastal Hala'ib Triangle."
-    ]
-   ],
-   "src": []
-  },
-  {
-   "h": 13,
-   "t": "News",
-   "title": "Google suffers Christmas cyber-attack",
-   "body": [
-    "Google announced that cutting-edge AI code was stolen during a sophisticated cyber-attack over the Christmas holidays. The breach highlights a growing wave of digital intrusions tied to the rapid evolution of advanced artificial intelligence systems.",
-    "Background: Cybersecurity experts have increasingly warned about vulnerabilities as malicious actors target high-value technical assets. Google has not yet detailed the full extent of the stolen code, and investigators are working to trace the origins of the holiday hack."
-   ],
-   "qs": [
-    [
-     "What was stolen from Google during the Christmas cyber-attack?",
-     "Cutting-edge AI code."
-    ]
-   ],
-   "src": [
-    [
-     "BBC: Google says cutting-edge AI code stolen in Christmas hack",
-     "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
-    ]
-   ]
-  },
-  {
-   "h": 14,
-   "t": "Recall",
-   "title": "Recall: Bir Tawil and Google's breach",
-   "body": [
-    "Time to review some recent geography and tech news."
-   ],
-   "qs": [
-    [
-     "Why do Egypt and Sudan both avoid claiming Bir Tawil?",
-     "Because doing so would mean forfeiting their claim to the much larger Hala'ib Triangle."
-    ],
-    [
-     "What valuable digital asset did Google report stolen in a Christmas cyber-attack?",
-     "Cutting-edge AI code."
-    ]
-   ],
-   "src": []
-  },
-  {
-   "h": 15,
-   "t": "Story",
-   "title": "The law born from secret bombings",
-   "body": [
-    "In 1973, the United States Congress passed the War Powers Resolution over a presidential veto to curb the executive branch's ability to wage unchecked military conflicts abroad. The legislation was a direct reaction to revelations about a secret, unauthorized US bombing campaign in neutral Cambodia during the Vietnam War.",
-    "The law requires a president to notify Congress within 48 hours of deploying military forces into armed conflict and mandates an automatic withdrawal within sixty days unless Congress explicitly authorizes the action or declares war.",
-    "What covert military operation during the Vietnam War prompted the creation of the War Powers Resolution?"
-   ],
-   "qs": [
-    [
-     "What secret military operation prompted the US Congress to pass the War Powers Resolution in 1973?",
-     "The covert US bombing campaign in neutral Cambodia during the Vietnam War."
-    ]
-   ],
-   "src": []
-  },
-  {
-   "h": 16,
-   "t": "News",
-   "title": "South Korea ends foreign adoptions after 70 years",
-   "body": [
-    "South Korea is set to conclude the year without a single foreign adoption for the first time in seventy years, marking a historic shift for a nation that sent roughly 170,000 children abroad since the 1950s.",
-    "Background: Following the Korean War, international adoptions became a major channel for placing children, but domestic policy shifts and economic development have gradually transformed the country's child welfare systems. Campaigners note this milestone closes a massive chapter in global social history."
-   ],
-   "qs": [
-    [
-     "About how many children were sent abroad for adoption from South Korea since the 1950s?",
-     "Some 170,000 children and babies."
-    ]
-   ],
-   "src": [
-    [
-     "BBC: South Korea set to end year with no foreign adoptions, for first time in 70 years",
-     "https://www.bbc.co.uk/news/articles/cqkggzx1818ro?at_medium=RSS&at_campaign=rss"
-    ]
-   ]
-  },
-  {
-   "h": 17,
-   "t": "Recall",
-   "title": "Recall: War powers and South Korean adoptions",
-   "body": [
-    "Let's test your grasp of recent history and current events."
-   ],
-   "qs": [
-    [
-     "Which covert military campaign during the Vietnam War sparked the 1973 War Powers Resolution?",
-     "The secret US bombing campaign in neutral Cambodia."
-    ],
-    [
-     "Approximately how many children did South Korea send abroad for adoption since the 1950s?",
-     "About 170,000 children and babies."
-    ]
-   ],
-   "src": []
-  },
-  {
-   "h": 18,
-   "t": "Story",
-   "title": "The doctor who gave away the polio vaccine",
-   "body": [
-    "In 1955, Dr. Jonas Salk successfully developed the first safe and effective polio vaccine, which had paralyzed and killed thousands of children annually. When a television interviewer famously asked him who owned the patent to his revolutionary formula, Salk gave an unforgettable reply: \"Well, the people, I would say. There is no patent. Could you patent the sun?\"",
-    "By refusing to patent his vaccine, Salk ensured that pharmaceutical companies could manufacture it cheaply and distribute it globally without paying royalties, saving millions from crippling disease.",
-    "Why did Dr. Jonas Salk refuse to patent his polio vaccine in 1955?"
-   ],
-   "qs": [
-    [
-     "Why did Dr. Jonas Salk refuse to patent his polio vaccine in 1955?",
-     "He believed the vaccine belonged to the public and wanted it manufactured cheaply worldwide without royalties."
-    ]
-   ],
-   "src": []
-  },
-  {
-   "h": 19,
-   "t": "Recall",
-   "title": "Recall: Polio vaccine patent and past milestones",
-   "body": [
-    "A quick check on historical medical breakthroughs and previous week highlights."
-   ],
-   "qs": [
-    [
-     "Why did Dr. Jonas Salk refuse to patent his polio vaccine in 1955?",
-     "He believed the vaccine belonged to the public and wanted it manufactured cheaply worldwide without royalties."
-    ],
-    [
-     "What hygiene procedure did Ignaz Semmelweis introduce to dramatically reduce maternity ward death rates in Vienna?",
-     "Washing hands and surgical instruments in a chlorinated lime solution."
-    ]
-   ],
-   "src": []
-  },
-  {
    "h": 20,
    "t": "Connect",
-   "title": "Connect: Secrets and public welfare",
+   "title": "Physical boundaries of legal trust",
    "body": [
-    "How do Jonas Salk's public-minded vaccine distribution and the ongoing debates over modern state transparency connect?"
+    "In medieval England, a notched stick of hazelwood served as legal proof of debt because the unique, physical wood grain could not be replicated. Centuries later in Baarle, the physical location of a front door decides whether Dutch or Belgian law regulates a property.",
+    "Both systems demonstrate how societies solve complex jurisdictional and economic disputes without digital bureaucracy. By anchoring authority to unmistakable physical objects—a split stick or an entranceway—communities established transparent rules that anyone could verify at a glance."
    ],
    "qs": [
     [
-     "What common theme links Jonas Salk's refusal to patent the polio vaccine and the public scrutiny over state military actions?",
-     "Both involve tensions between institutional secrecy or private ownership and the fundamental well-being of the general public."
+     "How do medieval tally sticks and Baarle's front doors use physical objects to resolve legal authority?",
+     "Both rely on undeniable physical markers—matching wood grain and entrance placement—to assign legal rights and jurisdiction without complex bureaucracy."
     ]
    ],
    "src": []
@@ -230,22 +231,22 @@
   {
    "h": 21,
    "t": "Night recap",
-   "title": "Night recap: Today's core takeaways",
+   "title": "Night recap",
    "body": [
-    "Let's lock in everything you learned today before you sign off."
+    "Here is your final review of the key stories covered today."
    ],
    "qs": [
     [
-     "Why did the Rai stones of Yap retain their value even after sinking into the ocean?",
-     "Because the community maintained a shared oral consensus about ownership."
+     "Why was California's Rose Parade postponed for the first time in its 137-year history?",
+     "A relentless winter storm brought heavy rain and flooding, making it unsafe for spectators and floral floats."
     ],
     [
-     "What tech asset did Google report stolen in a Christmas cyber-attack?",
-     "Cutting-edge AI code."
+     "What made Henrietta Lacks's cancer cells unique for biomedical research?",
+     "They were immortal, continuing to divide and reproduce indefinitely in laboratory culture."
     ],
     [
-     "What historic milestone did South Korea reach regarding foreign adoptions at the close of the year?",
-     "It is set to end the year with no foreign adoptions for the first time in 70 years."
+     "What new teen safety feature did Snapchat's parent company agree to introduce under its $500m settlement?",
+     "Daily screen-time limits for teenagers in select US states."
     ]
    ],
    "src": []

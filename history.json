@@ -1223,5 +1223,54 @@
   "q": "Why did Dr. Jonas Salk refuse to patent his polio vaccine in 1955?",
   "a": "He believed the vaccine belonged to the public and wanted it manufactured cheaply worldwide without royalties.",
   "type": "Story"
+ },
+ {
+  "date": "2026-12-30",
+  "title": "The giant stones rolled into wealth",
+  "q": "Why did a Rai stone on Yap maintain its value even after sinking to the bottom of the ocean?",
+  "a": "Because the community maintained a shared consensus about its existence and ownership, meaning physical possession was not required to spend it.",
+  "type": "Story"
+ },
+ {
+  "date": "2026-12-30",
+  "title": "Democrats push back on US strikes in Cuba",
+  "q": "What action did top Democrats threaten to take if unsatisfied with the justification for strikes on Cuba?",
+  "a": "They threatened to curb military funding and push a war powers measure.",
+  "type": "News"
+ },
+ {
+  "date": "2026-12-30",
+  "title": "The desert kingdom no nation wants",
+  "q": "Why do both Egypt and Sudan refuse to claim the territory of Bir Tawil?",
+  "a": "Claiming Bir Tawil under their preferred historical border would force them to forfeit the much larger and valuable coastal Hala'ib Triangle.",
+  "type": "Story"
+ },
+ {
+  "date": "2026-12-30",
+  "title": "Google suffers Christmas cyber-attack",
+  "q": "What was stolen from Google during the Christmas cyber-attack?",
+  "a": "Cutting-edge AI code.",
+  "type": "News"
+ },
+ {
+  "date": "2026-12-30",
+  "title": "The law born from secret bombings",
+  "q": "What secret military operation prompted the US Congress to pass the War Powers Resolution in 1973?",
+  "a": "The covert US bombing campaign in neutral Cambodia during the Vietnam War.",
+  "type": "Story"
+ },
+ {
+  "date": "2026-12-30",
+  "title": "South Korea ends foreign adoptions after 70 years",
+  "q": "About how many children were sent abroad for adoption from South Korea since the 1950s?",
+  "a": "Some 170,000 children and babies.",
+  "type": "News"
+ },
+ {
+  "date": "2026-12-30",
+  "title": "The doctor who gave away the polio vaccine",
+  "q": "Why did Dr. Jonas Salk refuse to patent his polio vaccine in 1955?",
+  "a": "He believed the vaccine belonged to the public and wanted it manufactured cheaply worldwide without royalties.",
+  "type": "Story"
  }
 ]
