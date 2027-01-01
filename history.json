@@ -1272,5 +1272,54 @@
   "q": "Why did Dr. Jonas Salk refuse to patent his polio vaccine in 1955?",
   "a": "He believed the vaccine belonged to the public and wanted it manufactured cheaply worldwide without royalties.",
   "type": "Story"
+ },
+ {
+  "date": "2026-12-31",
+  "title": "The notched sticks that burned down Parliament",
+  "q": "Why did medieval tally sticks serve as tamper-proof receipts and currency?",
+  "a": "Because when split lengthwise, the unique grain and cut notches had to match up perfectly between both halves.",
+  "type": "Story"
+ },
+ {
+  "date": "2026-12-31",
+  "title": "US signs ban on Chinese cars",
+  "q": "What two main concerns led Washington to ban Chinese cars from the US market?",
+  "a": "National security concerns and the protection of domestic jobs.",
+  "type": "News"
+ },
+ {
+  "date": "2026-12-31",
+  "title": "The town stitched together by twenty-four borders",
+  "q": "How do authorities determine which country's laws apply to a house split by the border in Baarle?",
+  "a": "The location of the building's front door determines whether Dutch or Belgian jurisdiction applies.",
+  "type": "Story"
+ },
+ {
+  "date": "2026-12-31",
+  "title": "California's Rose Parade postponed in historic first",
+  "q": "Why was California's Rose Parade postponed for the first time in its 137-year history?",
+  "a": "A relentless winter storm brought heavy rain and flooding, making it unsafe for spectators and floral floats.",
+  "type": "News"
+ },
+ {
+  "date": "2026-12-31",
+  "title": "The secret backchannel that averted nuclear war",
+  "q": "What secret concession did the United States make to resolve the 1962 Cuban Missile Crisis?",
+  "a": "The US secretly agreed to remove its Jupiter nuclear missiles from Turkey.",
+  "type": "Story"
+ },
+ {
+  "date": "2026-12-31",
+  "title": "Snapchat owner agrees to $500m child safety settlement",
+  "q": "What new teen safety feature did Snapchat's parent company agree to introduce under its $500m settlement?",
+  "a": "Daily screen-time limits for teenagers in select US states.",
+  "type": "News"
+ },
+ {
+  "date": "2026-12-31",
+  "title": "The immortal cells that reshaped modern medicine",
+  "q": "What made Henrietta Lacks's cancer cells unique for biomedical research?",
+  "a": "They were immortal, continuing to divide and reproduce indefinitely in laboratory culture.",
+  "type": "Story"
  }
 ]

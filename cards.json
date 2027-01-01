@@ -1,18 +1,18 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "cards": [
   {
    "h": 9,
    "t": "Story",
-   "title": "The notched sticks that burned down Parliament",
+   "title": "The compressed tea bricks that bought horses",
    "body": [
-    "In medieval England, official money took the form of polished hazelwood branches called tally sticks. A treasury clerk notched financial debts across the wood before splitting the branch lengthwise down the middle. One half went to the debtor, while the creditor kept the longer piece, known as the \"stock\"—the origin of today's financial term \"stockholder.\"",
-    "These sticks circulated as reliable currency for centuries because counterfeiting the unique, organic wood grain was virtually impossible. When the British Treasury finally abolished the obsolete system in 1834, workers shoved cartloads of dry tally sticks into basement stoves beneath the House of Lords. The raging fire overheated the chimneys, accidentally incinerating both Houses of Parliament."
+    "In imperial China and across Central Asia, people traded slabs of compacted black and green tea instead of metal coins. Pressed under heavy wooden molds and stamped with official marks, these dense tea bricks served as a stable medium of exchange for over a thousand years.",
+    "Tea money carried distinct advantages along the Silk Road. Traders could easily pack the uniform rectangles onto camel caravans, use them to purchase livestock, or shave off pieces to make hot drinks and medicine. In harsh winters, when paper notes or silver coins could neither feed nor warm a traveler, a brick of tea was literally consumable wealth."
    ],
    "qs": [
     [
-     "Why did medieval tally sticks serve as tamper-proof receipts and currency?",
-     "Because when split lengthwise, the unique grain and cut notches had to match up perfectly between both halves."
+     "Why was brick tea preferred over metal coins by nomadic traders in Central Asia?",
+     "It was durable, easy to transport on caravans, and could be consumed as food or medicine during emergencies."
     ]
    ],
    "src": []
@@ -20,25 +20,25 @@
   {
    "h": 10,
    "t": "News",
-   "title": "US signs ban on Chinese cars",
+   "title": "Trump raises auto tariffs on Canada",
    "body": [
-    "Washington has enacted a sweeping ban on Chinese-manufactured cars from entering the American domestic market, representing one of the largest regulatory interventions in the auto industry in decades. President Donald Trump signed the legislation into law this morning.",
-    "Lawmakers supported the measure due to growing concerns over national security risks posed by computerized connected vehicles, as well as the protection of domestic factory jobs. Proponents argue the prohibition prevents dependence on foreign supply chains, though critics caution that retaliatory trade barriers could follow."
+    "US President Donald Trump has escalated an ongoing trade war by raising tariffs on automobiles imported from Canada. A tariff is a tax levied by a government on foreign goods when they cross an international border.",
+    "Industry analysts and trade experts warn that the new duties could disrupt North America's interconnected car manufacturing network, which ranks as the second-largest automotive sector globally behind China."
    ],
    "qs": [
     [
-     "What two main concerns led Washington to ban Chinese cars from the US market?",
-     "National security concerns and the protection of domestic jobs."
+     "Which country did Donald Trump target with higher auto tariffs in a trade war escalation?",
+     "Canada."
     ]
    ],
    "src": [
     [
-     "BBC: Trump signs legislation to ban Chinese cars from US market",
-     "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
+     "BBC: Trump raises US auto tariffs on Canada in trade war escalation",
+     "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
     ],
     [
-     "BBC: Trump signs legislation to ban Chinese cars from US market",
-     "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
+     "BBC: Trump raises US auto tariffs on Canada in trade war escalation",
+     "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
     ]
    ]
   },
@@ -47,16 +47,16 @@
    "t": "Recall",
    "title": "Morning recall",
    "body": [
-    "Let's test what you've learned from today and yesterday."
+    "Test your memory on today's opening cards and recent historical records."
    ],
    "qs": [
     [
-     "Why did medieval tally sticks serve as tamper-proof receipts and currency?",
-     "Because when split lengthwise, the unique grain and cut notches had to match up perfectly between both halves."
+     "Why was brick tea preferred over metal coins by nomadic traders in Central Asia?",
+     "It was durable, easy to transport on caravans, and could be consumed as food or medicine during emergencies."
     ],
     [
-     "About how many children were sent abroad for adoption from South Korea since the 1950s?",
-     "Some 170,000 children and babies."
+     "Why did medieval tally sticks serve as tamper-proof receipts and currency?",
+     "Because when split lengthwise, the unique grain and cut notches had to match up perfectly between both halves."
     ]
    ],
    "src": []
@@ -64,15 +64,15 @@
   {
    "h": 12,
    "t": "Story",
-   "title": "The town stitched together by twenty-four borders",
+   "title": "The accidental nation ruled by zinc",
    "body": [
-    "Walking down a single street in Baarle can take a pedestrian across an international border dozens of times. The municipality is split between Baarle-Nassau in the Netherlands and Baarle-Hertog in Belgium, creating an intricate puzzle of twenty-two Belgian exclaves—pieces of territory separated from the main country—surrounded entirely by Dutch soil.",
-    "The complex boundaries date back to medieval feudal land trades in 1198. Modern authorities marked the zigzagging border across pavements and living rooms using white metal studs. By civic custom, a building is governed by the country where its front door opens, prompting several homeowners to shift their front entrances to change tax jurisdictions."
+    "Following the defeat of Napoleon in 1815, European diplomats carving up borders could not agree on who owned a single, rich zinc mine near Aachen. Instead of going to war, Prussia and the Netherlands created Neutral Moresnet—a tiny triangular territory of barely 3.4 square kilometers.",
+    "For over a century, this stateless wedge existed with its own mayor, no military service, and negligible taxes. Its unique independence attracted eccentric experiments, including an attempt to make Esperanto, an invented universal language, the official tongue. The territory finally vanished after World War I, when Belgium annexed it permanently."
    ],
    "qs": [
     [
-     "How do authorities determine which country's laws apply to a house split by the border in Baarle?",
-     "The location of the building's front door determines whether Dutch or Belgian jurisdiction applies."
+     "Why did Prussia and the Netherlands establish the independent territory of Neutral Moresnet in 1816?",
+     "Neither country wanted to surrender control of a highly valuable zinc mine located on the disputed border."
     ]
    ],
    "src": []
@@ -80,25 +80,25 @@
   {
    "h": 13,
    "t": "News",
-   "title": "California's Rose Parade postponed in historic first",
+   "title": "Trump denies imminent plans for Iran strikes",
    "body": [
-    "For the first time in its 137-year history, California's world-famous Rose Parade has been postponed due to extreme weather. The iconic New Year's Day procession through Pasadena, renowned for lavish floats covered in fresh flowers, was halted after a fierce storm battered the state with flash floods and high winds.",
-    "Forecasters warn that heavy rain and mountain snow will persist into the new year, disrupting regional travel and festivities. Organizers confirmed that proceeding outdoors posed serious safety risks for spectators and participants."
+    "President Donald Trump stated that the United States has 'nothing imminent' planned against Iran, following earlier media reports that he had weighed resuming major military strikes during a high-level meeting.",
+    "Trump accused the Iranian government of 'misbehaving' after authorities in Tehran publicly declared their military was 'locked and loaded' to counter any foreign aggression. Background: Reports of potential combat operations had previously triggered a sudden jump in global crude oil prices of more than 6%."
    ],
    "qs": [
     [
-     "Why was California's Rose Parade postponed for the first time in its 137-year history?",
-     "A relentless winter storm brought heavy rain and flooding, making it unsafe for spectators and floral floats."
+     "What did Donald Trump announce regarding potential US military strikes against Iran?",
+     "He stated that there is 'nothing imminent' planned against Iran."
     ]
    ],
    "src": [
     [
-     "BBC: California's Rose Parade postponed for first time ever over relentless storm",
-     "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss"
+     "BBC: 'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
+     "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss"
     ],
     [
-     "BBC: California's Rose Parade postponed for first time ever over relentless storm",
-     "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss"
+     "BBC: Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+     "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss"
     ]
    ]
   },
@@ -107,16 +107,16 @@
    "t": "Recall",
    "title": "Midday recall",
    "body": [
-    "A quick check on topics from earlier today and three days ago."
+    "Let's review today's international developments and an unclaimed border desert."
    ],
    "qs": [
     [
-     "Why did Donald Trump refuse to sign the congressional bill limiting AI chip exports?",
-     "He claimed it would damage US-China relations and trigger a large-scale trade war."
+     "What economic consequence followed reports that the US was weighing major strikes against Iran?",
+     "Global crude oil prices jumped by more than 6%."
     ],
     [
-     "What two main concerns led Washington to ban Chinese cars from the US market?",
-     "National security concerns and the protection of domestic jobs."
+     "Why do both Egypt and Sudan refuse to claim the territory of Bir Tawil?",
+     "Claiming Bir Tawil under their preferred historical border would force them to forfeit the much larger and valuable coastal Hala'ib Triangle."
     ]
    ],
    "src": []
@@ -124,15 +124,15 @@
   {
    "h": 15,
    "t": "Story",
-   "title": "The secret backchannel that averted nuclear war",
+   "title": "The eight-hour clash that sank an armada",
    "body": [
-    "In October 1962, the Cold War pushed humanity toward nuclear disaster after American reconnaissance planes detected Soviet ballistic missile launchpads in Cuba. Rather than launching immediate airstrikes as military advisors urged, President John F. Kennedy instituted a naval quarantine—an armed blockade encircling the island.",
-    "While both superpowers traded public threats, the crisis defused through a secret backchannel between Robert F. Kennedy and Soviet Ambassador Anatoly Dobrynin. Soviet Premier Nikita Khrushchev agreed to dismantle the Cuban missiles under UN inspection. In exchange, Kennedy publicly promised never to invade Cuba and secretly agreed to withdraw American Jupiter missiles based in Turkey."
+    "In April 1988, an American warship in the Persian Gulf struck an Iranian naval mine, blasting a fifteen-foot hole in its hull and breaking its keel. In retaliation, the United States launched Operation Praying Mantis, the largest surface naval engagement fought by the US Navy since World War II.",
+    "Within eight hours, American warships and aircraft destroyed two armed Iranian oil platforms and sank or crippled six Iranian naval vessels, including a major frigate. The lopsided engagement fundamentally altered the Iran-Iraq War, demonstrating the overwhelming cost of mine warfare in strategic waterways and forcing Tehran to reconsider its Gulf strategy."
    ],
    "qs": [
     [
-     "What secret concession did the United States make to resolve the 1962 Cuban Missile Crisis?",
-     "The US secretly agreed to remove its Jupiter nuclear missiles from Turkey."
+     "What incident triggered the US Navy's Operation Praying Mantis against Iran in 1988?",
+     "An Iranian naval mine struck an American warship, damaging its hull and injuring sailors in the Persian Gulf."
     ]
    ],
    "src": []
@@ -140,21 +140,29 @@
   {
    "h": 16,
    "t": "News",
-   "title": "Snapchat owner agrees to $500m child safety settlement",
+   "title": "Deadly avalanche strikes Kashmir village",
    "body": [
-    "Snap Inc., the corporate parent of social media platform Snapchat, has agreed to pay up to $500 million to settle legal claims over child safety in the United States. Regulators and advocates accused the company of deploying addictive designs that exposed young users to mental health harms and online exploitation.",
-    "Under the agreement, the company committed to implementing protective safeguards for teenagers across several US states. These features include enforceable daily screen-time limits and stricter parental controls, addressing nationwide scrutiny over youth social media use."
+    "A massive avalanche has buried a remote village in Kashmir's Gurez valley, killing at least 31 people and leaving dozens more missing beneath thick snow.",
+    "Emergency personnel and local search-and-rescue teams have entered their second day of operations under severe winter conditions. Local officials have cautioned that the death toll is expected to rise further as rescue efforts continue across the disaster zone."
    ],
    "qs": [
     [
-     "What new teen safety feature did Snapchat's parent company agree to introduce under its $500m settlement?",
-     "Daily screen-time limits for teenagers in select US states."
+     "Where did a deadly avalanche bury a village, leaving over 30 people dead?",
+     "In the Gurez valley of Kashmir."
     ]
    ],
    "src": [
     [
-     "BBC: Snapchat owner agrees to pay up to $500m in US child safety settlement",
-     "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss"
+     "BBC: More than 30 dead and dozens missing in Kashmir avalanche that buried village",
+     "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss"
+    ],
+    [
+     "BBC: More than 30 dead and dozens missing in Kashmir avalanche that buried village",
+     "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss"
+    ],
+    [
+     "BBC: At least 31 dead and dozens missing after avalanche buries Kashmir village",
+     "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss"
     ]
    ]
   },
@@ -163,16 +171,16 @@
    "t": "Recall",
    "title": "Afternoon recall",
    "body": [
-    "Testing your memory of today's geography and last week's diplomacy."
+    "Check your recall on today's geography lesson and a shared library border."
    ],
    "qs": [
     [
-     "How long is the extended US-China trade truce?",
-     "Six months."
+     "Which territory did Prussia and the Netherlands leave neutral for a century due to a valuable zinc mine?",
+     "Neutral Moresnet."
     ],
     [
-     "How do authorities determine which country's laws apply to a house split by the border in Baarle?",
-     "The location of the building's front door determines whether Dutch or Belgian jurisdiction applies."
+     "What unusual border feature distinguishes the Haskell Free Library in Derby Line and Stanstead?",
+     "The international boundary between the United States and Canada runs straight through the interior of the building."
     ]
    ],
    "src": []
@@ -180,15 +188,15 @@
   {
    "h": 18,
    "t": "Story",
-   "title": "The immortal cells that reshaped modern medicine",
+   "title": "The street pump handle that stopped a plague",
    "body": [
-    "In 1951, a doctor at Johns Hopkins Hospital collected a biopsy from Henrietta Lacks, a young mother dying of cervical cancer. At the time, human cells cultured in laboratory dishes consistently perished within days. However, Lacks's malignant cells did something unprecedented: they doubled every twenty-four hours and never stopped multiplying.",
-    "Known as \"HeLa\" cells, this first immortal human cell line revolutionized medical science. Researchers utilized them to develop the polio vaccine, analyze human genetics, and pioneer cancer therapies. Lacks died without knowing her tissue had survived, and her family remained uninformed for decades while her cells drove countless global breakthroughs."
+    "In 1854, cholera swept through London's Soho district, killing hundreds of residents in days. At the time, conventional medicine blamed miasma—the idea that toxic, foul-smelling air transmitted disease. Physician John Snow doubted this theory and decided to plot every single death on a street map.",
+    "Snow's data revealed that fatalities clustered tightly around a public water pump on Broad Street. After convincing local parish authorities to remove the pump's handle, the outbreak quickly subsided. Snow's detective work pioneered modern epidemiology—the study of how diseases spread—and proved that waterborne microbes, not bad air, carried the contagion."
    ],
    "qs": [
     [
-     "What made Henrietta Lacks's cancer cells unique for biomedical research?",
-     "They were immortal, continuing to divide and reproduce indefinitely in laboratory culture."
+     "How did Dr. John Snow demonstrate that cholera was waterborne during the 1854 London outbreak?",
+     "He mapped local deaths to a single contaminated water pump on Broad Street and persuaded officials to remove its handle."
     ]
    ],
    "src": []
@@ -196,18 +204,18 @@
   {
    "h": 19,
    "t": "Recall",
-   "title": "Check-in recall",
+   "title": "Evening recall",
    "body": [
-    "Reflect on today's Cold War diplomacy and island currencies."
+    "Review today's Persian Gulf military history and an emergency colonial currency."
    ],
    "qs": [
     [
-     "What secret concession did the United States make to resolve the 1962 Cuban Missile Crisis?",
-     "The US secretly agreed to remove its Jupiter nuclear missiles from Turkey."
+     "What historical naval engagement in 1988 saw the US destroy two Iranian oil platforms and multiple warships?",
+     "Operation Praying Mantis."
     ],
     [
-     "Why did a Rai stone on Yap maintain its value even after sinking to the bottom of the ocean?",
-     "Because the community maintained a shared consensus about its existence and ownership, meaning physical possession was not required to spend it."
+     "Why did colonial administrators in New France issue playing cards as official currency in 1685?",
+     "A delayed shipment from France left the colony completely out of gold and silver coins to pay troops."
     ]
    ],
    "src": []
@@ -215,15 +223,15 @@
   {
    "h": 20,
    "t": "Connect",
-   "title": "Physical boundaries of legal trust",
+   "title": "Shadows of Operation Praying Mantis",
    "body": [
-    "In medieval England, a notched stick of hazelwood served as legal proof of debt because the unique, physical wood grain could not be replicated. Centuries later in Baarle, the physical location of a front door decides whether Dutch or Belgian law regulates a property.",
-    "Both systems demonstrate how societies solve complex jurisdictional and economic disputes without digital bureaucracy. By anchoring authority to unmistakable physical objects—a split stick or an entranceway—communities established transparent rules that anyone could verify at a glance."
+    "Today's military posturing between Washington and Tehran echoes decades of high-stakes brinkmanship in the Persian Gulf. In today's news, President Donald Trump clarified that strikes are not imminent after Iran warned it was 'locked and loaded.'",
+    "This friction draws directly from history: in 1988's Operation Praying Mantis, an Iranian mine strike prompted a swift US naval operation that destroyed oil platforms and sank half of Iran's operational surface fleet in hours. The incident established a volatile precedent where tactical skirmishes in Gulf waterways risk rapid escalation into direct military conflict."
    ],
    "qs": [
     [
-     "How do medieval tally sticks and Baarle's front doors use physical objects to resolve legal authority?",
-     "Both rely on undeniable physical markers—matching wood grain and entrance placement—to assign legal rights and jurisdiction without complex bureaucracy."
+     "How does the historical Operation Praying Mantis relate to current US-Iran military tensions in the Persian Gulf?",
+     "It serves as a historic precedent showing how localized naval incidents and threats in the Gulf can rapidly escalate into direct military confrontation."
     ]
    ],
    "src": []
@@ -233,20 +241,20 @@
    "t": "Night recap",
    "title": "Night recap",
    "body": [
-    "Here is your final review of the key stories covered today."
+    "Let's wrap up today with three questions testing ideas from today and the past week."
    ],
    "qs": [
     [
-     "Why was California's Rose Parade postponed for the first time in its 137-year history?",
-     "A relentless winter storm brought heavy rain and flooding, making it unsafe for spectators and floral floats."
+     "What medical milestone did Dr. John Snow achieve during the 1854 cholera outbreak in London?",
+     "He proved that cholera spreads through contaminated water rather than bad air by mapping cases to the Broad Street pump."
     ],
     [
-     "What made Henrietta Lacks's cancer cells unique for biomedical research?",
-     "They were immortal, continuing to divide and reproduce indefinitely in laboratory culture."
+     "What secret concession did the United States make to resolve the 1962 Cuban Missile Crisis?",
+     "The US secretly agreed to remove its Jupiter nuclear missiles from Turkey."
     ],
     [
-     "What new teen safety feature did Snapchat's parent company agree to introduce under its $500m settlement?",
-     "Daily screen-time limits for teenagers in select US states."
+     "Why did Dr. Jonas Salk refuse to patent his polio vaccine in 1955?",
+     "He believed the vaccine belonged to the public and wanted it manufactured cheaply worldwide without royalties."
     ]
    ],
    "src": []
