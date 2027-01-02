@@ -1,18 +1,19 @@
 {
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "cards": [
   {
    "h": 9,
    "t": "Story",
-   "title": "The compressed tea bricks that bought horses",
+   "title": "The sea shells that served as global cash",
    "body": [
-    "In imperial China and across Central Asia, people traded slabs of compacted black and green tea instead of metal coins. Pressed under heavy wooden molds and stamped with official marks, these dense tea bricks served as a stable medium of exchange for over a thousand years.",
-    "Tea money carried distinct advantages along the Silk Road. Traders could easily pack the uniform rectangles onto camel caravans, use them to purchase livestock, or shave off pieces to make hot drinks and medicine. In harsh winters, when paper notes or silver coins could neither feed nor warm a traveler, a brick of tea was literally consumable wealth."
+    "Tiny, porcelain-white cowrie shells harvested from the shallow lagoons of the Maldives once bought food, silk, and human lives across four continents.",
+    "Unlike perishable crops or easily mined local stone, cowrie shells were nearly impossible to counterfeit. Their uniform size, light weight, and resistance to wear made them an ideal medium of exchange. In ancient China, West Africa, and Southeast Asia, traders counted them by the thousands to settle commercial contracts centuries before standardized metal coins took over.",
+    "The shells lost their monetary power only when European merchant ships flooded African markets with shiploads of cowries in the nineteenth century, triggering catastrophic hyperinflation and collapsing local shell-based economies."
    ],
    "qs": [
     [
-     "Why was brick tea preferred over metal coins by nomadic traders in Central Asia?",
-     "It was durable, easy to transport on caravans, and could be consumed as food or medicine during emergencies."
+     "Why did cowrie shells function successfully as widespread international currency for centuries?",
+     "They were durable, uniform in size, impossible to counterfeit, and scarce enough outside their harvest areas to maintain stable purchasing value."
     ]
    ],
    "src": []
@@ -20,56 +21,45 @@
   {
    "h": 10,
    "t": "News",
-   "title": "Trump raises auto tariffs on Canada",
+   "title": "US drops 'Mother of All Bombs' in Iran strikes",
    "body": [
-    "US President Donald Trump has escalated an ongoing trade war by raising tariffs on automobiles imported from Canada. A tariff is a tax levied by a government on foreign goods when they cross an international border.",
-    "Industry analysts and trade experts warn that the new duties could disrupt North America's interconnected car manufacturing network, which ranks as the second-largest automotive sector globally behind China."
+    "The United States and Israel launched joint missile and drone strikes against targets inside Iran on Friday night, escalating regional hostilities.",
+    "The US military announced it dropped the GBU-43/B Massive Ordnance Air Blast munition—widely known as the 'Mother of All Bombs'—which is the most powerful non-nuclear weapon in the American arsenal. Video showed large plumes of smoke rising from targeted Iranian sites following the bombardment.",
+    "The major combat operation comes just days before Democrats take control of the US Congress. The administration faces an immediate political battle in Washington over presidential war powers, while regional observers watch closely for retaliatory action from Tehran."
    ],
    "qs": [
     [
-     "Which country did Donald Trump target with higher auto tariffs in a trade war escalation?",
-     "Canada."
+     "What major non-nuclear weapon did the US deploy during its joint strikes on Iran?",
+     "The GBU-43/B Massive Ordnance Air Blast, commonly called the 'Mother of All Bombs'."
     ]
    ],
    "src": [
     [
-     "BBC: Trump raises US auto tariffs on Canada in trade war escalation",
-     "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
+     "BBC: What we know about US and Israel's latest strikes on Iran",
+     "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss"
     ],
     [
-     "BBC: Trump raises US auto tariffs on Canada in trade war escalation",
-     "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
+     "BBC: Analysis: Trump reignites Iran war and readies for fight with Congress",
+     "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss"
+    ],
+    [
+     "BBC: Watch: Moment strikes hit Iran, sending clouds of smoke into sky",
+     "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o?at_medium=RSS&at_campaign=rss"
     ]
    ]
   },
   {
    "h": 11,
    "t": "Recall",
-   "title": "Morning recall",
+   "title": "Recall: Ancient money and border mines",
    "body": [
-    "Test your memory on today's opening cards and recent historical records."
+    "Let's review today's look at historical trade currencies and an unusual European territory from yesterday."
    ],
    "qs": [
     [
-     "Why was brick tea preferred over metal coins by nomadic traders in Central Asia?",
-     "It was durable, easy to transport on caravans, and could be consumed as food or medicine during emergencies."
+     "Why did cowrie shells maintain purchasing power across ancient trading networks?",
+     "Their natural scarcity outside the Maldives, uniform weight, durability, and resistance to counterfeiting made them reliable money."
     ],
-    [
-     "Why did medieval tally sticks serve as tamper-proof receipts and currency?",
-     "Because when split lengthwise, the unique grain and cut notches had to match up perfectly between both halves."
-    ]
-   ],
-   "src": []
-  },
-  {
-   "h": 12,
-   "t": "Story",
-   "title": "The accidental nation ruled by zinc",
-   "body": [
-    "Following the defeat of Napoleon in 1815, European diplomats carving up borders could not agree on who owned a single, rich zinc mine near Aachen. Instead of going to war, Prussia and the Netherlands created Neutral Moresnet—a tiny triangular territory of barely 3.4 square kilometers.",
-    "For over a century, this stateless wedge existed with its own mayor, no military service, and negligible taxes. Its unique independence attracted eccentric experiments, including an attempt to make Esperanto, an invented universal language, the official tongue. The territory finally vanished after World War I, when Belgium annexed it permanently."
-   ],
-   "qs": [
     [
      "Why did Prussia and the Netherlands establish the independent territory of Neutral Moresnet in 1816?",
      "Neither country wanted to surrender control of a highly valuable zinc mine located on the disputed border."
@@ -78,45 +68,63 @@
    "src": []
   },
   {
-   "h": 13,
-   "t": "News",
-   "title": "Trump denies imminent plans for Iran strikes",
+   "h": 12,
+   "t": "Story",
+   "title": "The American peninsula stranded across Canadian waters",
    "body": [
-    "President Donald Trump stated that the United States has 'nothing imminent' planned against Iran, following earlier media reports that he had weighed resuming major military strikes during a high-level meeting.",
-    "Trump accused the Iranian government of 'misbehaving' after authorities in Tehran publicly declared their military was 'locked and loaded' to counter any foreign aggression. Background: Reports of potential combat operations had previously triggered a sudden jump in global crude oil prices of more than 6%."
+    "To take their children to public high school, parents living in Point Roberts, Washington, must drive through two international border checkpoints and an entire foreign nation.",
+    "The strange exclave—a piece of land politically attached to one country but not physically contiguous with it—arose from the Oregon Treaty of 1846. American and British diplomats drew the border cleanly along the 49th parallel, accidentally slicing through the southern tip of the Tsawwassen Peninsula without surveying the terrain on foot.",
+    "Surrounded on three sides by water and on the north by British Columbia, the five-square-mile enclave has remained American soil for nearly two centuries, separated by twenty-five miles of road from the rest of Washington State."
    ],
    "qs": [
     [
-     "What did Donald Trump announce regarding potential US military strikes against Iran?",
-     "He stated that there is 'nothing imminent' planned against Iran."
+     "Why is the American community of Point Roberts cut off overland from the rest of the United States?",
+     "The 1846 Oregon Treaty established the border at the 49th parallel, unintentionally lopping off the tip of a Canadian peninsula."
+    ]
+   ],
+   "src": []
+  },
+  {
+   "h": 13,
+   "t": "News",
+   "title": "Cuba defends drone depot after US strikes",
+   "body": [
+    "Cuban officials have mounted a public defense of a military installation hit during recent American airstrikes, disputing Washington's rationale for the raid.",
+    "The head of the military complex stated the facility housed up to thirty aerial drones and fifty naval drones. However, the official emphasized that none of the unmanned systems were designed or intended for offensive military operations, asserting the inventory was strictly defensive.",
+    "The dispute follows strikes that have drawn sharp domestic and international scrutiny, with foreign policy observers warning that unilateral strikes without congressional authorization heighten geopolitical instability across the Americas."
+   ],
+   "qs": [
+    [
+     "How did Cuban military officials describe the dozens of drones targeted in recent US strikes?",
+     "They stated the drones were strictly intended for defensive purposes rather than offensive use."
     ]
    ],
    "src": [
     [
-     "BBC: 'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
-     "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss"
+     "BBC: Cuba says drones targeted in US strikes were for 'defensive' use",
+     "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss"
     ],
     [
-     "BBC: Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
-     "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss"
+     "BBC: David Miliband warns of 'dangerous' 2027 for world with 'no-one really in charge'",
+     "https://www.bbc.co.uk/news/articles/cr8661pglw9go?at_medium=RSS&at_campaign=rss"
     ]
    ]
   },
   {
    "h": 14,
    "t": "Recall",
-   "title": "Midday recall",
+   "title": "Recall: Exclaves and congressional limits",
    "body": [
-    "Let's review today's international developments and an unclaimed border desert."
+    "Test your memory on today's geographic boundary quirk and the origins of modern war authorization rules."
    ],
    "qs": [
     [
-     "What economic consequence followed reports that the US was weighing major strikes against Iran?",
-     "Global crude oil prices jumped by more than 6%."
+     "How did Point Roberts, Washington, end up severed overland from the US mainland?",
+     "Diplomats drawing the 1846 border along the 49th parallel accidentally cut off the southern tip of a peninsula without checking ground topography."
     ],
     [
-     "Why do both Egypt and Sudan refuse to claim the territory of Bir Tawil?",
-     "Claiming Bir Tawil under their preferred historical border would force them to forfeit the much larger and valuable coastal Hala'ib Triangle."
+     "What secret military operation prompted the US Congress to pass the War Powers Resolution in 1973?",
+     "The covert US bombing campaign in neutral Cambodia during the Vietnam War."
     ]
    ],
    "src": []
@@ -124,15 +132,16 @@
   {
    "h": 15,
    "t": "Story",
-   "title": "The eight-hour clash that sank an armada",
+   "title": "The desert dust storm that doomed a presidency",
    "body": [
-    "In April 1988, an American warship in the Persian Gulf struck an Iranian naval mine, blasting a fifteen-foot hole in its hull and breaking its keel. In retaliation, the United States launched Operation Praying Mantis, the largest surface naval engagement fought by the US Navy since World War II.",
-    "Within eight hours, American warships and aircraft destroyed two armed Iranian oil platforms and sank or crippled six Iranian naval vessels, including a major frigate. The lopsided engagement fundamentally altered the Iran-Iraq War, demonstrating the overwhelming cost of mine warfare in strategic waterways and forcing Tehran to reconsider its Gulf strategy."
+    "In April 1980, eight American helicopters flew into a swirling desert dust storm in eastern Iran, triggering a catastrophe that transformed modern military doctrine.",
+    "Operation Eagle Claw was a top-secret mission ordered by President Jimmy Carter to rescue fifty-two diplomats held hostage in Tehran. The plan required landing at a remote desert airstrip dubbed 'Desert One' to refuel. However, severe sandstorms—known locally as haboobs—caused mechanical breakdowns across several helicopters.",
+    "When commanders aborted the mission, a helicopter collided with a refueling aircraft in the dark, killing eight servicemen. The disaster contributed to Carter's election defeat and convinced the Pentagon to completely overhaul US special operations command."
    ],
    "qs": [
     [
-     "What incident triggered the US Navy's Operation Praying Mantis against Iran in 1988?",
-     "An Iranian naval mine struck an American warship, damaging its hull and injuring sailors in the Persian Gulf."
+     "What caused the failure of the 1980 US rescue mission known as Operation Eagle Claw in Iran?",
+     "Blinding desert sandstorms caused helicopter failures and a fatal collision at the Desert One staging ground, forcing an abort."
     ]
    ],
    "src": []
@@ -140,47 +149,44 @@
   {
    "h": 16,
    "t": "News",
-   "title": "Deadly avalanche strikes Kashmir village",
+   "title": "Rose Bowl postponed for first time in century",
    "body": [
-    "A massive avalanche has buried a remote village in Kashmir's Gurez valley, killing at least 31 people and leaving dozens more missing beneath thick snow.",
-    "Emergency personnel and local search-and-rescue teams have entered their second day of operations under severe winter conditions. Local officials have cautioned that the death toll is expected to rise further as rescue efforts continue across the disaster zone."
+    "Southern California's iconic Rose Bowl football game was abruptly postponed on New Year's Day due to an unprecedented winter storm.",
+    "Severe flooding, widespread evacuations, and an active tornado warning forced organizers to call off the event. It marks the first time the game has been delayed because of extreme weather in its more than 100-year history.",
+    "The stoppage followed the historic postponement of the accompanying Rose Parade, which had never missed its New Year's date in 137 years. Officials moved swiftly to clear flooded streets as heavy rainfall overwhelmed local drainage systems across Los Angeles County."
    ],
    "qs": [
     [
-     "Where did a deadly avalanche bury a village, leaving over 30 people dead?",
-     "In the Gurez valley of Kashmir."
+     "Why was the Rose Bowl game postponed on New Year's Day for the first time in its history?",
+     "A relentless winter storm caused severe flooding, evacuations, and a rare tornado threat in Southern California."
     ]
    ],
    "src": [
     [
-     "BBC: More than 30 dead and dozens missing in Kashmir avalanche that buried village",
-     "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss"
+     "BBC: Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
+     "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss"
     ],
     [
-     "BBC: More than 30 dead and dozens missing in Kashmir avalanche that buried village",
-     "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss"
-    ],
-    [
-     "BBC: At least 31 dead and dozens missing after avalanche buries Kashmir village",
-     "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss"
+     "BBC: Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
+     "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss"
     ]
    ]
   },
   {
    "h": 17,
    "t": "Recall",
-   "title": "Afternoon recall",
+   "title": "Recall: Desert missions and global media",
    "body": [
-    "Check your recall on today's geography lesson and a shared library border."
+    "Check your grasp of America's 1980 Iran raid and an international media censorship action from last week."
    ],
    "qs": [
     [
-     "Which territory did Prussia and the Netherlands leave neutral for a century due to a valuable zinc mine?",
-     "Neutral Moresnet."
+     "What structural military change resulted from the deadly failure of Operation Eagle Claw in Iran?",
+     "The Pentagon completely restructured and unified its special operations forces under a centralized command."
     ],
     [
-     "What unusual border feature distinguishes the Haskell Free Library in Derby Line and Stanstead?",
-     "The international boundary between the United States and Canada runs straight through the interior of the building."
+     "Which broadcaster was banned from operating in Pakistan in late December 2026?",
+     "Al Jazeera."
     ]
    ],
    "src": []
@@ -188,15 +194,16 @@
   {
    "h": 18,
    "t": "Story",
-   "title": "The street pump handle that stopped a plague",
+   "title": "The milkmaid scars that defeated smallpox",
    "body": [
-    "In 1854, cholera swept through London's Soho district, killing hundreds of residents in days. At the time, conventional medicine blamed miasma—the idea that toxic, foul-smelling air transmitted disease. Physician John Snow doubted this theory and decided to plot every single death on a street map.",
-    "Snow's data revealed that fatalities clustered tightly around a public water pump on Broad Street. After convincing local parish authorities to remove the pump's handle, the outbreak quickly subsided. Snow's detective work pioneered modern epidemiology—the study of how diseases spread—and proved that waterborne microbes, not bad air, carried the contagion."
+    "English doctor Edward Jenner noticed a curious pattern in the late 1700s: dairy milkmaids suffered from mild cowpox blisters, but they never caught the deadly smallpox disfiguring London.",
+    "Suspecting the bovine infection conferred defense against the deadlier human pathogen, Jenner conducted a daring experiment in 1796. He scraped pus from a milkmaid's cowpox sore and inoculated an eight-year-old boy. Months later, Jenner exposed the child to active smallpox matter; the boy developed no symptoms.",
+    "Jenner termed the protective procedure 'vaccination'—from 'vacca', the Latin word for cow. His empirical breakthrough replaced risky primitive inoculations and laid the foundation for wiping smallpox off the face of the Earth."
    ],
    "qs": [
     [
-     "How did Dr. John Snow demonstrate that cholera was waterborne during the 1854 London outbreak?",
-     "He mapped local deaths to a single contaminated water pump on Broad Street and persuaded officials to remove its handle."
+     "Why were English dairy milkmaids historically immune to smallpox?",
+     "Contracting cowpox—a mild bovine virus—triggered cross-protective antibodies that shielded them against lethal smallpox."
     ]
    ],
    "src": []
@@ -204,18 +211,18 @@
   {
    "h": 19,
    "t": "Recall",
-   "title": "Evening recall",
+   "title": "Recall: Smallpox defense and caravan cash",
    "body": [
-    "Review today's Persian Gulf military history and an emergency colonial currency."
+    "Review Jenner's vaccine discovery and yesterday's history card regarding practical Asian commerce."
    ],
    "qs": [
     [
-     "What historical naval engagement in 1988 saw the US destroy two Iranian oil platforms and multiple warships?",
-     "Operation Praying Mantis."
+     "From what Latin root word did Edward Jenner derive the term 'vaccination'?",
+     "From 'vacca', the Latin word for cow, referring to the protective cowpox virus."
     ],
     [
-     "Why did colonial administrators in New France issue playing cards as official currency in 1685?",
-     "A delayed shipment from France left the colony completely out of gold and silver coins to pay troops."
+     "Why was brick tea preferred over metal coins by nomadic traders in Central Asia?",
+     "It was durable, easy to transport on caravans, and could be consumed as food or medicine during emergencies."
     ]
    ],
    "src": []
@@ -223,15 +230,16 @@
   {
    "h": 20,
    "t": "Connect",
-   "title": "Shadows of Operation Praying Mantis",
+   "title": "Connect: The risks of force against Iran",
    "body": [
-    "Today's military posturing between Washington and Tehran echoes decades of high-stakes brinkmanship in the Persian Gulf. In today's news, President Donald Trump clarified that strikes are not imminent after Iran warned it was 'locked and loaded.'",
-    "This friction draws directly from history: in 1988's Operation Praying Mantis, an Iranian mine strike prompted a swift US naval operation that destroyed oil platforms and sank half of Iran's operational surface fleet in hours. The incident established a volatile precedent where tactical skirmishes in Gulf waterways risk rapid escalation into direct military conflict."
+    "Today's military strike on Iran by US and Israeli forces revives an intense conflict whose modern roots were shaped by catastrophic miscalculation four decades ago.",
+    "When the US staged Operation Eagle Claw in 1980, the disaster at Desert One revealed how treacherous direct military engagements in Iran can be, triggering sweeping overhauls in US command structure and shifting White House political fortunes. Today, the deployment of massive ordnance like the GBU-43/B signals a return to direct intervention, but now faces immediate resistance from a divided Congress keen to invoke the War Powers Resolution.",
+    "Both episodes illustrate how tactical decisions in the Persian Gulf quickly transform into sweeping constitutional and political confrontations back in Washington."
    ],
    "qs": [
     [
-     "How does the historical Operation Praying Mantis relate to current US-Iran military tensions in the Persian Gulf?",
-     "It serves as a historic precedent showing how localized naval incidents and threats in the Gulf can rapidly escalate into direct military confrontation."
+     "What institutional lesson connects the 1980 Desert One mission to modern US military strikes in Iran?",
+     "Direct military interventions in Iran carry high strategic risks that frequently spark fierce political battles over presidential war authority in Washington."
     ]
    ],
    "src": []
@@ -239,22 +247,22 @@
   {
    "h": 21,
    "t": "Night recap",
-   "title": "Night recap",
+   "title": "Night recap: Key takeaways from today",
    "body": [
-    "Let's wrap up today with three questions testing ideas from today and the past week."
+    "Wrap up your day with a final review testing today's breaking news headlines and a major tech hack from earlier this week."
    ],
    "qs": [
     [
-     "What medical milestone did Dr. John Snow achieve during the 1854 cholera outbreak in London?",
-     "He proved that cholera spreads through contaminated water rather than bad air by mapping cases to the Broad Street pump."
+     "What heavy weapon did the US drop in its recent strikes against targets in Iran?",
+     "The GBU-43/B Massive Ordnance Air Blast, commonly called the 'Mother of All Bombs'."
     ],
     [
-     "What secret concession did the United States make to resolve the 1962 Cuban Missile Crisis?",
-     "The US secretly agreed to remove its Jupiter nuclear missiles from Turkey."
+     "What severe weather threats forced the postponement of the Rose Bowl in California?",
+     "Heavy rainfall, flooding, evacuations, and an active tornado warning."
     ],
     [
-     "Why did Dr. Jonas Salk refuse to patent his polio vaccine in 1955?",
-     "He believed the vaccine belonged to the public and wanted it manufactured cheaply worldwide without royalties."
+     "What was stolen from Google during the Christmas cyber-attack reported on December 30?",
+     "Cutting-edge AI code."
     ]
    ],
    "src": []

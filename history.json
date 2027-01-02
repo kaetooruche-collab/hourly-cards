@@ -1321,5 +1321,54 @@
   "q": "What made Henrietta Lacks's cancer cells unique for biomedical research?",
   "a": "They were immortal, continuing to divide and reproduce indefinitely in laboratory culture.",
   "type": "Story"
+ },
+ {
+  "date": "2027-01-01",
+  "title": "The compressed tea bricks that bought horses",
+  "q": "Why was brick tea preferred over metal coins by nomadic traders in Central Asia?",
+  "a": "It was durable, easy to transport on caravans, and could be consumed as food or medicine during emergencies.",
+  "type": "Story"
+ },
+ {
+  "date": "2027-01-01",
+  "title": "Trump raises auto tariffs on Canada",
+  "q": "Which country did Donald Trump target with higher auto tariffs in a trade war escalation?",
+  "a": "Canada.",
+  "type": "News"
+ },
+ {
+  "date": "2027-01-01",
+  "title": "The accidental nation ruled by zinc",
+  "q": "Why did Prussia and the Netherlands establish the independent territory of Neutral Moresnet in 1816?",
+  "a": "Neither country wanted to surrender control of a highly valuable zinc mine located on the disputed border.",
+  "type": "Story"
+ },
+ {
+  "date": "2027-01-01",
+  "title": "Trump denies imminent plans for Iran strikes",
+  "q": "What did Donald Trump announce regarding potential US military strikes against Iran?",
+  "a": "He stated that there is 'nothing imminent' planned against Iran.",
+  "type": "News"
+ },
+ {
+  "date": "2027-01-01",
+  "title": "The eight-hour clash that sank an armada",
+  "q": "What incident triggered the US Navy's Operation Praying Mantis against Iran in 1988?",
+  "a": "An Iranian naval mine struck an American warship, damaging its hull and injuring sailors in the Persian Gulf.",
+  "type": "Story"
+ },
+ {
+  "date": "2027-01-01",
+  "title": "Deadly avalanche strikes Kashmir village",
+  "q": "Where did a deadly avalanche bury a village, leaving over 30 people dead?",
+  "a": "In the Gurez valley of Kashmir.",
+  "type": "News"
+ },
+ {
+  "date": "2027-01-01",
+  "title": "The street pump handle that stopped a plague",
+  "q": "How did Dr. John Snow demonstrate that cholera was waterborne during the 1854 London outbreak?",
+  "a": "He mapped local deaths to a single contaminated water pump on Broad Street and persuaded officials to remove its handle.",
+  "type": "Story"
  }
 ]
